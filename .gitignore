@@ -1,0 +1,11 @@
+# Large or third-party: each machine downloads its own (see README)
+data/
+weights/
+repos/
+outputs/
+*.log
+
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/

@@ -1,0 +1,42 @@
+diff --git a/src/croco/models/pos_embed.py b/src/croco/models/pos_embed.py
+index 0f76e4d..0404d8f 100644
+--- a/src/croco/models/pos_embed.py
++++ b/src/croco/models/pos_embed.py
+@@ -131,18 +131,18 @@ except ImportError:
+             self.F0 = F0
+             self.cache = {}
+ 
+-        def get_cos_sin(self, D, seq_len, device, dtype):
+-            if (D, seq_len, device, dtype) not in self.cache:
++        def get_cos_sin(self, D, seq_len, device, dtype, lo=0):
++            if (D, seq_len, device, dtype, lo) not in self.cache:
+                 inv_freq = 1.0 / (
+                     self.base ** (torch.arange(0, D, 2).float().to(device) / D)
+                 )
+-                t = torch.arange(seq_len, device=device, dtype=inv_freq.dtype)
++                t = torch.arange(lo, seq_len, device=device, dtype=inv_freq.dtype)
+                 freqs = torch.einsum("i,j->ij", t, inv_freq).to(dtype)
+                 freqs = torch.cat((freqs, freqs), dim=-1)
+                 cos = freqs.cos()  # (Seq, Dim)
+                 sin = freqs.sin()
+-                self.cache[D, seq_len, device, dtype] = (cos, sin)
+-            return self.cache[D, seq_len, device, dtype]
++                self.cache[D, seq_len, device, dtype, lo] = (cos, sin)
++            return self.cache[D, seq_len, device, dtype, lo]
+ 
+         @staticmethod
+         def rotate_half(x):
+@@ -168,9 +168,12 @@ except ImportError:
+             ), "number of dimensions should be a multiple of two"
+             D = tokens.size(3) // 2
+             assert positions.ndim == 3 and positions.shape[-1] == 2  # Batch, Seq, 2
++            # CUT3R gives pose tokens position -1; the CUDA kernel handles negatives, so offset the table here
++            lo = min(int(positions.min()), 0)
+             cos, sin = self.get_cos_sin(
+-                D, int(positions.max()) + 1, tokens.device, tokens.dtype
++                D, int(positions.max()) + 1, tokens.device, tokens.dtype, lo
+             )
++            positions = positions - lo
+             # split features into two along the feature dimension, and apply rope1d on each half
+             y, x = tokens.chunk(2, dim=-1)
+             y = self.apply_rope1d(y, positions[:, :, 0], cos, sin)
