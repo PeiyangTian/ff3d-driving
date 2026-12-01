@@ -16,7 +16,7 @@ n = int(sys.argv[2]) if len(sys.argv) > 2 else 8
 imgs = sorted(glob.glob(f"{img_dir}/*.jpg"))[:n]
 out_dir = f"{ROOT}/outputs/{os.path.basename(img_dir.rstrip('/'))}"
 os.makedirs(out_dir, exist_ok=True)
-dev = "mps" if torch.backends.mps.is_available() else "cpu"
+dev = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
 COLORS = {"car": (0.12, 0.47, 0.71), "pedestrian": (1.0, 0.5, 0.05)}
 
 proc = AutoProcessor.from_pretrained("IDEA-Research/grounding-dino-base")
