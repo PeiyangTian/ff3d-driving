@@ -1,0 +1,35 @@
+{
+ "features": {
+  "$ROOT/cs543/root/outputs/s10_p1_unidepth_v2_traincal/features/oracle_gt/unidepth_v2__native/shard000of004.npz": "b0ecf70f4ecaac0ac1388a3fa32075aa41f2519cbaf486a0ac48ff6d2d20aafb",
+  "$ROOT/cs543/root/outputs/s10_p1_unidepth_v2_traincal/features/oracle_gt/unidepth_v2__native/shard001of004.npz": "cb17ccc1f4061bdf025729d37810540dcf10737a96a3e9caf8f966193eea4b61",
+  "$ROOT/cs543/root/outputs/s10_p1_unidepth_v2_traincal/features/oracle_gt/unidepth_v2__native/shard002of004.npz": "46b2990c21daa1de6a2e4481666fc59185da930e00b7728bc7aa9a2618144959",
+  "$ROOT/cs543/root/outputs/s10_p1_unidepth_v2_traincal/features/oracle_gt/unidepth_v2__native/shard003of004.npz": "4e9afec9135d26f39893a2b411d666580651ef1a313a2135b746810d8d9b0883"
+ },
+ "n_before": 8970,
+ "n_after": 8970,
+ "clips": "$ROOT/cs543/runs/s1/lists/traincal.json",
+ "features_predeclared": [
+  "is_car",
+  "log_range",
+  "bearing",
+  "log_depth_median",
+  "ang_left",
+  "ang_right",
+  "ang_width",
+  "bearing_offset_bbox",
+  "elev_top",
+  "elev_bottom",
+  "elev_height",
+  "lateral_m",
+  "height_m",
+  "q05",
+  "q10",
+  "q25",
+  "q75",
+  "q90",
+  "q95",
+  "core_q10",
+  "core_q50",
+  "core_q90"
+ ]
+}

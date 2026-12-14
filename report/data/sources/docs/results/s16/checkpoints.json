@@ -1,0 +1,27 @@
+{
+ "metric3d_v2": {
+  "filename": "metric_depth_vit_giant2_800k.pth",
+  "revision": "80d2d1410afb4b23cd9d18c6be9144483d4b70b6",
+  "sha256": "22d64c4dec098fa56eb17b6f22b1fb7d16b4742c66a9c8ee73e7dae61c0d2a1b",
+  "bytes": 5510989187,
+  "backbone": "vit_giant2"
+ },
+ "moge2": {
+  "filename": "model.pt",
+  "revision": "645fabb53d03bef4aba84af20855c47b5dc0fe50",
+  "sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+  "bytes": 1323815904
+ },
+ "unik3d": {
+  "filename": "pytorch_model.bin",
+  "revision": "008aa54308b8bc142f74c9c7b098833aaede06bd",
+  "sha256": "d57216999406599e127af48ef0da0e72a0b90c66676be7801cf9e0f140220ff3",
+  "bytes": 1435478002
+ },
+ "depthpro": {
+  "filename": "depth_pro.pt",
+  "revision": "ccd1350a774eb2248bcdfb3be430e38f1d3087ef",
+  "sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+  "bytes": 1904446787
+ }
+}

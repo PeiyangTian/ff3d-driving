@@ -1,0 +1,30 @@
+\begin{figure}[tbp]\centering
+\begin{tikzpicture}[font=\small,
+box/.style={draw,rounded corners,align=center,minimum height=10mm,text width=25mm,inner sep=3pt},
+arr/.style={-{Stealth[length=2mm]},thick},train/.style={arr,dashed}]
+\node[box] (image) at (0,0) {Reference image};
+\node[box] (masks) at (3.2,0.8) {Grounding DINO\\and SAM 2.1\\or oracle masks};
+\node[box] (depth) at (3.2,-1.0) {Frozen depth\\Metric3D v2\\or UniDepth V2};
+\node[box] (surface) at (6.4,0) {Unproject masked\\depth into visible\\surface points};
+\node[box] (centre) at (9.5,0) {Lifting head\\box centre};
+\node[box] (score) at (12.6,0) {Confidence head\\ranking score};
+\draw[arr] (image.east)--(masks.west);
+\draw[arr] (image.east)--(depth.west);
+\draw[arr] (masks.east)--(surface.north west);
+\draw[arr] (depth.east)--(surface.south west);
+\draw[arr] (surface)--(centre);
+\draw[arr] (centre)--(score);
+\node[align=center,font=\footnotesize] (inputs) at (6.4,-1.35) {Camera intrinsics\\and calibration};
+\draw[arr] (inputs.north)--(surface.south);
+\node[align=center,font=\footnotesize] (speed) at (9.5,-1.35) {Vehicle speed};
+\draw[arr] (speed.north)--(centre.south);
+\node[draw,dashed,align=center,inner sep=3pt] (boxes) at (12.6,-1.9) {Training boxes};
+\draw[train] (boxes.west)--(10.8,-1.9)--(centre.south east);
+\draw[train] (boxes.north)--(score.south);
+
+\end{tikzpicture}
+\caption{Overview of the pipeline. A 2D mask selects the pixels of an object, a frozen depth model predicts
+their depth, and the masked depth is unprojected into 3D surface points. The lifting head converts these points
+into the centre of the object's 3D box, and the confidence head scores the result. Solid arrows show inference;
+dashed arrows show the annotated boxes that are used to fit the two heads.}\label{fig:pipeline}
+\end{figure}

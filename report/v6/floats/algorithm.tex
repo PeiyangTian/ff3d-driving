@@ -1,0 +1,22 @@
+\begin{algorithm}[tbp]
+\caption{Locating objects in one image, and fitting the two heads}
+\label{alg:pipeline}
+\begin{algorithmic}[1]\footnotesize
+\Require image $I$, intrinsics $K$, camera-to-vehicle transform $T_{e\leftarrow c}$, vehicle speed, frozen mask and depth models,
+         lifting head $(f_r, f_\theta)$, confidence head $g$
+\State $\mathcal{M} \gets$ masks of the cars and pedestrians in $I$  \Comment{Grounding DINO and SAM~2.1, or oracle masks}
+\State $D \gets$ depth map of $I$ from the frozen depth model
+\For{each mask $m \in \mathcal{M}$}
+  \State unproject the pixels of the eroded mask with $D$, $K$ and $T_{e\leftarrow c}$ (Eq.~1) and discard depth outliers
+  \State $a \gets$ anchor on the ray through the centre of the bounding box of $m$, at the median depth
+  \State $\phi \gets$ features of $m$, of $D$ in and around $m$, and of $a$, together with the vehicle speed
+  \State $\hat{c} \gets$ centre obtained from $a$ with the corrections $f_r(\phi)$ and $f_\theta(\phi)$ (Eq.~2)
+  \State $q \gets g(\phi, \text{2D score})$  \Comment{probability that $\hat{c}$ lies within 2\,m of the true centre}
+\EndFor
+\State \Return the centres $\hat{c}$ with their scores $q$
+\Statex \textbf{Fitting}, on training scenes only:
+\State run steps 1 to 6 on the training frames and match the masks to the annotated boxes
+\State fit $f_r$ and $f_\theta$ on the matched masks; choose the hyper-parameters by cross-validation with folds grouped by scene, then refit on all scenes
+\State label the out-of-fold estimates as true or false positives and fit $g$ on them
+\end{algorithmic}
+\end{algorithm}

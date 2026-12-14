@@ -1,0 +1,14 @@
+\begin{table}[tbp]\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Data used for fitting and for evaluation. Frames are the reference frames of the front camera; cars are
+counted within 50\,m and pedestrians within 40\,m. For KITTI the scene column counts raw drives.}
+\label{tab:data}
+\begin{tabular}{@{}llrrrr@{}}\toprule
+Dataset & Split and use & Scenes & Frames & Cars & Pedestrians \\
+\midrule
+nuScenes & training, heads (default) & \csname plCountvalue2837\endcsname & \csname plCountvalue2838\endcsname & \csname plCountvalue2839\endcsname & \csname plCountvalue2840\endcsname \\
+nuScenes & training, heads (larger budget) & \csname plCountvalue2846\endcsname & \csname plCountvalue2847\endcsname & \csname plCountvalue2849\endcsname & \csname plCountvalue2850\endcsname \\
+nuScenes & validation, all reported results & \csname plCountvalue2842\endcsname & \csname plCountvalue2843\endcsname & \csname plCountvalue2844\endcsname & \csname plCountvalue2845\endcsname \\
+KITTI & training, head fitted on KITTI & \csname plCountvalue2851\endcsname & \csname plCountvalue2852\endcsname & \csname plCountvalue2854\endcsname & \csname plCountvalue2855\endcsname \\
+KITTI & validation, transfer test & \csname plCountvalue2856\endcsname & \csname plCountvalue2857\endcsname & \csname plCountvalue2859\endcsname & \csname plCountvalue2860\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

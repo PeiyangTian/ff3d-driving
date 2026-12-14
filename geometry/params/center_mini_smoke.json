@@ -1,0 +1,56 @@
+{
+ "name": "center_mini_smoke",
+ "split": "mini_train",
+ "n_scenes_dims": 8,
+ "commit": "d36aa2c (filled in by hand: git cannot read this Windows worktree from WSL)",
+ "dims": {
+  "car": [
+   4.666125519699092,
+   1.98471015640469,
+   1.6985686002771845
+  ],
+  "pedestrian": [
+   0.7516584632212148,
+   0.7019775772491094,
+   1.762102269619871
+  ]
+ },
+ "dims_n": {
+  "car": 5051,
+  "pedestrian": 3657
+ },
+ "offsets": {
+  "car": {
+   "center_prior_fit": 1.6740177273495804,
+   "center_bbox_ray": 1.7010396606997746
+  },
+  "pedestrian": {
+   "center_prior_fit": 0.05351706528033142,
+   "center_bbox_ray": 0.04691965579620786
+  }
+ },
+ "run": "lidar_oracle/native",
+ "mask_source": "oracle_gt",
+ "clips": "/home/junti/projects/ReconLR/s2_root/outputs/clips.json",
+ "n_clips": 28,
+ "n_scenes_offsets": 3,
+ "offsets_n": {
+  "car": {
+   "center_prior_fit": 56,
+   "center_bbox_ray": 56
+  },
+  "pedestrian": {
+   "center_prior_fit": 77,
+   "center_bbox_ray": 77
+  }
+ },
+ "extent_fallback": {
+  "car": [
+   "border"
+  ],
+  "pedestrian": [
+   "border",
+   "occluded"
+  ]
+ }
+}

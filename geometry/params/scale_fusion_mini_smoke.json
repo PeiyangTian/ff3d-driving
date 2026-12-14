@@ -1,0 +1,190 @@
+{
+ "vggt": {
+  "fused_weighted": {
+   "bias": {
+    "ego": -0.08601842351005583,
+    "mono": 0.05783051629783524,
+    "ground": -0.11069133702547618
+   },
+   "weight": {
+    "ego": 387.8100929403307,
+    "mono": 436.7573177281123,
+    "ground": 189.96127151617196
+   },
+   "n": {
+    "ego": 17,
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.0,
+   "v_ego": 3.0,
+   "train_median_abs_log": 0.026340393880764368,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  },
+  "fused_weighted_can": {
+   "bias": {
+    "mono": 0.05783051629783524,
+    "ground": -0.11069133702547618
+   },
+   "weight": {
+    "mono": 436.7573177281123,
+    "ground": 189.96127151617196
+   },
+   "n": {
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.0,
+   "v_ego": 0.0,
+   "train_median_abs_log": 0.027977907174608393,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  }
+ },
+ "cut3r": {
+  "fused_weighted": {
+   "bias": {
+    "ego": -0.00828316610974294,
+    "mono": 0.05630258408119364,
+    "ground": -0.09909539617607582
+   },
+   "weight": {
+    "ego": 180.68124673067834,
+    "mono": 840.2600134937543,
+    "ground": 560.8891492188651
+   },
+   "n": {
+    "ego": 17,
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.0,
+   "v_ego": 0.0,
+   "train_median_abs_log": 0.01958999995310044,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  },
+  "fused_weighted_can": {
+   "bias": {
+    "mono": 0.05630258408119364,
+    "ground": -0.09909539617607582
+   },
+   "weight": {
+    "mono": 840.2600134937543,
+    "ground": 560.8891492188651
+   },
+   "n": {
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.0,
+   "v_ego": 0.0,
+   "train_median_abs_log": 0.02333754476080984,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  }
+ },
+ "mast3r": {
+  "fused_weighted": {
+   "bias": {
+    "ego": -0.014395887345735743,
+    "mono": 0.059703924939986136,
+    "ground": -0.016546480067168832
+   },
+   "weight": {
+    "ego": 1703.6524853360097,
+    "mono": 546.3863220246147,
+    "ground": 770.0256300764435
+   },
+   "n": {
+    "ego": 17,
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.0,
+   "v_ego": 0.0,
+   "train_median_abs_log": 0.010848084735576293,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  },
+  "fused_weighted_can": {
+   "bias": {
+    "mono": 0.059703924939986136,
+    "ground": -0.016546480067168832
+   },
+   "weight": {
+    "mono": 546.3863220246147,
+    "ground": 770.0256300764435
+   },
+   "n": {
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.8,
+   "v_ego": 0.0,
+   "train_median_abs_log": 0.019562846424548277,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  }
+ },
+ "monst3r": {
+  "fused_weighted": {
+   "bias": {
+    "ego": -0.012078219427239405,
+    "mono": 0.052875777815151084,
+    "ground": -0.0594842099373748
+   },
+   "weight": {
+    "ego": 3268.902831898492,
+    "mono": 1026.8129198789977,
+    "ground": 1042.681506654997
+   },
+   "n": {
+    "ego": 17,
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.0,
+   "v_ego": 0.0,
+   "train_median_abs_log": 0.018694263871365198,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  },
+  "fused_weighted_can": {
+   "bias": {
+    "mono": 0.052875777815151084,
+    "ground": -0.0594842099373748
+   },
+   "weight": {
+    "mono": 1026.8129198789977,
+    "ground": 1042.681506654997
+   },
+   "n": {
+    "mono": 28,
+    "ground": 28
+   },
+   "t_ground": 0.8,
+   "v_ego": 0.0,
+   "train_median_abs_log": 0.02423457887902375,
+   "n_clips": 28,
+   "n_scenes": 3,
+   "split": "mini_train",
+   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
+  }
+ }
+}

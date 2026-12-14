@@ -14,7 +14,7 @@ from PIL import Image
 from transformers import pipeline
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "datasets"))
-from nuscenes_io import OUT, frame, load_clips  # noqa: E402
+from nuscenes_io import OUT, clip_image_paths, load_clips  # noqa: E402
 
 clips = load_clips(sys.argv[1] if len(sys.argv) > 1 else None)
 out_dir = f"{OUT}/recon/dav2_metric"
@@ -26,7 +26,7 @@ for clip in clips:
     path = f"{out_dir}/{clip['clip_id']}.npz"
     if os.path.exists(path):
         continue
-    image = Image.open(frame(clip["sample_data_tokens"][clip["ref_index"]])["path"]).convert("RGB")
+    image = Image.open(clip_image_paths(clip)[clip["ref_index"]]).convert("RGB")
     torch.cuda.reset_peak_memory_stats()
     torch.cuda.synchronize()
     t0 = time.time()

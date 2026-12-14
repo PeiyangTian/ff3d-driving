@@ -1,0 +1,38 @@
+{
+ "data_object_calib.zip": {
+  "url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_calib.zip",
+  "sha256": "8f7777c2221d79fcb0303838d832311ad4d324c8b9d8243a8ec06952c72802bb",
+  "bytes": 26854811
+ },
+ "data_object_label_2.zip": {
+  "url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_label_2.zip",
+  "sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+  "bytes": 5601213
+ },
+ "devkit_object.zip": {
+  "url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/devkit_object.zip",
+  "sha256": "ce0b76b69c0c5f89690a0d65b7302bbbdb962a0c7e8aba6efc7050d1b04b4cf1",
+  "bytes": 63794
+ },
+ "data_object_image_2.zip": {
+  "url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_image_2.zip",
+  "sha256": "351c5a2aa0cd9238b50174a3a62b846bc5855da256b82a196431d60ff8d43617",
+  "bytes": 12569945557
+ },
+ "train": {
+  "url": "https://raw.githubusercontent.com/open-mmlab/OpenPCDet/master/data/kitti/ImageSets/train.txt",
+  "sha256": "b6417a1d9b18c8fdb085128e633d28ff321b7674a6d1b3841b8f43d865b281cb",
+  "n": 3712
+ },
+ "val": {
+  "url": "https://raw.githubusercontent.com/open-mmlab/OpenPCDet/master/data/kitti/ImageSets/val.txt",
+  "sha256": "657ac4bcc1e156e5b106a4ca18e1f88e012787ea1d2b5d0adeea97fee903fa86",
+  "n": 3769
+ },
+ "bootstrap": {
+  "unit": "raw_drive",
+  "mapping_sha256": "ca9a80524adbfbebc3179987e70a8dab1488a88ba368e77715d561c901196a54",
+  "permutation_sha256": "0976b8b4f876f538010a9690249b60c0766d852e23acd5e07b4c3e0bd70f305f",
+  "train_val_drive_overlap": 0
+ }
+}

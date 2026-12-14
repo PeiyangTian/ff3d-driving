@@ -1,0 +1,49 @@
+{
+  "radius": 2.0,
+  "candidates": [
+    {
+      "radius": 0.0,
+      "AP2": {
+        "car": 0.5520145731020792,
+        "pedestrian": 0.5014899923096666
+      },
+      "macro": 0.5267522827058729
+    },
+    {
+      "radius": 0.5,
+      "AP2": {
+        "car": 0.5611270135319532,
+        "pedestrian": 0.5209752895543235
+      },
+      "macro": 0.5410511515431383
+    },
+    {
+      "radius": 1.0,
+      "AP2": {
+        "car": 0.5754939764943067,
+        "pedestrian": 0.5335246687688219
+      },
+      "macro": 0.5545093226315643
+    },
+    {
+      "radius": 2.0,
+      "AP2": {
+        "car": 0.589805953363732,
+        "pedestrian": 0.5316493231540436
+      },
+      "macro": 0.5607276382588877
+    }
+  ],
+  "box_threshold": 0.15,
+  "seed": 543,
+  "training_images": 36192,
+  "rule": "Five scene-held-out folds for both heads; cross-camera-only suppression; official traincal macro AP@2; no val selection.",
+  "training_scenes": 150,
+  "training_scene_comparison": {
+    "identical": true,
+    "p2_scene_list_sha256": "17f799f9c2d9ad1bfb2b24e66c24b916772a31ee81438df704a6e2a53e2ec8c6",
+    "default_front_scene_list_sha256": "17f799f9c2d9ad1bfb2b24e66c24b916772a31ee81438df704a6e2a53e2ec8c6",
+    "hash_definition": "SHA-256 of UTF-8 compact JSON sorted scene names; comparison is scene membership",
+    "default_front_scene_source": "runs/s10/extended/scenes_150.json"
+  }
+}

@@ -1,0 +1,17 @@
+\begin{table}[tb]\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Recall of multi-frame models with a scale fitted to LiDAR and with a scale obtained without LiDAR
+(oracle masks, R@2 in \%, 95\% scene-bootstrap intervals). In this control the rule that converts the surface
+point into a centre was selected on training scenes for each model, so the values differ somewhat from
+Table~\ref{tab:main}, which uses the class offset for all models.}
+\label{tab:scale-controls}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Cars} & \multicolumn{2}{c}{Pedestrians} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & LiDAR-fitted & LiDAR-free & LiDAR-fitted & LiDAR-free \\
+\midrule
+VGGT & \csname selectedVggtCarLidar\endcsname & \csname selectedVggtCarFree\endcsname & \csname selectedVggtPedLidar\endcsname & \csname selectedVggtPedFree\endcsname \\
+MASt3R & \csname selectedMastCarLidar\endcsname & \csname selectedMastCarFree\endcsname & \csname selectedMastPedLidar\endcsname & \csname selectedMastPedFree\endcsname \\
+MonST3R & \csname selectedMonstCarLidar\endcsname & \csname selectedMonstCarFree\endcsname & \csname selectedMonstPedLidar\endcsname & \csname selectedMonstPedFree\endcsname \\
+Pi3 & \csname selectedPiCarLidar\endcsname & \csname selectedPiCarFree\endcsname & \csname selectedPiPedLidar\endcsname & \csname selectedPiPedFree\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

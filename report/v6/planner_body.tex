@@ -1,0 +1,396 @@
+% Report v6.7 main text (planner). v6.6 plus the second six-camera run (heads fitted on six cameras, duplicates merged).
+% Typeset WITHOUT rewording. Literal numbers; check each against the pinned sources.
+% \cite{name} = citation whose bib key the report stream fills in.
+% [VERIFY: ...] = fact the report stream must confirm in the pinned sources or the code; delete the
+%   tag when confirmed; if it does not hold, do NOT keep the sentence: list it in number_check.md
+%   with the correct fact and the planner rewrites it.
+% Float labels are those of EDITORIAL_PLAN.md. Section order of Section 4 changed in v6.1:
+%   4.1 protocol, 4.2 multi-frame, 4.3 single-image + head, 4.4 detectors, 4.5 weather and transfer,
+%   (4.6 surround, pending), 4.7 what limits the system, 4.8 fine-tuning caution.
+
+\begin{abstract}
+Feed-forward 3D reconstruction models regress depth, point maps and camera poses from one or a few images in a single network pass.
+We ask whether this geometry is accurate enough to replace LiDAR for a basic driving task, locating cars and pedestrians on the ground plane.
+On the nuScenes validation scenes (2,887 front-camera frames with 5,767 cars and 2,143 pedestrians), we lift the predicted depth inside each object mask to a bird's-eye-view centre and count an object as located when this centre lies within~2\,m of its annotated box centre.
+For the released multi-frame models the answer is no.
+Even with masks derived from the annotations and a scale fitted to LiDAR, VGGT, CUT3R, MASt3R and MonST3R locate only 34--50\% of cars, and the best newer model, Pi3, reaches 65\%.
+A simpler recipe does much better.
+Frozen single-image metric depth from Metric3D~v2, followed by a small gradient-boosted \emph{lifting head} that maps the visible surface of an object to its box centre, locates 81\% of cars and 80\% of pedestrians with the same masks and without LiDAR at test time. This is 10 to 13 points more than the trained monocular 3D detectors PGD and FCOS3D reach when each method gives one estimate per annotated object.
+Replacing the annotation-derived masks by those of a zero-shot 2D detector and ranking the estimates with a second small head gives a complete pipeline. On the front camera its average precision at 2\,m is level with that of PGD for cars (71.3 against 72.7) and higher for pedestrians (63.2 against 57.7). On all six cameras under the official nuScenes protocol it falls behind PGD for cars, even with heads refitted on the six cameras (62.1 against 70.3), and the multi-view detector Sparse4Dv3 is far ahead of both.
+The camera system still does not replace LiDAR. A simple reference built from the LiDAR points inside the same masks locates fewer cars and about as many pedestrians at the 2\,m tolerance, but where it has returns it is more precise, and almost all remaining misses of the camera system are range errors on distant objects.
+More training boxes, model ensembles, temporal filtering and our LiDAR-supervised fine-tuning do not remove these errors for cars, and fine-tuning on sparse LiDAR can imprint the scan pattern of the sensor on the predicted depth, a failure that the usual depth metric does not reveal.
+\end{abstract}
+
+%======================================================================
+\section{Introduction}
+
+A LiDAR sensor measures what a camera can only infer, the distance to every surface it sees, in metres.
+This is why many driving systems still carry one, even though cameras are cheaper, give denser measurements and are already fitted to most vehicles.
+Recent feed-forward 3D reconstruction models make the camera-only alternative look closer than before.
+DUSt3R, MASt3R, CUT3R, VGGT and their successors take a handful of uncalibrated images and regress dense depth, point maps and camera poses in a single forward pass, with little or no optimization \cite{dust3r,mast3r,cut3r,vggt}.
+Single-image metric depth models such as UniDepth~V2 and Metric3D~v2 sit at the one-view end of the same family, since they also predict metric geometry in one pass \cite{unidepthv2,metric3dv2}.
+If the geometry these models produce were accurate on the road, a camera could take over the first job of a LiDAR sensor: to tell where things are.
+
+This report tests that idea on a deliberately basic task.
+For every car and pedestrian that the front camera of a nuScenes vehicle \cite{nuscenes} sees, we estimate the centre of its 3D box on the ground plane and count the object as located when the estimate is within~2\,m of the annotation.
+The pipeline is simple enough to take apart (\cref{fig:pipeline}).
+A 2D mask selects the pixels of the object, a pretrained model predicts their depth, the pixels are unprojected into 3D, and the visible surface is converted into a box centre.
+Because the stages are separate, errors can be attributed.
+Masks derived from the annotated boxes, which we call \emph{oracle masks}, remove 2D detection errors, a scale fitted to LiDAR removes the scale ambiguity of reconstruction models, and what remains is the quality of the predicted depth and of the surface-to-centre conversion.
+We first study the pipeline with these aids and then remove them one at a time, until the system needs neither LiDAR nor annotations at test time and can be compared with trained camera detectors.
+As the reference for what LiDAR provides we use the LiDAR points that fall inside the same masks, converted by the same rules.
+
+\input{v6/floats/pipeline}
+
+The released multi-frame models do not pass this test.
+Even with oracle masks and a scale fitted to LiDAR, the four models with which this project started, VGGT, CUT3R, MASt3R and MonST3R, locate only 34--50\% of cars within~2\,m, and the best newer model, Pi3, reaches 65\%.
+A longer history adds parallax and helps static cars, but the models remain far below the single-image system described next, so they cannot be used as they are.
+
+A much simpler system does better.
+Single-image metric depth models predict depth in metres, so no scale has to be recovered, and a small learned head can correct the systematic offset between the visible surface of an object and the centre of its box.
+With Metric3D~v2 as a frozen backbone and a gradient-boosted lifting head fitted on the boxes of 150 training scenes, 81\% of cars and 80\% of pedestrians are located within~2\,m, with oracle masks but without LiDAR at test time. This is 10 to 13 points more than the monocular 3D detectors PGD \cite{pgd} and FCOS3D \cite{fcos3d} reach when each method contributes one estimate per object.
+The oracle masks can then be replaced by those of a zero-shot 2D detector. A second small head, the confidence head, ranks the estimates, and the pipeline, which now uses no annotation at test time, reaches an average precision at 2\,m of 71.3 for cars and 63.2 for pedestrians on the front camera. PGD, with the duplicate suppression of its standard evaluation, reaches 72.7 and 57.7, so the pipeline is level with it for cars and ahead for pedestrians. The result does not carry over to the full benchmark: on all six cameras and under the official nuScenes protocol the pipeline, even with its heads refitted on the six cameras, is 8 points behind PGD for cars and level with it for pedestrians, and the multi-view detector Sparse4Dv3 \cite{sparse4dv3} is far ahead of both.
+The camera system is nevertheless not a replacement for LiDAR. With oracle masks it locates more cars within~2\,m than our LiDAR reference and about as many pedestrians, but the reference fails mainly where it has few returns. With the same lifting head, the median error of the LiDAR reference is 0.51\,m for cars and 0.16\,m for pedestrians, against 0.73\,m and 0.80\,m for the camera.
+
+What remains is an error in range.
+A control that substitutes the true range of each object for the predicted one recovers almost every miss, whereas substituting the true direction recovers almost none.
+We tried the obvious remedies: more training boxes, ensembles of depth models, filtering along object tracks, and fine-tuning the depth model with LiDAR supervision. None of them removes the range error for cars, whereas a better frozen depth backbone reduces it at once.
+The fine-tuning experiment also produced a cautionary result.
+Supervision at sparse LiDAR points cut the standard depth error by more than half yet made localization worse, because the network had learned the scan pattern of the sensor.
+
+In summary, this report makes three contributions. The first is a controlled evaluation of fourteen released geometry models as a replacement for LiDAR in object localization, on all 150 nuScenes validation scenes and with scale, depth and surface-to-centre errors separated. The second is a simple recipe that needs no LiDAR at test time, frozen metric depth with two small gradient-boosted heads, which locates annotated objects more reliably than two trained monocular 3D detectors at the 2\,m tolerance, together with end-to-end comparisons on the front camera and on the official six-camera benchmark that show where the recipe matches these detectors and where it does not. The third is an analysis of what limits this recipe and of what does not help. It includes a failure of LiDAR-supervised fine-tuning, in which the network learns the scan rows of the sensor, and a simple cropping test that exposes it.
+
+%======================================================================
+\section{Related work}
+
+\paragraph{Feed-forward reconstruction.}
+DUSt3R \cite{dust3r} showed that a transformer can regress pixel-aligned point maps for an image pair, and MASt3R \cite{mast3r} added dense matching.
+MonST3R \cite{monst3r} adapts this design to scenes with motion, CUT3R \cite{cut3r} processes a stream of frames with a persistent state, and VGGT \cite{vggt} predicts cameras, depth and point maps for many views at once.
+Pi3 \cite{pi3}, VGGT-$\Omega$ \cite{vggt_omega} and MapAnything \cite{mapanything} are more recent members of the family.
+These models are usually evaluated on reconstruction, pose and depth benchmarks, whereas we ask an object-level question: is their output accurate enough to locate cars and pedestrians?
+Driving-specific variants such as DVGT \cite{dvgt} are trained on driving data that include nuScenes, so their nuScenes results would not be zero-shot; we study the released general-purpose checkpoints.
+
+\paragraph{Metric depth from one image.}
+UniDepth~V2 \cite{unidepthv2}, Metric3D~v2 \cite{metric3dv2}, UniK3D \cite{unik3d}, Depth Pro \cite{depthpro}, MoGe-2 \cite{moge2} and the metric versions of Depth Anything \cite{depthanything2,depthanything3} predict depth in metres from a single image and handle different cameras explicitly.
+Using estimated depth as a substitute for LiDAR points has a history in pseudo-LiDAR detection, where depth errors on distant objects were identified as the main weakness \cite{pseudolidarpp}.
+Our range analysis shows that this weakness is still the limiting factor with current foundation models.
+
+\paragraph{Camera-based 3D detection.}
+FCOS3D \cite{fcos3d} and PGD \cite{pgd} regress 3D boxes from a single image and are trained with 3D box labels on nuScenes; we use both as baselines.
+Stronger camera systems combine six surround cameras with temporal fusion and depth supervision \cite{li2023bevdepth,park2022solofusion}; we use Sparse4Dv3 \cite{sparse4dv3} as a representative of this group.
+Closer to our pipeline, recent open-vocabulary detectors lift 2D detections to 3D with the help of pretrained 2D and depth models \cite{yao2026ovmono3d,yang2025mood}.
+Our lifting head addresses the same step with a much smaller model that predicts only a centre, and this simplicity is what makes the error analysis of \cref{sec:experiments} possible.
+
+%======================================================================
+\section{Approach}\label{sec:approach}
+
+\subsection{Setting and overview}
+
+The input is a reference image from the front camera with its intrinsic matrix $K$; models that use several frames also receive the seven preceding frames of the 12\,Hz camera stream.
+For every object, the pipeline outputs a centre on the ground plane in the vehicle frame and a confidence score.
+The pipeline has four stages (\cref{fig:pipeline}), and \cref{fig:stages} shows their intermediate results on one validation frame.
+First, a segmentation model provides one mask per object.
+Second, a pretrained geometry model predicts a depth map for the reference image; each model receives the image at its own input resolution, and its depth is mapped back to the original image.
+Third, the masked depth is unprojected and reduced to one robust surface point.
+Fourth, this geometry is converted into the centre of the object, either by a fixed rule or by a learned lifting head, and a confidence head scores the result.
+In the main pipeline all pretrained models stay frozen and only the two heads are fitted; \cref{alg:pipeline} summarizes inference and fitting.
+
+\input{v6/floats/stages}
+
+We use two kinds of masks.
+The oracle masks of the analysis are obtained by prompting SAM~2.1 \cite{sam2} with the projected ground-truth boxes, which gives one mask per annotated object and removes 2D detection errors.
+For the end-to-end system, the zero-shot detector Grounding DINO \cite{groundingdino} proposes boxes from text prompts and SAM~2.1 turns them into masks, so that no annotation is used at test time; the prompts name ten object classes of nuScenes, and the detector is run on the full image and on two zoomed views (Appendix~\ref{app:implementation}).
+The score threshold of the detector, 0.15, is chosen on training scenes.
+
+\subsection{From masked depth to a surface point}
+
+Let $D$ be the predicted depth map of the reference image, measured along the optical axis, let $p=(u,v)$ be a pixel and $\tilde p=[u,v,1]^{\top}$ its homogeneous coordinates.
+The pixel is unprojected into the vehicle frame as
+\begin{equation}
+\mathbf{x}(p) = T_{e\leftarrow c}\bigl(s\,D(p)\,K^{-1}\tilde p\bigr),
+\label{eq:unproject}
+\end{equation}
+where $T_{e\leftarrow c}$ is the calibrated transform from the camera to the vehicle and $s$ is a scale factor.
+Metric depth models predict metres, so $s=1$.
+Multi-frame reconstruction models predict geometry up to an unknown scale.
+For these we fit the scale to the LiDAR sweep of the same frame, $s_{\mathrm{L}}=\operatorname{median}_{p\in B}\, z_{\mathrm{L}}(p)/D(p)$, where $z_{\mathrm{L}}$ is the depth of a projected LiDAR point and $B$ is the set of pixels that have a LiDAR return and lie outside all object masks.
+This uses LiDAR at test time and is therefore not a deployable system.
+It is a diagnostic that takes scale out of the comparison, so that the errors that remain can be attributed to the predicted depth itself.
+
+Depth predictions are unreliable at object boundaries, where foreground and background mix.
+We therefore erode each mask by 5 pixels, unless fewer than 30 pixels would remain, and keep only the pixels whose depth lies within $3\sigma$ of the median depth of the mask, where $\sigma$ is the median absolute deviation scaled to match a standard deviation.
+The surface point of the object is the coordinate-wise median of the remaining unprojected pixels.
+
+This point lies on the visible side of the object, not at its centre.
+The simplest correction, which we use as a baseline and call the \emph{class offset}, pushes the point away from the camera along its viewing ray by a fixed distance of 0.98\,m for cars and 0.34\,m for pedestrians, half the mean box width of the class in nuScenes. The two constants are priors and are not fitted to our data.
+
+\input{v6/floats/algorithm}
+
+\subsection{Lifting head}\label{sec:lifting}
+
+A fixed offset ignores most of what determines the distance between the visible surface and the box centre, such as the viewing direction, the size of the object, occlusion and truncation, and it cannot correct the systematic errors of the depth model, which grow with range.
+The lifting head learns this conversion from annotated boxes.
+Its starting point is an anchor that is defined in the same way for every mask: the point on the calibrated ray through the centre of the mask's bounding box, at the robust median depth of the mask.
+Seen from the camera centre and projected onto the horizontal plane of the camera, the anchor has range $r_a$ and bearing $\theta_a$, and the head predicts a multiplicative correction of the range and an additive correction of the bearing,
+\begin{equation}
+\hat r = r_a\,\exp\bigl(f_r(\phi)\bigr), \qquad
+\hat\theta = \theta_a + f_\theta(\phi).
+\label{eq:head}
+\end{equation}
+The corrected point is then transformed to the vehicle frame with $T_{e\leftarrow c}$.
+The two functions $f_r$ and $f_\theta$ are gradient-boosted regression trees, trained on the targets $\log(r_{\mathrm{GT}}/r_a)$ and $\operatorname{wrap}(\theta_{\mathrm{GT}}-\theta_a)$ computed from the annotated box centres.
+The logarithmic range target matches the fact that depth errors are roughly proportional to distance.
+The feature vector $\phi$ describes the mask and the depth around it: the position, area and angular extent of the mask, whether it touches the image border, quantiles of the depth inside the mask and in a ring around it, the image row where the object meets the ground, and the object class.
+The head also receives the vehicle speed from the wheel sensors, an input with little effect: in a matched pair of heads with and without it, car recall is 81.1\% and 81.2\%.
+Hyper-parameters are chosen by cross-validation with folds grouped by scene, and the final head is refitted on all training scenes.
+The head has no image encoder of its own and leaves the depth model untouched, so it can be fitted on a CPU.
+For the experiments with oracle masks the head is fitted on oracle masks; for the end-to-end system it is fitted on detector masks of the training scenes that are matched to annotated objects.
+
+\subsection{Confidence head}
+
+A detector needs a score to rank its outputs.
+The score of the 2D detector says how likely it is that a box contains a car, not how likely it is that the centre lifted from it is correct. A distant, partly hidden car with a confident 2D box is exactly the case in which the lifted centre tends to be wrong.
+We therefore fit a second gradient-boosted model, a classifier that predicts the probability that the lifted centre lies within~2\,m of a ground-truth centre.
+It uses the features of the lifting head together with the 2D detection score, and it is trained on out-of-fold predictions of the lifting head on the detector masks of the training scenes, each labelled by whether it counts as a true positive under the matching rule of the evaluation.
+At test time this probability replaces the 2D score as the ranking score, and the predicted centre is left unchanged.
+We also tested the suppression of duplicate estimates on training scenes; it brought no gain there, so none is applied.
+
+%======================================================================
+\section{Experiments}\label{sec:experiments}
+
+\subsection{Data, metrics and protocol}
+
+We use nuScenes \cite{nuscenes} with its official split.
+The evaluation set consists of 2,887 reference frames from all 150 validation scenes: every second front-camera keyframe for which the seven preceding frames of the 12\,Hz camera stream are available.
+It contains 5,767 cars within 50\,m and 2,143 pedestrians within 40\,m (\cref{tab:data}); an object is evaluated when its box centre projects into the image and it has at least one LiDAR or radar return, the condition that the nuScenes detection benchmark also applies.
+Everything that is fitted or chosen, including the heads, their hyper-parameters, the depth backbone and all thresholds, uses training scenes only.
+Three validation scenes were inspected while the pipeline was developed; without them the recall of the main configuration changes from 81.1\% to 81.3\% for cars and from 80.0\% to 79.1\% for pedestrians, and its advantage over the detectors remains.
+Unless stated otherwise the heads are fitted on 150 training scenes (2,898 reference frames with 6,290 cars and 2,680 pedestrians), and a larger budget uses all 700 training scenes (13,508 frames, 42,209 objects).
+KITTI \cite{kitti} serves as a second dataset to test transfer.
+
+\input{v6/floats/data}
+
+The main measure is the recall within~2\,m, written R@2: the share of annotated objects whose estimated centre lies within~2\,m of the centre of the annotated box on the ground plane.
+We also report the median centre error.
+For systems that produce their own detections we report the average precision at 2\,m (AP@2m) with the matching rule of the nuScenes detection benchmark, in which predictions are processed in order of decreasing score and a prediction is a true positive when it lies within~2\,m of a ground-truth centre that has not been matched yet.
+All intervals are 95\% bootstrap intervals over scenes (over raw drives for KITTI) with 1,000 resamples, and differences between two methods are paired: they are computed on the same resampled scenes and from unrounded values, so a quoted difference can deviate by 0.1 from the difference of two printed numbers.
+We call a difference clear when its interval excludes zero.
+
+Two references put the numbers in context.
+The first is LiDAR itself, in the form of the LiDAR points inside the same masks, converted to a centre by the same rules.
+This measures how well sparse returns locate an object within our pipeline; it is not a LiDAR detector, which would exploit the whole point cloud, so it is a floor on what LiDAR offers rather than a ceiling.
+The second reference consists of the monocular 3D detectors PGD and FCOS3D, with their public checkpoints trained on the nuScenes training set; \cref{sec:surround} adds the multi-view detector Sparse4Dv3.
+A last remark concerns the depth backbones. We developed the recipe with UniDepth~V2 and compared backbones afterwards; this comparison, made on training scenes, selected Metric3D~v2, which the headline results use. Several supporting experiments were run with UniDepth~V2 only, and we say so wherever it applies.
+
+\subsection{Released multi-frame reconstruction models}\label{sec:multiframe}
+
+\input{v6/floats/temporal}
+
+We begin with the question of the title in its most favourable form.
+The reconstruction models receive oracle masks, their scale is fitted to LiDAR, and the surface point is converted with the class offset, so that neither 2D detection nor scale can be blamed for an error.
+Group (a) of \cref{tab:main} shows the result.
+VGGT, CUT3R, MASt3R and MonST3R, the four models with which the project started, locate between 34.0\% (CUT3R) and 49.9\% (MASt3R) of cars within~2\,m, with median errors of 2 to 4\,m; MASt3R and MonST3R are pairwise models, which we run on pairs of the reference frame with each context frame, without their global alignment.
+The newer models are better, and Pi3 reaches 65.1\% for cars and 64.5\% for pedestrians.
+The LiDAR reference locates 66.6\% of cars and 80.3\% of pedestrians under the same rule.
+It is weak for cars, because distant cars receive few returns, and Pi3 comes within two points of it, but for pedestrians every reconstruction model is far below it, and all of them are far below the single-image system of the next section.
+A wrong global scale cannot explain these results, because the scale was fitted to LiDAR. Nor can the rule that converts the surface point into a centre, since the same rule gives the LiDAR reference its 66.6\% and, in the next section, single-image depth its 72.5\%. The difference therefore lies in the depth that the models predict.
+The conclusion does not depend on the LiDAR fit either. When the scale is instead obtained without LiDAR, by fusing wheel odometry, the ground plane, monocular metric depth and class sizes with weights fitted on training scenes, the recall of the four models for which we ran this control (VGGT, MASt3R, MonST3R and Pi3) changes by less than two points (\cref{tab:scale-controls} in Appendix~\ref{app:results}).
+
+\input{v6/floats/main}
+
+Multi-frame models should benefit from a longer history, because a moving camera sees a static object from different positions.
+\Cref{fig:temporal} shows that they do, but mainly for static cars, by which we mean cars whose annotated speed is at most 0.5\,m/s.
+Compared with a single image, eight frames spread over 4.67\,s raise the recall of VGGT by 15.9 points for static cars and give no clear change for moving cars; for Pi3 the gain for static cars is 12.6 points, and moving cars improve as well.
+Most of this gain is reached with about two seconds of history; doubling the span from 2.33 to 4.67\,s adds less than one point.
+We attribute the limited effect to the geometry of driving.
+The vehicle moves mostly along its optical axis, so the objects ahead of it show little parallax, and the objects that matter most often move themselves, which breaks the static-scene assumption behind multi-view geometry.
+
+
+
+\subsection{Single-image metric depth with a lifting head}\label{sec:single}
+
+Single-image metric depth models need no scale fit.
+With its native scale and the same class offset, UniDepth~V2 locates 72.5\% of cars and 63.0\% of pedestrians (group (b) of \cref{tab:main}).
+From one image and without LiDAR, it thus locates more cars than any multi-frame model with LiDAR-fitted scale, and about as many pedestrians as the best of them.
+
+The lifting head improves both classes, and the choice of the depth backbone then makes a large difference.
+Replacing the class offset by the lifting head raises UniDepth~V2 to 76.0\% for cars and 74.8\% for pedestrians.
+We applied the identical head recipe to seven frozen metric depth models (group (c)), and car recall ranges from 60.8\% for Depth Pro to 81.1\% for Metric3D~v2.
+Metric3D~v2 was selected on training scenes, and on the validation scenes it is clearly better than UniDepth~V2, by 5.1 points for cars (paired interval [3.8, 6.4]) and by 5.3 points for pedestrians ([3.5, 7.0]); its median centre error is 0.73\,m for cars and 0.80\,m for pedestrians.
+Fitting the head on all 700 training scenes instead of 150 adds one to two points (82.2\% and 81.7\%).
+
+At the 2\,m tolerance the recall of the Metric3D~v2 head is close to that of the LiDAR reference for pedestrians and higher for cars, but this does not mean that the camera matches LiDAR.
+The reference converts sparse returns with simple rules and fails mainly where returns are missing; Appendix~\ref{app:results} repeats the comparison for the objects with at least five returns.
+Where it has returns, LiDAR is much more precise: with the same lifting head, its median error is 0.51\,m for cars and 0.16\,m for pedestrians.
+The camera system reaches the coarse tolerance; it does not reach the precision.
+
+\subsection{Comparison with trained camera detectors}\label{sec:detectors}
+
+A detector and our pipeline do not produce the same kind of output, which makes a naive comparison misleading.
+The raw output of PGD for the front camera contains about 8.5 boxes per annotated car, and the recall computed over all of these boxes, 89\%, is reached at a precision of about 10\%.
+Set against a pipeline that gives one estimate per object, this number would favour the detector for a reason that has nothing to do with localization accuracy.
+We therefore compare in two ways that treat both sides alike.
+
+The first comparison isolates localization.
+For every oracle mask we take the highest-scoring detector output whose projected 3D centre falls inside the mask, so that the detector, like our pipeline, contributes one estimate per object, and an object without such an output counts as a miss.
+Under this rule PGD locates 70.8\% of cars and 68.5\% of pedestrians, and FCOS3D 70.4\% and 67.4\% (group (d) of \cref{tab:main}).
+The Metric3D~v2 head is ahead by 10.3 points for cars (paired interval [8.5, 12.1]) and by 11.6 points for pedestrians ([9.0, 14.6]), and in \cref{fig:range} its recall is higher in every range bin beyond 10\,m, with a gap that widens with range.
+This comparison is favourable to our pipeline in one respect: its masks come from the annotations, whereas a detector must find the object, and 6.2\% of cars and 8.2\% of pedestrians have no PGD output inside their mask.
+An alternative association by box overlap gives 73.2\% and 68.2\% for PGD and leads to the same conclusion. Both use the raw outputs of the detectors, which is the favourable choice for them: after the duplicate suppression described next, PGD locates 69.8\% of the cars and 66.2\% of the pedestrians.
+
+\input{v6/floats/range}
+
+The second comparison is end to end and uses no oracle masks, so it is free of this asymmetry.
+Our pipeline takes its masks from the zero-shot detector, ranks its estimates with the confidence head, and is scored by average precision like any detector (\cref{tab:e2e}, \cref{fig:pr}).
+For the detectors we apply the duplicate suppression of their standard nuScenes evaluation, a non-maximum suppression in bird's-eye view, to their front-camera outputs.
+This step matters: scored on the raw outputs, PGD reaches only 68.8 for cars and 48.3 for pedestrians, because its duplicates count as false positives.
+For cars the two systems are level, with an AP@2m of 71.3 for the pipeline against 72.7 for PGD (paired difference $-1.4$ points, interval [$-4.2$, 1.3]); with heads fitted on 700 scenes the pipeline reaches 72.9.
+For pedestrians the pipeline is ahead, with 63.2 against 57.7 (5.5 points, [1.1, 9.8]).
+At a precision of 0.7 it recalls 76.1\% of the cars and 72.0\% of the pedestrians, against 79.1\% and 62.9\% for PGD.
+The confidence head is essential for this result.
+In an earlier configuration with UniDepth~V2 and a fixed box threshold of 0.30, ranking the estimates by the score of the 2D detector gave a car AP@2m of 48.6, and ranking the same estimates with the confidence head gave 62.7.
+At the other matching distances PGD has the higher car AP throughout, clearly so at 0.5\,m and 4\,m, while the pipeline is clearly ahead for pedestrians at 0.5\,m and 1\,m and level at 4\,m (\cref{tab:additional-ap} in Appendix~\ref{app:results}). FCOS3D is behind the pipeline at 2\,m in both classes (68.2 and 54.2).
+The zero-shot 2D stage has a cost as well, since 4.1\% of cars and 13.5\% of pedestrians receive no usable mask.
+\Cref{fig:gallery} shows example results in three scenes, and a video with results on complete clips is available at \VideoURL{}.
+
+\input{v6/floats/e2e}
+
+\input{v6/floats/pr}
+
+\input{v6/floats/gallery}
+
+The two sides of this comparison differ in what they use, and the result should be read accordingly.
+PGD and FCOS3D are single-image detectors from 2021, trained end to end with 3D boxes from all six cameras of the 700 training scenes, and they predict complete boxes with size and heading.
+Our pipeline outputs centres only, and its heads are fitted on front-camera boxes of 150 scenes.
+It relies, however, on frozen models far larger than these detectors: a ViT-giant depth network, an open-vocabulary detector and a segmentation model. \Cref{sec:surround} repeats the comparison on all six cameras.
+
+\subsection{Weather, lighting and transfer}\label{sec:conditions}
+
+The validation scenes can be grouped by the weather and lighting noted in their descriptions, which gives 111 scenes in clear daylight, 24 in rain and 15 at night (\cref{tab:conditions}).
+With oracle masks, the Metric3D~v2 head shows no drop in rain, with a car recall of 81.5\% in both groups.
+At night it is lower, at 76.9\%, but the group is small and the interval wide.
+In each of the three groups the head is clearly ahead of PGD on the same objects, by 9.7 points in daylight, 12.9 in rain and 9.2 at night; even the widest of the three paired intervals, [4.8, 14.4] at night, excludes zero.
+End to end the two systems stay level in all three groups.
+The car AP@2m of our pipeline is 72.3 in daylight, 71.9 in rain and 62.3 at night, against 74.0, 71.5 and 64.6 for PGD, and none of the three paired differences is clear.
+Both lose about ten points at night; for our pipeline a likely contributor is the zero-shot 2D detector, which leaves 12.0\% of the cars without a mask at night, against 3.4\% in daylight.
+For pedestrians the rain and night groups contain only 87 and 10 objects, too few to draw conclusions.
+VGGT, by contrast, locates more cars at night than in daylight (58\% against 40\%); the groups also differ in traffic, speed and range, so we do not read this as an effect of lighting.
+
+\input{v6/floats/conditions}
+
+Because the head is learned, we also ask how specific it is to its training data.
+These transfer tests use oracle masks and a camera-only variant of the head, without the speed input and other camera-specific features, and most of them were run with UniDepth~V2.
+Within nuScenes the head transfers well: applied to the rear and front-left cameras, a head fitted on the front camera is 0.9 and 2.9 points behind a head fitted on the target camera (\cref{tab:transfer} in Appendix~\ref{app:results}).
+Across datasets the transfer is partial.
+On KITTI, without any KITTI label and with the error measured in the horizontal plane of the camera, the nuScenes heads locate 81.2\% of cars and 85.7\% of pedestrians with Metric3D~v2 and 73.7\% and 81.2\% with UniDepth~V2, so the advantage of the better backbone carries over.
+With UniDepth~V2, however, the transferred head locates fewer cars than a single offset per class that was fitted on nuScenes and carried over (78.3\%), and a head fitted on KITTI boxes is 11 points better.
+The head probably learns part of the annotation convention and object statistics of its dataset, so a new domain needs some labelled boxes to reach full accuracy.
+
+\subsection{All six cameras and the official benchmark}\label{sec:surround}
+
+The comparisons so far use the front camera and our own protocol.
+To place the pipeline on the public scale, we ran it on all six cameras of the 6,019 validation keyframes, one camera at a time, and scored the pooled estimates with the official nuScenes detection toolkit (\cref{tab:surround}).
+Since the pipeline predicts centres only, we report the average precision of cars and pedestrians at the four matching distances of the benchmark, which depends on the centres alone, and none of its composite scores.
+
+\input{v6/floats/surround}
+
+In a first run nothing was adapted: the depth model, the masks and the two heads are those of the front-camera experiments, the heads have never seen the five other cameras, and estimates of the same object from two neighbouring cameras are not merged.
+In this setting the picture changes for cars.
+The pipeline reaches an AP of 55.8 at 2\,m, against 70.3 for PGD and 65.1 for FCOS3D, although on the front camera it was level with PGD.
+Two handicaps of this run are easy to remove. In a second run we therefore fitted the two heads on all six cameras of the 150 training scenes and merged duplicates across cameras: when estimates of one class from two different cameras lie within 2\,m of each other, only the higher-ranked one is kept, and this radius was selected on the training scenes.
+The adaptation raises the car AP at 2\,m by 6.3 points to 62.1 (paired interval [5.7, 7.0]) and the pedestrian AP by 2.1 points to 58.5 ([1.2, 3.1]).
+For pedestrians the adapted pipeline is level with PGD at 2\,m (58.5 against 56.9, a difference whose interval, [$-0.1$, 3.9], includes zero), clearly ahead of it at 0.5\,m and 1\,m, and clearly behind it at 4\,m.
+For cars it closes less than half of the gap.
+PGD remains clearly ahead at all four distances, by 8.2 points at 2\,m ([6.0, 10.2]), and FCOS3D is ahead by 3.1 points ([1.2, 5.0]).
+A possible cause of the remainder is truncation, since cars that pass close to the side cameras are cut by the image border, but we did not test this.
+
+The table also shows the distance to a current system.
+Sparse4Dv3 \cite{sparse4dv3} fuses the six cameras over time and is trained end to end on nuScenes; it reaches 79.0 for cars and 71.0 for pedestrians at 2\,m, and at 0.5\,m its car AP is 38.7 against 10.7 for our adapted pipeline.
+On the full benchmark the pipeline is therefore not a competitive detector, and its value lies in what it reveals about the frozen geometry models.
+
+\subsection{What limits the system}\label{sec:limits}
+
+We now return to the main system on nuScenes and ask what its remaining misses have in common. Nearly all of them are errors in range.
+In a control experiment we replaced the predicted range of each object by its true range and kept the predicted bearing (its direction in the ground plane).
+All but one of the 1,091 cars that the Metric3D~v2 head misses are then located, and all but two of the 428 missed pedestrians. Substituting the true bearing instead leaves 1,068 of the car misses and all 428 pedestrian misses in place.
+At the 2\,m tolerance the direction of an object is thus determined well enough by its mask, and its distance is not.
+\Cref{fig:range} shows where the range errors occur.
+Car recall is 94.0\% between 10 and 20\,m, 86.6\% between 20 and 30\,m, and falls to 67.8\% between 40 and 50\,m; about 94\% of the missed cars, and a similar share of the missed pedestrians, are more than 20\,m away.
+
+We tried several ways to reduce the range error without changing the depth backbone, and none of them changed car recall by much more than one point.
+More training data for the head has little effect.
+With Metric3D~v2, going from 150 to 700 scenes adds one to two points, and in an experiment with UniDepth~V2, fitting the head on every keyframe of all six cameras, about 448,000 object observations, slightly lowered car recall and raised pedestrian recall by about two points.
+A median ensemble of three depth models, selected on training scenes, reaches 80.7\% against 81.1\% for Metric3D~v2 alone.
+Filtering the estimates of the UniDepth~V2 head along object tracks with a causal constant-velocity filter changes car recall by $-0.1$ points, and even offline smoothing over the whole track adds less than a point for cars, although it helps pedestrians by 6 points.
+Much of the range error of an object stays constant over time, which helps to explain why averaging does not remove it.
+The head itself does not appear to be the bottleneck: the same conversion fed with LiDAR depth gives a median error of 0.51\,m for cars, and a better depth backbone improved car recall by five points at once, whereas a training set more than four times larger added about one.
+
+\subsection{A caution on LiDAR-supervised fine-tuning}\label{sec:finetune}
+
+The direct remedy would be to adapt the depth model to the domain with LiDAR supervision, and this experiment produced the most instructive failure of our study.
+We fine-tuned UniDepth~V2 with low-rank adapters \cite{lora} and a trainable decoder for 20,000 steps on the 527 training scenes that serve neither for fitting the heads nor for monitoring the training. This \emph{first recipe} uses the loss
+\begin{equation}
+\mathcal{L}_{\log} = \frac{1}{|\mathcal{V}|}\sum_{p\in\mathcal{V}} \bigl|\log D(p)-\log z_{\mathrm{L}}(p)\bigr|
+\end{equation}
+over the set $\mathcal{V}$ of pixels with a projected LiDAR return.
+By the standard measure the fine-tuning was a success, since the absolute relative depth error at the LiDAR pixels of the validation scenes fell from 0.086 to 0.033.
+Localization, however, became much worse.
+Car recall with the class offset fell from 72.5\% to 40.0\%. A lifting head fitted on the fine-tuned depth could not repair the damage: it reached 65.7\% where a head fitted on the frozen depth reached 76.5\%, a paired difference of 10.8 points with the interval [8.8, 13.0] (this comparison used a slightly different matching procedure, described in Appendix~\ref{app:results}).
+\Cref{fig:rings} shows the reason.
+A spinning LiDAR samples the image along a few fixed rows, and the network learned accurate depth on these rows only; between and above them the depth collapsed, and distant objects were placed far too near.
+The standard metric cannot see this, because it evaluates exactly the pixels that were supervised.
+A simple test can.
+When the top 37 pixel rows of the image are cut off, so that the scan rows fall on different rows of the network input, the error of the fine-tuned model rises to 0.088, the level of the frozen model, whose own error barely changes (0.086 to 0.090).
+Corrected recipes, which freeze the decoder, keep the relative depth structure of the frozen model or apply geometric augmentation that moves the scan rows, remove the stripes.
+They bring no clear gain for cars (76.9\% against 76.0\% for the frozen model), although some of them help pedestrians by up to 3.5 points (\cref{tab:adaptation} in Appendix~\ref{app:results}).
+VGGT, fine-tuned with the first recipe, showed a similar gap between depth and localization: its depth for distant background, about 15\% too short before fine-tuning, became correct, yet its localization stayed below that of the frozen single-image model.
+The practical lesson is that the depth error at sparse LiDAR points is not a safe proxy for object localization, and that adapted depth models should be evaluated at the object level.
+
+\input{v6/floats/rings}
+
+%======================================================================
+\section{Discussion and limitations}
+
+Can feed-forward 3D reconstruction replace LiDAR for locating objects in driving scenes?
+For the released multi-frame checkpoints our answer is no, and two factors are likely to contribute.
+The first is the geometry of the task.
+A longer history helps static cars far more than moving ones, which points to the small parallax of forward motion and to the static-scene assumption of multi-view reconstruction.
+The second is training.
+VGGT places distant background about 15\% too near, and fine-tuning on driving data removes this bias, which points to a gap between its training data and driving scenes.
+Exposure to driving data alone does not separate the two groups of models, however, since several multi-frame models also saw driving datasets during training (\cref{tab:training-data} in Appendix~\ref{app:results}).
+We did not test a reconstruction model trained for driving, such as DVGT \cite{dvgt}, and our VGGT fine-tuning used the flawed first recipe, so these explanations remain hypotheses.
+What the experiments establish is narrower: the general-purpose checkpoints cannot be used as they are.
+
+The single-image recipe works because it divides the problem well.
+A metric depth model supplies a range estimate that is roughly right, and the lifting head corrects what is systematic: the offset between surface and centre and part of the range bias of the depth model.
+What it cannot correct is the part of the range error that is specific to each object; this part grows with distance and accounts for nearly all remaining misses.
+Our negative results narrow down where an improvement can come from.
+More training boxes for the head, ensembles and filtering over time changed car recall by about a point at most, whereas a depth model with better range accuracy helped at once.
+Geometric cues that a single image lacks, such as the overlap of surround cameras or a stereo pair, are the natural next step; motion stereo, as the temporal experiment showed, helps mainly for static objects.
+
+Several limitations qualify these conclusions.
+Most of our analysis uses one camera, and all of it is restricted to two classes and to box centres, without size or heading.
+Much of the analysis uses oracle masks, which are not available in practice and whose prompts are derived from the annotated 3D boxes; the end-to-end experiment is the test that is free of this help, and there the zero-shot 2D stage misses 4.1\% of cars and 13.5\% of pedestrians, and at night its share of missed cars is more than three times that in daylight.
+The lifting head is fitted on nuScenes boxes and loses accuracy on KITTI, so the recipe is label-efficient but not label-free.
+Several supporting experiments were run with UniDepth~V2 only, and the negative results on fine-tuning hold for our sparse-LiDAR recipes, not for LiDAR supervision in general.
+The frozen models are large, and we do not report a running time for the complete pipeline.
+Finally, PGD and FCOS3D are single-image detectors from 2021, and on the six-camera benchmark even they are ahead of the pipeline for cars.
+Current camera-only systems use surround cameras, temporal fusion and end-to-end training on large in-domain datasets with 3D box labels \cite{li2023bevdepth,park2022solofusion}, and the one we measured, Sparse4Dv3, is far ahead of all three (\cref{sec:surround}), so matching PGD on one camera is not the same as matching the state of the art in camera-based perception.
+
+%======================================================================
+\section{Conclusion}
+
+We evaluated whether pretrained feed-forward geometry models can stand in for LiDAR when the task is to locate cars and pedestrians.
+The released multi-frame reconstruction models cannot.
+Even with a scale fitted to LiDAR, they locate at most two thirds of the cars within~2\,m.
+A simpler design does better. Frozen single-image metric depth with a small lifting head locates about four fifths of both classes, with oracle masks and without LiDAR at test time. Completed by a zero-shot 2D detector and a confidence head, it needs no annotation at test time either. On the front camera this pipeline is level with the monocular detector PGD for cars and ahead of it for pedestrians in average precision at 2\,m; on all six cameras and under the official protocol it is behind PGD for cars and far behind a current multi-view detector.
+With oracle masks it locates more cars within~2\,m than a simple LiDAR reference and about as many pedestrians, but it does not reach the precision of LiDAR. Its remaining misses are almost entirely range errors on distant objects, which more boxes, ensembles, temporal filtering and our fine-tuning recipes did not remove for cars.
+The fine-tuning experiments add a warning.
+A depth model adapted with sparse LiDAR can score much better at the LiDAR pixels and still localize objects worse, so depth models for driving should be judged on the task they serve.
+The most promising direction is to give the system the geometric cue that a single image lacks, for instance through the overlapping views of a surround-camera rig.
+
+%======================================================================
+\section*{Individual contributions}
+% Draft wording of the planner; the group confirms it before submission. Typeset as given.
+Jun Tian designed the study and the experiments, implemented the pipeline, the two heads and the evaluation, ran the experiments, analysed the results and wrote the report.
+Peiyang Tian set up the project repository with the model setup scripts and the smoke tests, produced the error-distribution figure, checked the references and the code release, and prepared and published the video.

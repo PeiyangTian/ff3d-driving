@@ -1,0 +1,87 @@
+{
+  "report_build": "v6.7b",
+  "report_pdf": "report/report.pdf",
+  "report_pdf_sha256": "d4ee2eaa4f7d926561661a0758dda708e904b79581228d3b76fad8a59144247f",
+  "headline_check": true,
+  "detector_front_reference": "nms_front",
+  "sections": {
+    "tab:main": [
+      {
+        "method": "Metric3D v2 + lifting head",
+        "cars": "81.1 [79.0, 83.1]",
+        "pedestrians": "80.0 [76.9, 83.4]"
+      },
+      {
+        "method": "UniDepth V2 + lifting head",
+        "cars": "76.0 [73.6, 78.3]",
+        "pedestrians": "74.8 [71.2, 78.5]"
+      },
+      {
+        "method": "PGD, one output per object",
+        "cars": "70.8 [67.8, 73.8]",
+        "pedestrians": "68.5 [64.5, 72.2]"
+      },
+      {
+        "method": "Pi3, best released multi-frame model (scale fitted to LiDAR)",
+        "cars": "65.1 [62.2, 67.9]",
+        "pedestrians": "64.5 [60.0, 68.8]"
+      }
+    ],
+    "tab:e2e": [
+      {
+        "method": "Ours, Metric3D v2, heads fitted on 150 scenes",
+        "cars": "71.3 [68.2, 74.2]",
+        "pedestrians": "63.2 [57.0, 68.6]"
+      },
+      {
+        "method": "Ours, Metric3D v2, heads fitted on 700 scenes",
+        "cars": "72.9 [69.7, 75.9]",
+        "pedestrians": "63.5 [57.7, 69.4]"
+      },
+      {
+        "method": "PGD",
+        "cars": "72.7 [69.5, 75.6]",
+        "pedestrians": "57.7 [51.9, 62.6]"
+      },
+      {
+        "method": "FCOS3D",
+        "cars": "68.2 [64.6, 71.3]",
+        "pedestrians": "54.2 [47.6, 60.1]"
+      }
+    ],
+    "tab:surround": [
+      {
+        "method": "Ours, heads fitted on the front camera (150 scenes), no cross-camera merging",
+        "cars": "55.8",
+        "pedestrians": "56.4"
+      },
+      {
+        "method": "Ours, heads fitted on all six cameras (150 scenes), duplicates merged across cameras",
+        "cars": "62.1",
+        "pedestrians": "58.5"
+      },
+      {
+        "method": "FCOS3D",
+        "cars": "65.1",
+        "pedestrians": "54.4"
+      },
+      {
+        "method": "PGD",
+        "cars": "70.3",
+        "pedestrians": "56.9"
+      },
+      {
+        "method": "Sparse4Dv3",
+        "cars": "79.0",
+        "pedestrians": "71.0"
+      }
+    ]
+  },
+  "coverage": {
+    "front_frames": 2887,
+    "scenes": 150,
+    "cars": 5767,
+    "pedestrians": 2143,
+    "surround_samples": 6019
+  }
+}

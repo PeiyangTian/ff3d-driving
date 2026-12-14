@@ -1,0 +1,17 @@
+\begin{table}[tbp]\centering\small\setlength{\tabcolsep}{2.3pt}
+\caption{Car localization by weather and lighting. The validation scenes are grouped by their nuScenes scene
+descriptions, and a night scene with rain counts as night. Left: R@2 with oracle masks; VGGT uses the
+LiDAR-fitted scale and the class offset, UniDepth~V2 and Metric3D~v2 use the lifting head, and PGD contributes
+one output per object. Right: end-to-end AP@2m, with the outputs of PGD after its standard duplicate suppression. Brackets give 95\% scene-bootstrap intervals, which are wide for
+the 15 night scenes.}
+\label{tab:conditions}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+ & & & \multicolumn{4}{c}{R@2 with oracle masks (\%)} & \multicolumn{2}{c}{End-to-end AP@2m (\%)} \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-9}
+Condition & Scenes & Objects & VGGT & UniDepth V2 & Metric3D v2 & PGD & Metric3D v2 & PGD \\
+\midrule
+Day clear & \csname value2997\endcsname & \csname plCountvalue2998\endcsname & \csname value2999\endcsname & \csname value3000\endcsname & \csname value3001\endcsname & \csname value3002\endcsname & \csname value3003\endcsname & \csname value3004\endcsname \\
+Rain & \csname value3005\endcsname & \csname plCountvalue3006\endcsname & \csname value3007\endcsname & \csname value3008\endcsname & \csname value3009\endcsname & \csname value3010\endcsname & \csname value3011\endcsname & \csname value3012\endcsname \\
+Night & \csname value3013\endcsname & \csname plCountvalue3014\endcsname & \csname value3015\endcsname & \csname value3016\endcsname & \csname value3017\endcsname & \csname value3018\endcsname & \csname value3019\endcsname & \csname value3020\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,0 +1,346 @@
+[
+  {
+    "name": "nuScenes data",
+    "url": "https://www.nuscenes.org/nuscenes",
+    "version": "v1.0-trainval; mini smoke only",
+    "license": "Dataset agreement (linked)",
+    "role": "Driving images, LiDAR and boxes",
+    "license_url": "https://www.nuscenes.org/terms-of-use"
+  },
+  {
+    "name": "nuScenes devkit / CAN",
+    "url": "https://github.com/nutonomy/nuscenes-devkit",
+    "version": "1.2.0 (recorded runtime)",
+    "license": "Apache 2.0 code; data terms separate",
+    "role": "Splits, calibration and wheel odometry",
+    "license_url": "https://github.com/nutonomy/nuscenes-devkit"
+  },
+  {
+    "name": "KITTI object / raw / odometry",
+    "url": "https://www.cvlibs.net/datasets/kitti/",
+    "version": "Object train/val split hashes in source inventory",
+    "license": "CC BY-NC-SA 3.0",
+    "role": "Cross-dataset transfer and motion-depth check",
+    "license_url": "https://www.cvlibs.net/datasets/kitti/"
+  },
+  {
+    "name": "KITTI split lists",
+    "url": "https://github.com/open-mmlab/OpenPCDet/tree/master/data/kitti/ImageSets",
+    "version": "SHA-256 in kitti_data.json",
+    "license": "Apache 2.0 repository",
+    "role": "Fixed object train/val partition",
+    "license_url": "https://github.com/open-mmlab/OpenPCDet/tree/master/data/kitti/ImageSets"
+  },
+  {
+    "name": "SemanticKITTI labels",
+    "url": "https://www.semantic-kitti.org/dataset.html",
+    "version": "Sequences recorded in data table",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Moving/static point labels",
+    "license_url": "https://www.semantic-kitti.org/dataset.html"
+  },
+  {
+    "name": "VGGT code",
+    "url": "https://github.com/facebookresearch/vggt",
+    "version": "a288dd0",
+    "license": "VGGT License",
+    "role": "Multi-frame depth and adaptation",
+    "license_url": "https://raw.githubusercontent.com/facebookresearch/vggt/a288dd0/LICENSE.txt"
+  },
+  {
+    "name": "VGGT-1B weights",
+    "url": "https://huggingface.co/facebook/VGGT-1B",
+    "version": "860abec; SHA-256 in run manifest",
+    "license": "Model card: CC BY-NC 4.0",
+    "role": "Released depth initialization",
+    "license_url": "https://huggingface.co/facebook/VGGT-1B"
+  },
+  {
+    "name": "CUT3R code / weights",
+    "url": "https://github.com/CUT3R/CUT3R",
+    "version": "8bc15dc; 512 DPT checkpoint",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Recurrent reconstruction",
+    "license_url": "https://github.com/CUT3R/CUT3R/blob/main/LICENSE"
+  },
+  {
+    "name": "CUT3R checkpoint source",
+    "url": "https://drive.google.com/file/d/1Asz-ZB3FfpzZYwunhQvNPZEUA8XUNAYD/view",
+    "version": "Verified mirrored checkpoint; source hashes retained",
+    "license": "Project licence: CC BY-NC-SA 4.0",
+    "role": "Released model weights",
+    "license_url": "https://github.com/CUT3R/CUT3R/blob/main/LICENSE"
+  },
+  {
+    "name": "DUSt3R code",
+    "url": "https://github.com/naver/dust3r",
+    "version": "Inherited through pinned pair-model repositories",
+    "license": "CC BY-NC-SA 4.0 project",
+    "role": "Pair-model base code",
+    "license_url": "https://github.com/naver/dust3r"
+  },
+  {
+    "name": "MASt3R code",
+    "url": "https://github.com/naver/mast3r",
+    "version": "f5209af",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Pairwise depth",
+    "license_url": "https://github.com/naver/mast3r/blob/main/LICENSE"
+  },
+  {
+    "name": "MASt3R weights",
+    "url": "https://huggingface.co/naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+    "version": "512 metric checkpoint; hashes in run manifest",
+    "license": "CC BY-NC-SA 4.0 project",
+    "role": "Released pair-model checkpoint",
+    "license_url": "https://huggingface.co/naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric"
+  },
+  {
+    "name": "MonST3R code",
+    "url": "https://github.com/Junyi42/monst3r",
+    "version": "574cc77",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Pairwise dynamic-scene depth",
+    "license_url": "https://github.com/Junyi42/monst3r/blob/main/LICENSE"
+  },
+  {
+    "name": "MonST3R weights",
+    "url": "https://huggingface.co/Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt",
+    "version": "PO-TA-S-W 512 checkpoint",
+    "license": "CC BY-NC-SA 4.0",
+    "role": "Released pair-model checkpoint",
+    "license_url": "https://huggingface.co/Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt"
+  },
+  {
+    "name": "Pi3 code",
+    "url": "https://github.com/yyfz/Pi3",
+    "version": "a65e87e",
+    "license": "Repository: BSD-style three-condition text",
+    "role": "Multi-frame geometry",
+    "license_url": "https://raw.githubusercontent.com/yyfz/Pi3/a65e87e/LICENSE"
+  },
+  {
+    "name": "Pi3 weights",
+    "url": "https://huggingface.co/yyfz233/Pi3",
+    "version": "ae722e7",
+    "license": "Model card: BSD 2-Clause",
+    "role": "Released original Pi3 checkpoint",
+    "license_url": "https://huggingface.co/yyfz233/Pi3"
+  },
+  {
+    "name": "VGGT Omega code / weights",
+    "url": "https://github.com/facebookresearch/vggt-omega",
+    "version": "48b23c8; 416 reproduction checkpoint",
+    "license": "FAIR Noncommercial Research License",
+    "role": "Newer multi-frame reference",
+    "license_url": "https://raw.githubusercontent.com/facebookresearch/vggt-omega/main/LICENSE"
+  },
+  {
+    "name": "VGGT Omega weights",
+    "url": "https://huggingface.co/facebook/VGGT-Omega",
+    "version": "1041e80",
+    "license": "FAIR Noncommercial Research License",
+    "role": "416 reproduction checkpoint",
+    "license_url": "https://huggingface.co/facebook/VGGT-Omega"
+  },
+  {
+    "name": "MapAnything code",
+    "url": "https://github.com/facebookresearch/map-anything",
+    "version": "3d10cf7",
+    "license": "Apache 2.0",
+    "role": "Images / intrinsics / poses input regimes",
+    "license_url": "https://github.com/facebookresearch/map-anything"
+  },
+  {
+    "name": "MapAnything weights",
+    "url": "https://huggingface.co/facebook/map-anything-apache",
+    "version": "00f9c24",
+    "license": "Apache 2.0",
+    "role": "Apache released checkpoint",
+    "license_url": "https://huggingface.co/facebook/map-anything-apache"
+  },
+  {
+    "name": "UniDepth V2 code",
+    "url": "https://github.com/lpiccinelli-eth/UniDepth",
+    "version": "8d8cfe4",
+    "license": "CC BY-NC 4.0",
+    "role": "Metric depth, zoom and adaptation",
+    "license_url": "https://github.com/lpiccinelli-eth/UniDepth/blob/main/LICENSE"
+  },
+  {
+    "name": "UniDepth V2 weights",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vitl14",
+    "version": "52b349b",
+    "license": "Project: CC BY-NC 4.0",
+    "role": "Frozen ViT-L metric depth",
+    "license_url": "https://github.com/lpiccinelli-eth/UniDepth/blob/main/LICENSE"
+  },
+  {
+    "name": "Depth Anything V2 code",
+    "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+    "version": "Transformers adapter; checkpoint hash in run manifest",
+    "license": "Upstream Large: CC BY-NC 4.0",
+    "role": "Single-image depth / metric scale",
+    "license_url": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  {
+    "name": "Depth Anything V2 outdoor weights",
+    "url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-Outdoor-Large-hf",
+    "version": "Outdoor Large HF checkpoint",
+    "license": "HF card: Apache 2.0; upstream terms differ",
+    "role": "Metric outdoor reference",
+    "license_url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-Outdoor-Large-hf"
+  },
+  {
+    "name": "Depth Anything 3 code",
+    "url": "https://github.com/ByteDance-Seed/Depth-Anything-3",
+    "version": "3d835ec",
+    "license": "Apache 2.0 code",
+    "role": "Metric monocular reference",
+    "license_url": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  {
+    "name": "Depth Anything 3 weights",
+    "url": "https://huggingface.co/depth-anything/DA3METRIC-LARGE",
+    "version": "4010e39",
+    "license": "Apache 2.0 model card",
+    "role": "Metric Large checkpoint",
+    "license_url": "https://huggingface.co/depth-anything/DA3METRIC-LARGE"
+  },
+  {
+    "name": "SAM 2.1 code / weights",
+    "url": "https://github.com/facebookresearch/sam2",
+    "version": "2b90b9f; Hiera Large 2.1",
+    "license": "Apache 2.0 core / checkpoints",
+    "role": "Oracle and detector-prompted masks",
+    "license_url": "https://github.com/facebookresearch/sam2"
+  },
+  {
+    "name": "SAM 2.1 weights",
+    "url": "https://huggingface.co/facebook/sam2.1-hiera-large",
+    "version": "Hiera Large 2.1",
+    "license": "Apache 2.0",
+    "role": "Mask predictor checkpoint",
+    "license_url": "https://huggingface.co/facebook/sam2.1-hiera-large"
+  },
+  {
+    "name": "Grounding DINO code / adapter",
+    "url": "https://github.com/IDEA-Research/GroundingDINO",
+    "version": "Transformers adapter; frozen prompt recipe",
+    "license": "Apache 2.0",
+    "role": "Open-vocabulary 2D boxes",
+    "license_url": "https://github.com/IDEA-Research/GroundingDINO"
+  },
+  {
+    "name": "Grounding DINO weights",
+    "url": "https://huggingface.co/IDEA-Research/grounding-dino-base",
+    "version": "Base checkpoint; hash in run manifest",
+    "license": "Apache 2.0 project",
+    "role": "Detector-mask prompts",
+    "license_url": "https://huggingface.co/IDEA-Research/grounding-dino-base"
+  },
+  {
+    "name": "MMDetection3D code / PGD / FCOS3D",
+    "url": "https://github.com/open-mmlab/mmdetection3d",
+    "version": "v1.4.0; fe25f7a; R101-DCN configurations",
+    "license": "Apache 2.0 code",
+    "role": "Trained monocular detector references",
+    "license_url": "https://github.com/open-mmlab/mmdetection3d"
+  },
+  {
+    "name": "PGD / FCOS3D model zoo",
+    "url": "https://github.com/open-mmlab/mmdetection3d/tree/v1.4.0/configs",
+    "version": "Checkpoint URLs / SHA-256 in detector provenance",
+    "license": "Model-zoo terms; training data terms separate",
+    "role": "Official released nuScenes checkpoints",
+    "license_url": "https://github.com/open-mmlab/mmdetection3d/tree/v1.4.0/configs"
+  },
+  {
+    "name": "Transformers",
+    "url": "https://github.com/huggingface/transformers",
+    "version": "Pinned in each source dependency manifest",
+    "license": "Apache 2.0",
+    "role": "Detector and monocular adapters",
+    "license_url": "https://github.com/huggingface/transformers"
+  },
+  {
+    "name": "PyTorch",
+    "url": "https://pytorch.org/",
+    "version": "Pinned per stream dependency manifest",
+    "license": "BSD-style",
+    "role": "Depth inference / adaptation",
+    "license_url": "https://pytorch.org/"
+  },
+  {
+    "name": "scikit-learn",
+    "url": "https://scikit-learn.org/",
+    "version": "1.9.1 in recorded head environment",
+    "license": "BSD 3-Clause",
+    "role": "Histogram gradient-boosted lifting head",
+    "license_url": "https://scikit-learn.org/"
+  },
+  {
+    "name": "MoGe-2 code",
+    "url": "https://github.com/microsoft/MoGe",
+    "version": "MoGe-2 release",
+    "license": "MIT; DINOv2 components Apache 2.0",
+    "license_url": "https://github.com/microsoft/MoGe#license",
+    "role": "Frozen metric point/depth inference"
+  },
+  {
+    "name": "MoGe-2 weights",
+    "url": "https://huggingface.co/microsoft/moge-2-vitl-normal",
+    "version": "ViT-L normal; 645fabb",
+    "license": "CC BY-NC-SA 4.0 (upstream)",
+    "license_url": "https://github.com/microsoft/MoGe#license",
+    "role": "Native metric depth; checkpoint hash archived"
+  },
+  {
+    "name": "Metric3D v2 code",
+    "url": "https://github.com/YvanYin/Metric3D",
+    "version": "Adapter revision 43d2fd0; upstream code commit not recorded",
+    "license": "BSD-2-Clause (code); release terms (weights)",
+    "license_url": "https://github.com/YvanYin/Metric3D/blob/main/LICENSE",
+    "role": "Frozen metric depth inference"
+  },
+  {
+    "name": "Metric3D v2 weights",
+    "url": "https://huggingface.co/JUGGHM/Metric3D/tree/80d2d1410afb4b23cd9d18c6be9144483d4b70b6",
+    "version": "80d2d1410afb; checkpoint hash recorded",
+    "license": "Not separately stated in model card; repository code is BSD-2-Clause",
+    "license_url": "https://github.com/YvanYin/Metric3D/blob/main/LICENSE",
+    "role": "General frozen checkpoint"
+  },
+  {
+    "name": "UniK3D code",
+    "url": "https://github.com/lpiccinelli-eth/UniK3D",
+    "version": "Adapter revision 43d2fd0; upstream code commit not recorded",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://github.com/lpiccinelli-eth/UniK3D/blob/main/LICENSE",
+    "role": "Frozen metric depth inference"
+  },
+  {
+    "name": "UniK3D weights",
+    "url": "https://huggingface.co/lpiccinelli/unik3d-vitl/tree/008aa54308b8bc142f74c9c7b098833aaede06bd",
+    "version": "008aa54308b8; checkpoint hash recorded",
+    "license": "Not separately stated in model card; repository is CC BY-NC 4.0",
+    "license_url": "https://github.com/lpiccinelli-eth/UniK3D/blob/main/LICENSE",
+    "role": "General frozen checkpoint"
+  },
+  {
+    "name": "Depth Pro code",
+    "url": "https://github.com/apple/ml-depth-pro",
+    "version": "Adapter revision 43d2fd0; upstream code commit not recorded",
+    "license": "Apple sample-code terms (code); Apple AMLR (weights)",
+    "license_url": "https://huggingface.co/apple/DepthPro/blob/main/LICENSE",
+    "role": "Frozen metric depth inference"
+  },
+  {
+    "name": "Depth Pro weights",
+    "url": "https://huggingface.co/apple/DepthPro/tree/ccd1350a774eb2248bcdfb3be430e38f1d3087ef",
+    "version": "ccd1350a774e; checkpoint hash recorded",
+    "license": "Apple sample-code terms (code); Apple AMLR (weights)",
+    "license_url": "https://huggingface.co/apple/DepthPro/blob/main/LICENSE",
+    "role": "General frozen checkpoint"
+  }
+]

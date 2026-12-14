@@ -1,0 +1,129 @@
+% CS543 final report, Group 35.
+% Build from this folder with one command:  latexmk -pdf main.tex
+% (MiKTeX on Windows: run latexmk from Git Bash, which provides perl.)
+% Without latexmk: pdflatex main && bibtex main && pdflatex main && pdflatex main
+%
+% v6 editorial and source policy: v6/EDITORIAL_PLAN.md.
+% Planner prose is imported verbatim; source checks are reported separately.
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{placeins}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc,shapes.misc}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{xurl}
+\usepackage[capitalise,noabbrev]{cleveref}
+\makeatletter
+\def\theHALG@line{\thealgorithm.\arabic{ALG@line}}
+\makeatother
+
+\setlist{itemsep=1pt,topsep=3pt}
+\captionsetup{font=small,labelfont=bf,skip=8pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{14pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{2}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{2}
+
+% ---- placeholders ---------------------------------------------------------------------------------------
+\newcommand{\todo}[1]{\leavevmode{\color{red}[#1]}}                 % anything not yet measured or decided
+\newcommand{\tbd}{{\color{red}--}}                        % an empty table cell
+\newcommand{\confirm}{\todo{confirm against code}}        % method text written from a brief, not from code
+\newcommand{\figplaceholder}[3]{%                        % width, height, what the figure will show
+  \fbox{\parbox[c][#2][c]{#1}{\centering\small\color{red}#3}}}
+
+\newcommand{\fittable}[1]{\adjustbox{max width=\linewidth}{\input{tables/#1}}} % shrinks a table only if too wide
+
+% ---- notation -------------------------------------------------------------------------------------------
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\med}{\operatorname*{median}}
+\newcommand{\Rat}[1]{R@#1\,m}
+\newcommand{\T}{\mathsf{T}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\GalleryFigureRoot}{figures/s13}
+\input{data/media_path}
+\input{data/media_layout}
+\newcommand{\VideoURL}{[link to be added]}
+
+\input{v6/metadata}
+\input{numbers}
+\newcommand{\vSixCI}[3]{#1\,{\fontsize{7.5}{8}\selectfont[#2, #3]}}
+
+\title{Evaluating Feed-Forward 3D Reconstruction as a LiDAR Replacement for Locating Objects in Driving Scenes}
+\author{\ReportAuthors}
+\date{CS543 Computer Vision, Group 35, final project report, December 2026}
+
+\newcommand{\VOnlyMediaRoot}{v6/figures/s13}
+
+% v65b standing layout
+\newsavebox{\ReferenceURLBox}
+\newcommand{\SlashOnlyURLBreaks}{\def\UrlBreaks{\do\/}\def\UrlBigBreaks{}\def\UrlOrds{\do\:\do\.\do\-\do\_\do\@\do\=\do\?\do\&\do\#\do\~\do\+}}
+\newcommand{\ReportReferenceURL}[1]{\begingroup\SlashOnlyURLBreaks\sbox{\ReferenceURLBox}{URL \texttt{\detokenize{#1}}}\ifdim\wd\ReferenceURLBox>\linewidth\newline URL \url{#1}\else\mbox{URL \url{#1}}\fi\endgroup}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{14pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+% end v65b standing layout
+
+% v6 compact title and headings
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+{\LARGE\@title\par}\vspace{8pt}
+{\normalsize\ReportAuthors\par}\vspace{4pt}
+{\small\@date\par}\end{center}\vspace{-6pt}}
+\renewcommand\section{\@startsection{section}{1}{\z@}{-2ex plus -.5ex minus -.2ex}{1.2ex plus .2ex}{\normalfont\Large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-1.5ex plus -.4ex minus -.2ex}{.8ex plus .2ex}{\normalfont\large\bfseries}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{2.3ex plus .4ex minus .2ex}{-1em}{\normalfont\normalsize\bfseries}}
+\g@addto@macro\normalsize{\abovedisplayskip8pt plus 2pt minus 2pt\belowdisplayskip8pt plus 2pt minus 2pt}
+\g@addto@macro\endabstract{\vspace{-4pt}}
+\makeatother
+% end v6 compact title and headings
+
+\begin{document}
+\raggedbottom
+\clubpenalty=5000\widowpenalty=5000\displaywidowpenalty=5000
+\makeatletter\@clubpenalty=5000\makeatother
+\setlength{\LTpre}{0pt}\setlength{\LTpost}{8pt}
+\maketitle
+\suppressfloats[t]
+\IfFileExists{v6/planner_body.tex}{\input{v6/planner_body}}{\input{v6/bridge_body}}
+\FloatBarrier
+\begingroup\small\raggedright\interlinepenalty=10000\setlength{\bibsep}{0pt}
+\bibliographystyle{v6numeric}
+\renewcommand{\bibsection}{\section*{References}}
+\bibliography{refs}
+\endgroup
+\par\appendix\fontsize{9}{12}\selectfont
+\setlength{\textfloatsep}{14pt plus 2pt minus 2pt}
+\makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{1.5ex plus .3ex minus .2ex}{-1em}{\normalfont\normalsize\bfseries}}
+\makeatother
+\input{v6/appendix}
+\end{document}

@@ -1,0 +1,327 @@
+{
+  "summary": [
+    {
+      "model": "vggt",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 39.84740766429687,
+        "low": 36.76908428549393,
+        "high": 43.05075633278394
+      },
+      "median": 2.8835903021627614,
+      "source": "rows/v6/vggt.csv.gz"
+    },
+    {
+      "model": "vggt",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 48.39010732617825,
+        "low": 43.513338013338014,
+        "high": 52.46816438594961
+      },
+      "median": 2.1129759091479188,
+      "source": "rows/v6/vggt.csv.gz"
+    },
+    {
+      "model": "cut3r",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 33.95179469394833,
+        "low": 30.590638579255618,
+        "high": 37.42369645765811
+      },
+      "median": 3.7368346395069842,
+      "source": "rows/v6/cut3r.csv.gz"
+    },
+    {
+      "model": "cut3r",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 45.26364909006067,
+        "low": 39.454316064264276,
+        "high": 51.494722924985524
+      },
+      "median": 2.3745888242813598,
+      "source": "rows/v6/cut3r.csv.gz"
+    },
+    {
+      "model": "mast3r",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 49.93930986648171,
+        "low": 46.77077027173755,
+        "high": 52.937159296033954
+      },
+      "median": 2.002592599731258,
+      "source": "rows/v6/mast3r.csv.gz"
+    },
+    {
+      "model": "mast3r",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 39.89734017732151,
+        "low": 34.446326884444275,
+        "high": 44.454677181556406
+      },
+      "median": 2.858875676511405,
+      "source": "rows/v6/mast3r.csv.gz"
+    },
+    {
+      "model": "monst3r",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 45.93376105427432,
+        "low": 43.00477720870134,
+        "high": 48.95761385261809
+      },
+      "median": 2.271495271765166,
+      "source": "rows/v6/monst3r.csv.gz"
+    },
+    {
+      "model": "monst3r",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 39.10405972935138,
+        "low": 33.56957720590405,
+        "high": 44.46913448038958
+      },
+      "median": 2.825534134605982,
+      "source": "rows/v6/monst3r.csv.gz"
+    },
+    {
+      "model": "pi3",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 65.09450320790707,
+        "low": 62.22142809207436,
+        "high": 67.87404882606964
+      },
+      "median": 1.2670655211255302,
+      "source": "rows/v6/pi3.csv.gz"
+    },
+    {
+      "model": "pi3",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 64.48903406439571,
+        "low": 60.020271849498265,
+        "high": 68.78325939934811
+      },
+      "median": 1.2822587190303447,
+      "source": "rows/v6/pi3.csv.gz"
+    },
+    {
+      "model": "vggt_omega",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 57.27414600312121,
+        "low": 53.50271472225254,
+        "high": 60.648602366313156
+      },
+      "median": 1.506483186669224,
+      "source": "rows/v6/vggt_omega.csv.gz"
+    },
+    {
+      "model": "vggt_omega",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 58.04946336910872,
+        "low": 52.93479581915411,
+        "high": 62.734104487745256
+      },
+      "median": 1.5602750660262563,
+      "source": "rows/v6/vggt_omega.csv.gz"
+    },
+    {
+      "model": "mapanything",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 53.33795734350616,
+        "low": 50.495742606854776,
+        "high": 55.952449273577585
+      },
+      "median": 1.8007836993850983,
+      "source": "rows/v6/mapanything.csv.gz"
+    },
+    {
+      "model": "mapanything",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 48.5300979934671,
+        "low": 42.731740442133315,
+        "high": 54.37093242371206
+      },
+      "median": 2.1295576818234787,
+      "source": "rows/v6/mapanything.csv.gz"
+    },
+    {
+      "model": "unidepth_v2",
+      "class": "car",
+      "N": 5767,
+      "finite": 5767,
+      "R2": {
+        "value": 72.51603953528698,
+        "low": 69.59052064212156,
+        "high": 75.27245557684353
+      },
+      "median": 1.0917303046819211,
+      "source": "rows/v6/unidepth_v2.csv.gz"
+    },
+    {
+      "model": "unidepth_v2",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 2143,
+      "R2": {
+        "value": 63.042463835744286,
+        "low": 58.257682523218655,
+        "high": 67.7086069481676
+      },
+      "median": 1.2903781908411254,
+      "source": "rows/v6/unidepth_v2.csv.gz"
+    },
+    {
+      "model": "lidar_oracle",
+      "class": "car",
+      "N": 5767,
+      "finite": 5135,
+      "R2": {
+        "value": 66.58574648864227,
+        "low": 63.883738517664746,
+        "high": 69.42180578574356
+      },
+      "median": 1.146893713007286,
+      "source": "rows/v6/lidar_oracle.csv.gz"
+    },
+    {
+      "model": "lidar_oracle",
+      "class": "pedestrian",
+      "N": 2143,
+      "finite": 1956,
+      "R2": {
+        "value": 80.26131591227251,
+        "low": 76.6647562600267,
+        "high": 83.34883147714642
+      },
+      "median": 0.3320039470312678,
+      "source": "rows/v6/lidar_oracle.csv.gz"
+    }
+  ],
+  "configuration": {
+    "bootstrap": "whole scene, all 150 official scenes, including empty class clusters",
+    "seed": 0,
+    "resamples": 1000,
+    "interval_percentiles": [
+      2.5,
+      97.5
+    ],
+    "tolerance_m": 2
+  },
+  "report_parent": "df721a571006940d0f310b9a5967a403719ccf13",
+  "dirty": true,
+  "producer_script_sha256": "d071a4457fb3e21df324f675e79eb060f70eb1ebec6379954adc6d8d05c8879e",
+  "numpy_version": "2.5.5",
+  "python": "3.12.15 (main, Oct 14 2026, 01:08:45) [MSC v.1944 64 bit (AMD64)]",
+  "inputs": [
+    {
+      "path": "rows/v6/vggt.csv.gz",
+      "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/vggt_lidar__center_prior.csv",
+      "sha256": "06b761f789df822c246c1ddf427df52fc8b588e25066af0d740cd83b93581a91",
+      "raw_sha256": "844cf4f771b0c9cfe2ecbc75bfa5e0152de1da4edbd2cf9dc0a1cbb8c1f8bf3e"
+    },
+    {
+      "path": "rows/v6/cut3r.csv.gz",
+      "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/cut3r_lidar__center_prior.csv",
+      "sha256": "6a7e648fef05abfc3f48e107ec4dd901e48416016a4f0974443d25e469466e52",
+      "raw_sha256": "c5c350da86e40852302294a5fcb16e96e0e73965f61fe17ccb0509082b74f8f9"
+    },
+    {
+      "path": "rows/v6/mast3r.csv.gz",
+      "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/mast3r_lidar__center_prior.csv",
+      "sha256": "20f25a2fe6185f5f173c4445ee1e23f971fc212cac5afb0c54bf1052d2d6d48e",
+      "raw_sha256": "15cd0c45a6db07074af02976aba2b203a80a5f06ac1ed570b80d3f4d144a44b1"
+    },
+    {
+      "path": "rows/v6/monst3r.csv.gz",
+      "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/monst3r_lidar__center_prior.csv",
+      "sha256": "cc1df6f7443db9b79f3265a91e1f6a18efe7a6b78908ed1854e4171cce51c2cc",
+      "raw_sha256": "fa93434a4da02e979b24508f0402054f71b3910f6fe2e26e4814227ae05a8ed4"
+    },
+    {
+      "path": "rows/v6/pi3.csv.gz",
+      "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_pi3_2887_20261211T211802_cpu/pi3_lidar__center_prior.csv",
+      "sha256": "8341cf21ff40bbeefb089faf3e29a09f01fae1deda54113f93a4655c322f68a1",
+      "raw_sha256": "153fae97b674e3055a0252c02534f0f5f1e05e1a73cc5a308e9d560f520fcd0a"
+    },
+    {
+      "path": "rows/v6/vggt_omega.csv.gz",
+      "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_vggt_omega_2887_20261211T214507_cpu/vggt_omega_lidar__center_prior.csv",
+      "sha256": "9900b9e12166364d2e7dc80b3879b83c0611a60f2a82e2aa76abf38b5421ada3",
+      "raw_sha256": "e5ad523565c9d2b1b9526340a0b94dc4c28d51cf978db5615b7ce65946edd440"
+    },
+    {
+      "path": "rows/v6/mapanything.csv.gz",
+      "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_mapanything_2887_20261211T221314_cpu/mapanything_lidar__center_prior.csv",
+      "sha256": "b53f0612791fb5681009d7e0e6d5ac3e4723430e2774787ab8c41694a51568de",
+      "raw_sha256": "4e8564a2d1620beded20b18792156907a6ddbd8f112553bb4cbee94e1aa55a24"
+    },
+    {
+      "path": "rows/v6/unidepth_v2.csv.gz",
+      "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_unidepth_v2_2887_20261211T204909_cpu/unidepth_v2_native__center_prior.csv",
+      "sha256": "b16453b01b5a3ec978e711bf982a870dd84191ca6e617b67515189c788970d2e",
+      "raw_sha256": "679f41e747b3df71124aba9af6accce708ddb8ce40d0f9dc31b101f82a701d43"
+    },
+    {
+      "path": "rows/v6/lidar_oracle.csv.gz",
+      "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+      "ref": "immutable full-val reporting CSV",
+      "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/lidar_oracle_native__center_prior.csv",
+      "sha256": "8ecb173a9a8db0e14e41463b5c98120ddb8bc6ba1ac10ab5c6aab5ab3b8b59e8",
+      "raw_sha256": "7a208f03e3cd8ca4d75bc21907b5325b7504c88000a1e0672ebbb7bf7cdfbb0f"
+    }
+  ]
+}

@@ -15,7 +15,7 @@ import numpy as np
 import torch
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "datasets"))
-from nuscenes_io import OUT, ROOT, frame, load_clips  # noqa: E402
+from nuscenes_io import OUT, ROOT, clip_image_paths, load_clips  # noqa: E402
 
 sys.path[:0] = [f"{ROOT}/repos/CUT3R/src", f"{ROOT}/repos/CUT3R"]
 from demo import prepare_input  # noqa: E402
@@ -39,7 +39,7 @@ for clip in clips:
     if os.path.exists(path):
         continue
     tokens, ref = clip["sample_data_tokens"], clip["ref_index"]
-    views = prepare_input([frame(t)["path"] for t in tokens], [True] * len(tokens), size=512)
+    views = prepare_input(clip_image_paths(clip), [True] * len(tokens), size=512)
     torch.cuda.reset_peak_memory_stats()
     torch.cuda.synchronize()
     t0 = time.time()

@@ -101,6 +101,6 @@ if __name__ == "__main__":
                         + (f"{np.mean(np.abs(np.log(ratio)) < np.log(1.1)):.0%}" if len(ratio) else "–") + " |")
     md += scale_md
     os.makedirs(f"{OUT}/eval", exist_ok=True)
-    with open(f"{OUT}/eval/pose.md", "w") as fh:
+    with open(f"{OUT}/eval/{os.environ.get('FF3D_EVAL_NAME', 'pose')}.md", "w") as fh:  # FF3D_EVAL_NAME: another stream's own table
         fh.write("\n".join(md) + "\n")
     print("\n".join(md))

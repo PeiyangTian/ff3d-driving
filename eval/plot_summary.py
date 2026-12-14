@@ -16,7 +16,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "datasets"))
 from metrics import cluster_bootstrap  # noqa: E402
-from nuscenes_io import OUT  # noqa: E402
+from nuscenes_io import OUT, OUTPUT_SET, load_clips  # noqa: E402
 
 # Colour follows the model in every panel. The four hues are validated in this order for neighbouring
 # series (colour-blind safe on white); orange and yellow are too close to sit next to each other, so keep
@@ -31,6 +31,9 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "text.color"
                      "axes.edgecolor": GRID, "xtick.color": MUTED, "ytick.color": MUTED, "axes.titlesize": 10.5,
                      "axes.titleweight": "bold", "axes.titlelocation": "left"})
 EVAL = f"{OUT}/eval/oracle_gt"
+UNIT = os.environ.get("FF3D_BOOTSTRAP_UNIT", "clip")
+SET_LABEL = "nuScenes-" + (OUTPUT_SET or "mini")
+N_CLIPS = len(load_clips())
 
 
 def rows(run, key="center_prior", name="localization"):
@@ -75,7 +78,8 @@ ceiling = rows("lidar_oracle/native")
 for r, label in enumerate(("car", "pedestrian")):
     for c, (scale, title) in enumerate(columns):
         ax, ends, x = axes[r, c], [], np.arange(len(THRESHOLDS))
-        recall = lambda rs: [100 * np.mean([q[f"hit@{t:g}"] == "True" for q in rs if q["label"] == label]) for t in THRESHOLDS]
+        def recall(rs):
+            return [100 * np.mean([q[f"hit@{t:g}"] == "True" for q in rs if q["label"] == label]) for t in THRESHOLDS]
         ends.append(line(ax, x, recall(ceiling), CEILING))
         for model, spec in MODELS.items():
             rs = rows(f"{model}/{scale}")
@@ -95,7 +99,7 @@ for r, label in enumerate(("car", "pedestrian")):
         if r == 1:
             ax.set_xlabel("BEV centre distance threshold")
 axes[0, 0].legend(loc="upper left", frameon=False, fontsize=8.5)
-fig.suptitle("Recall of lifted 3D centres on nuScenes-mini, CAM_FRONT, oracle masks, class-prior offset applied",
+fig.suptitle(f"Recall of lifted 3D centres on {SET_LABEL}, CAM_FRONT, oracle masks, class-prior offset applied",
              x=0.01, ha="left", fontsize=12, fontweight="bold")
 fig.tight_layout(rect=(0, 0, 1, 0.96))
 fig.savefig(f"{EVAL}/figures/recall.png", dpi=110, facecolor="white")
@@ -140,7 +144,10 @@ if all(rows(v, "center", "localization_frames") for v in runs.values()):
     ax.set_title("VGGT, LiDAR-fitted scale, by number of frames")
     style(ax)
     ax.legend(loc="lower left", frameon=False, fontsize=8.5)
-fig.suptitle("Depth against LiDAR by range, and the effect of the number of frames (nuScenes-mini, 47 clips)",
+if not ends:
+    ax.set_axis_off()
+    ax.text(0.5, 0.5, "Frame-count experiment not run for this set", ha="center", transform=ax.transAxes)
+fig.suptitle(f"Depth against LiDAR by range ({SET_LABEL}, {N_CLIPS} clips)",
              x=0.01, ha="left", fontsize=12, fontweight="bold")
 fig.tight_layout(rect=(0, 0, 1, 0.94))
 fig.savefig(f"{EVAL}/figures/depth.png", dpi=110, facecolor="white")
@@ -161,10 +168,10 @@ for ax, label in zip(axes, ("car", "pedestrian")):
             rs = rows(f"{model}/{scale}")
             if not rs:
                 continue
-            clips = {}
+            clips = {c["scene"]: [] for c in load_clips()} if UNIT == "scene" else {}
             for q in rs:
                 if q["label"] == label:
-                    clips.setdefault(q["clip"], []).append(q["hit@2"] == "True")
+                    clips.setdefault(q[UNIT], []).append(q["hit@2"] == "True")
             groups = [np.array(v, float) for v in clips.values()]
             y = 100 * np.concatenate(groups).mean()
             lo, hi = cluster_bootstrap(groups, np.mean, 1000)

@@ -9,3 +9,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .ipynb_checkpoints/
+.venv/
+config/paths.local.json
+submission/

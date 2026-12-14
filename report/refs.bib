@@ -1,0 +1,711 @@
+% refs_verified.bib -- verified 2026-12-11 against arXiv (export API / abs pages), Crossref DOI records,
+% OpenReview, NeurIPS proceedings, publisher pages and official GitHub READMEs.
+% Source of the venue for each entry is noted in a comment above it.
+
+% UniK3D title, authors and year checked at arXiv 2503.16591 and official CVPR repository, 2026-12-13.
+@inproceedings{unik3d,
+  author={Luigi Piccinelli and Christos Sakaridis and Mattia Segu and Yung-Hsu Yang and Siyuan Li and Wim Abbeloos and Luc Van Gool},
+  title={{{UniK3D}: Universal Camera Monocular 3D Estimation}},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, year={2025}, url={https://arxiv.org/abs/2503.16591}
+}
+% Depth Pro title/authors checked at arXiv 2410.02073; ICLR 2025 in its publication record.
+@inproceedings{depthpro,
+  author={Aleksei Bochkovskii and Ama{\"e}l Delaunoy and Hugo Germain and Marcel Santos and Yichao Zhou and Stephan R. Richter and Vladlen Koltun},
+  title={{{Depth Pro}: Sharp Monocular Metric Depth in Less Than a Second}},
+  booktitle={International Conference on Learning Representations (ICLR)}, year={2025}, url={https://arxiv.org/abs/2410.02073}
+}
+% ---------------------------------------------------------------- datasets / software
+% venue: arXiv comment "CVPR 2020 camera ready"; data URL reachable (HTTP 200)
+@inproceedings{nuscenes,
+  title     = {{{nuScenes}: A Multimodal Dataset for Autonomous Driving}},
+  author    = {Caesar, Holger and Bankiti, Varun and Lang, Alex H. and Vora, Sourabh and Liong, Venice Erin and Xu, Qiang and Krishnan, Anush and Pan, Yu and Baldan, Giancarlo and Beijbom, Oscar},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2020},
+  eprint    = {1903.11027},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/1903.11027},
+  note      = {Data: \url{https://www.nuscenes.org/nuscenes}}
+}
+
+% Repo created 2018-09-06 (GitHub API); python-sdk/nuscenes/can_bus exists (README.md, can_bus_api.py).
+% README: "Feb. 12, 2020: Devkit v1.0.6: CAN bus expansion released" and "Download the expansion from the
+% Download page (https://www.nuscenes.org/download)". The download page itself is JS-rendered and could not
+% be read by the fetcher, so the CAN bus listing there is confirmed only via the devkit README.
+@misc{nuscenes_devkit,
+  title        = {{{nuScenes} devkit (including the {CAN} bus expansion)}},
+  author       = {{Motional / nuTonomy}},
+  year         = {2018},
+  url          = {https://github.com/nutonomy/nuscenes-devkit},
+  note         = {CAN bus expansion released February 2020 (devkit v1.0.6); code in \texttt{python-sdk/nuscenes/can\_bus}; data from \url{https://www.nuscenes.org/download}}
+}
+
+% Crossref DOI 10.1109/CVPR.2012.6248074; cvlibs odometry page asks to cite this paper
+@inproceedings{kitti,
+  title     = {{Are We Ready for Autonomous Driving? {The} {KITTI} Vision Benchmark Suite}},
+  author    = {Geiger, Andreas and Lenz, Philip and Urtasun, Raquel},
+  booktitle = {IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {3354--3361},
+  year      = {2012},
+  doi       = {10.1109/CVPR.2012.6248074},
+  url = {https://www.cvlibs.net/publications/Geiger2012CVPR.pdf},
+  note      = {Odometry benchmark: \url{https://www.cvlibs.net/datasets/kitti/eval_odometry.php}}
+}
+
+% venue: arXiv comment "ICCV2019"; semantic-kitti.org cites ICCV 2019
+@inproceedings{semantickitti,
+  title     = {{{SemanticKITTI}: A Dataset for Semantic Scene Understanding of {LiDAR} Sequences}},
+  author    = {Behley, Jens and Garbade, Martin and Milioto, Andres and Quenzel, Jan and Behnke, Sven and Stachniss, Cyrill and Gall, Juergen},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2019},
+  eprint    = {1904.01416},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/1904.01416},
+  note      = {Data: \url{http://www.semantic-kitti.org}}
+}
+
+% arXiv only (no venue found on arXiv page)
+@misc{vkitti2,
+  title   = {{Virtual {KITTI} 2}},
+  author  = {Cabon, Yohann and Murray, Naila and Humenberger, Martin},
+  year    = {2020},
+  howpublished = {arXiv preprint arXiv:2001.10773},
+  eprint  = {2001.10773},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2001.10773}
+}
+
+% README citation block (open-mmlab/mmdetection3d)
+@misc{mmdet3d,
+  title        = {{{MMDetection3D}: {OpenMMLab} Next-Generation Platform for General {3D} Object Detection}},
+  author       = {{MMDetection3D Contributors}},
+  year         = {2020},
+  url          = {https://github.com/open-mmlab/mmdetection3d}
+}
+
+% ---------------------------------------------------------------- feed-forward 3D reconstruction
+% venue: arXiv comment "CVPR 2025"; README booktitle CVPR
+@inproceedings{vggt,
+  title     = {{{VGGT}: Visual Geometry Grounded Transformer}},
+  author    = {Wang, Jianyuan and Chen, Minghao and Karaev, Nikita and Vedaldi, Andrea and Rupprecht, Christian and Novotny, David},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2025},
+  eprint    = {2503.11651},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2503.11651},
+  note      = {Code: \url{https://github.com/facebookresearch/vggt}}
+}
+
+% Paper exists: arXiv 2605.15195 (linked from the repo README). venue: arXiv comment "CVPR 2026 (Oral)"
+@inproceedings{vggt_omega,
+  title     = {{{VGGT}-{$\Omega$}}},
+  author    = {Wang, Jianyuan and Chen, Minghao and Zhang, Shangzhan and Karaev, Nikita and Sch{\"o}nberger, Johannes and Labatut, Patrick and Bojanowski, Piotr and Novotny, David and Vedaldi, Andrea and Rupprecht, Christian},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2026},
+  eprint    = {2605.15195},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2605.15195},
+  note      = {Code: \url{https://github.com/facebookresearch/vggt-omega}}
+}
+
+% venue: README "CVPR 2025 (Oral)"
+@inproceedings{cut3r,
+  title     = {{Continuous {3D} Perception Model with Persistent State}},
+  author    = {Wang, Qianqian and Zhang, Yifei and Holynski, Aleksander and Efros, Alexei A. and Kanazawa, Angjoo},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2025},
+  eprint    = {2501.12387},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2501.12387},
+  note      = {Code: \url{https://github.com/CUT3R/CUT3R}}
+}
+
+% venue: README "@inproceedings{dust3r_cvpr24, booktitle = {CVPR}, year = {2024}}"
+@inproceedings{dust3r,
+  title     = {{{DUSt3R}: Geometric {3D} Vision Made Easy}},
+  author    = {Wang, Shuzhe and Leroy, Vincent and Cabon, Yohann and Chidlovskii, Boris and Revaud, Jerome},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2024},
+  eprint    = {2312.14132},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2312.14132},
+  note      = {Code: \url{https://github.com/naver/dust3r}}
+}
+
+% venue: Crossref DOI 10.1007/978-3-031-73220-1_5 (Computer Vision -- ECCV 2024, LNCS)
+@inproceedings{mast3r,
+  title     = {{Grounding Image Matching in {3D} with {MASt3R}}},
+  author    = {Leroy, Vincent and Cabon, Yohann and Revaud, J{\'e}r{\^o}me},
+  booktitle = {Computer Vision -- {ECCV} 2024},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  pages     = {71--91},
+  year      = {2024},
+  doi       = {10.1007/978-3-031-73220-1_5},
+  eprint    = {2406.09756},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2406.09756},
+  note      = {Code: \url{https://github.com/naver/mast3r}}
+}
+
+% venue: arXiv comment "Accepted by ICLR 25"; OpenReview "ICLR 2025 Spotlight"
+@inproceedings{monst3r,
+  title     = {{{MonST3R}: A Simple Approach for Estimating Geometry in the Presence of Motion}},
+  author    = {Zhang, Junyi and Herrmann, Charles and Hur, Junhwa and Jampani, Varun and Darrell, Trevor and Cole, Forrester and Sun, Deqing and Yang, Ming-Hsuan},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+  eprint    = {2410.03825},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2410.03825},
+  note      = {Code: \url{https://github.com/Junyi42/monst3r}}
+}
+
+% Title: the current arXiv version (v3) and OpenReview drop the word "Scalable" (v1 title had it).
+% venue: OpenReview "ICLR 2026 Poster" (forum DTQIjngDta)
+@inproceedings{pi3,
+  title     = {{{$\pi^3$}: Permutation-Equivariant Visual Geometry Learning}},
+  author    = {Wang, Yifan and Zhou, Jianjun and Zhu, Haoyi and Chang, Wenzheng and Zhou, Yang and Li, Zizun and Chen, Junyi and Pang, Jiangmiao and Shen, Chunhua and He, Tong},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  eprint    = {2507.13347},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2507.13347},
+  note      = {Code: \url{https://github.com/yyfz/Pi3}}
+}
+
+% venue: arXiv comment "3DV 2026"; README booktitle "International Conference on 3D Vision (3DV)". 17 authors.
+@inproceedings{mapanything,
+  title     = {{{MapAnything}: Universal Feed-Forward Metric {3D} Reconstruction}},
+  author    = {Keetha, Nikhil and M{\"u}ller, Norman and Sch{\"o}nberger, Johannes and Porzi, Lorenzo and Zhang, Yuchen and Fischer, Tobias and Knapitsch, Arno and Zauss, Duncan and Weber, Ethan and Antunes, Nelson and others},
+  booktitle = {International Conference on {3D} Vision ({3DV})},
+  year      = {2026},
+  eprint    = {2509.13414},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2509.13414},
+  note      = {Code: \url{https://github.com/facebookresearch/map-anything}}
+}
+
+% venue: OpenReview "3DV 2025 Oral" (forum NaTnWehi7O)
+% UNVERIFIED in fresh publisher check: arXiv title/authors verified; UCL confirms 3DV 2025, publisher page not freshly accessible; metadata retained, entry not cited in v6.
+@inproceedings{spann3r,
+  title     = {{{3D} Reconstruction with Spatial Memory}},
+  author    = {Wang, Hengyi and Agapito, Lourdes},
+  booktitle = {International Conference on {3D} Vision ({3DV})},
+  year      = {2025},
+  eprint    = {2408.16061},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2408.16061},
+  note      = {Code: \url{https://github.com/HengyiWang/spann3r}}
+}
+
+% venue: arXiv comment "CVPR 2025"; README booktitle CVPR
+@inproceedings{fast3r,
+  title     = {{{Fast3R}: Towards {3D} Reconstruction of 1000+ Images in One Forward Pass}},
+  author    = {Yang, Jianing and Sax, Alexander and Liang, Kevin J. and Henaff, Mikael and Tang, Hao and Cao, Ang and Chai, Joyce and Meier, Franziska and Feiszli, Matt},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2025},
+  eprint    = {2501.13928},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2501.13928},
+  note      = {Code: \url{https://github.com/facebookresearch/fast3r}}
+}
+
+% arXiv only; OpenReview shows an ICLR 2026 *desk-rejected* submission, project page lists arXiv only.
+@misc{e3dbench,
+  title   = {{{E3D-Bench}: A Benchmark for End-to-End {3D} Geometric Foundation Models}},
+  author  = {Cong, Wenyan and Liang, Yiqing and Zhang, Yancheng and Yang, Ziyi and Wang, Yan and Ivanovic, Boris and Pavone, Marco and Chen, Chen and Wang, Zhangyang and Fan, Zhiwen},
+  year    = {2025},
+  howpublished = {arXiv preprint arXiv:2506.01933},
+  eprint  = {2506.01933},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2506.01933},
+  note    = {Project page: \url{https://e3dbench.github.io/}}
+}
+
+% arXiv only (no venue on arXiv page or in the paper HTML)
+@misc{drivevggt,
+  title   = {{{DriveVGGT}: Calibration-Constrained Visual Geometry Transformers for Multi-Camera Autonomous Driving}},
+  author  = {Jia, Xiaosong and Liu, Yanhao and Hong, Yu and Xia, Renqiu and You, Junqi and Sun, Bin and Hao, Zhihui and Yan, Junchi},
+  year    = {2025},
+  howpublished = {arXiv preprint arXiv:2511.22264},
+  eprint  = {2511.22264},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2511.22264}
+}
+
+% arXiv only (OpenReview/dblp lists CoRR 2026 only)
+@misc{recondrive,
+  title   = {{{ReconDrive}: Fast Feed-Forward {4D} {Gaussian} Splatting for Autonomous Driving Scene Reconstruction}},
+  author  = {Yu, Haibao and Xiao, Kuntao and Wang, Jiahang and Hao, Ruiyang and Huang, Yuxin and Hu, Guoran and Qin, Haifang and Jing, Bowen and Bo, Yuntian and Luo, Ping},
+  year    = {2026},
+  howpublished = {arXiv preprint arXiv:2603.07552},
+  eprint  = {2603.07552},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2603.07552}
+}
+
+% venue: official README news "[2026/02/24] DVGT-1: Accepted to CVPR 2026!" (arXiv page has no venue)
+@inproceedings{dvgt,
+  title     = {{{DVGT}: Driving Visual Geometry Transformer}},
+  author    = {Zuo, Sicheng and Xie, Zixun and Zheng, Wenzhao and Xu, Shaoqing and Li, Fang and Jiang, Shengyin and Chen, Long and Yang, Zhi-Xin and Lu, Jiwen},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2026},
+  eprint    = {2512.16919},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2512.16919},
+  note      = {Code: \url{https://github.com/wzzheng/DVGT}}
+}
+
+% arXiv only
+@misc{dvgt2,
+  title   = {{{DVGT-2}: Vision-Geometry-Action Model for Autonomous Driving at Scale}},
+  author  = {Zuo, Sicheng and Xie, Zixun and Zheng, Wenzhao and Xu, Shaoqing and Li, Fang and Li, Hanbing and Chen, Long and Yang, Zhi-Xin and Lu, Jiwen},
+  year    = {2026},
+  howpublished = {arXiv preprint arXiv:2604.00813},
+  eprint  = {2604.00813},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2604.00813},
+  note    = {Code: \url{https://github.com/wzzheng/DVGT}}
+}
+
+% arXiv only (v1, 2026-09-16; comment "18 pages, 6 figures, 12 tables")
+@misc{lift2609,
+  title   = {{Open-Vocabulary {3D} Object Detection with Promptable Segmentation}},
+  author  = {Deniz, {\"O}mer Faruk and Ko{\c{c}}yi{\u{g}}it, Mustafa Taha},
+  year    = {2026},
+  howpublished = {arXiv preprint arXiv:2609.19358},
+  eprint  = {2609.19358},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2609.19358}
+}
+
+% ---------------------------------------------------------------- depth models
+% venue: OpenReview "NeurIPS 2024 poster" (forum cFTi3gLJ1X)
+@inproceedings{depthanything2,
+  title     = {{Depth Anything {V2}}},
+  author    = {Yang, Lihe and Kang, Bingyi and Huang, Zilong and Zhao, Zhen and Xu, Xiaogang and Feng, Jiashi and Zhao, Hengshuang},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2024},
+  eprint    = {2406.09414},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2406.09414},
+  note      = {Code: \url{https://github.com/DepthAnything/Depth-Anything-V2}}
+}
+
+% venue: OpenReview "ICLR 2026 Oral" (forum yirunib8l8).
+% NOTE: the author list differs between versions. arXiv v1 (only version) lists 8 authors:
+%   Lin, Chen, Liew (as "Junhao Liew"), Chen, Li, Shi, Feng, Kang.
+% The ICLR 2026 OpenReview record lists 12 authors (below; adds Zhao, Peng, Guo, Zhou).
+% The ICLR author list is used here because the entry cites the ICLR version.
+@inproceedings{depthanything3,
+  title     = {{Depth Anything 3: Recovering the Visual Space from Any Views}},
+  author    = {Lin, Haotong and Chen, Sili and Liew, Jun Hao and Chen, Donny Y. and Li, Zhenyu and Zhao, Yang and Peng, Sida and Guo, Hengkai and Zhou, Xiaowei and Shi, Guang and Feng, Jiashi and Kang, Bingyi},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  eprint    = {2511.10647},
+  archivePrefix = {arXiv},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/e4cd50120b6d7e8daff1749d6bbaa889-Abstract-Conference.html},
+  note      = {Code: \url{https://github.com/ByteDance-Seed/Depth-Anything-3}}
+}
+
+% venue: README "UniDepth is accepted at CVPR 2024! (Highlight)"
+@inproceedings{unidepth,
+  title     = {{{UniDepth}: Universal Monocular Metric Depth Estimation}},
+  author    = {Piccinelli, Luigi and Yang, Yung-Hsu and Sakaridis, Christos and Segu, Mattia and Li, Siyuan and Van Gool, Luc and Yu, Fisher},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2024},
+  eprint    = {2403.18913},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2403.18913},
+  note      = {Code: \url{https://github.com/lpiccinelli-eth/UniDepth}}
+}
+
+% venue: arXiv DOI 10.1109/TPAMI.2025.3628473; Crossref: TPAMI vol. 48, no. 3, pp. 2354--2367, issued 2026-03
+@article{unidepthv2,
+  title   = {{{UniDepthV2}: Universal Monocular Metric Depth Estimation Made Simpler}},
+  author  = {Piccinelli, Luigi and Sakaridis, Christos and Yang, Yung-Hsu and Segu, Mattia and Li, Siyuan and Abbeloos, Wim and Van Gool, Luc},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  volume  = {48},
+  number  = {3},
+  pages   = {2354--2367},
+  year    = {2026},
+  doi     = {10.1109/TPAMI.2025.3628473},
+  eprint  = {2502.20110},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2502.20110},
+  note    = {Code: \url{https://github.com/lpiccinelli-eth/UniDepth}}
+}
+
+% venue: arXiv journal-ref + Crossref: TPAMI 46(12):10579--10596, 2024
+@article{metric3dv2,
+  title   = {{{Metric3D} v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation}},
+  author  = {Hu, Mu and Yin, Wei and Zhang, Chi and Cai, Zhipeng and Long, Xiaoxiao and Chen, Hao and Wang, Kaixuan and Yu, Gang and Shen, Chunhua and Shen, Shaojie},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  volume  = {46},
+  number  = {12},
+  pages   = {10579--10596},
+  year    = {2024},
+  doi     = {10.1109/TPAMI.2024.3444912},
+  eprint  = {2404.15506},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2404.15506}
+}
+
+% arXiv only (no venue on arXiv page; README cites the arXiv DOI)
+@misc{zoedepth,
+  title   = {{{ZoeDepth}: Zero-shot Transfer by Combining Relative and Metric Depth}},
+  author  = {Bhat, Shariq Farooq and Birkl, Reiner and Wofk, Diana and Wonka, Peter and M{\"u}ller, Matthias},
+  year    = {2023},
+  howpublished = {arXiv preprint arXiv:2302.12288},
+  eprint  = {2302.12288},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/2302.12288},
+  note    = {Code: \url{https://github.com/isl-org/ZoeDepth}}
+}
+
+% venue: arXiv comment "To appear in TPAMI (accepted August 2020)"; Crossref: TPAMI 44(3):1623--1637, 2022
+% UNVERIFIED in fresh publisher check: arXiv title/authors verified; TPAMI volume/year not freshly confirmed; metadata retained, entry not cited in v6.
+@article{midas,
+  title   = {{Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-Shot Cross-Dataset Transfer}},
+  author  = {Ranftl, Ren{\'e} and Lasinger, Katrin and Hafner, David and Schindler, Konrad and Koltun, Vladlen},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  volume  = {44},
+  number  = {3},
+  pages   = {1623--1637},
+  year    = {2022},
+  doi     = {10.1109/TPAMI.2020.3019967},
+  eprint  = {1907.01341},
+  archivePrefix = {arXiv},
+  url     = {https://arxiv.org/abs/1907.01341}
+}
+
+% venue: NeurIPS proceedings page "Part of Advances in Neural Information Processing Systems 27 (NIPS 2014)"
+@inproceedings{eigen2014,
+  title     = {{Depth Map Prediction from a Single Image using a Multi-Scale Deep Network}},
+  author    = {Eigen, David and Puhrsch, Christian and Fergus, Rob},
+  booktitle = {Advances in Neural Information Processing Systems (NIPS)},
+  volume    = {27},
+  year      = {2014},
+  eprint    = {1406.2283},
+  archivePrefix = {arXiv},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2014/hash/91c56ce4a249fae5419b90cba831e303-Abstract.html}
+}
+
+% ---------------------------------------------------------------- 2D detection / segmentation
+% venue: Crossref DOI 10.1007/978-3-031-72970-6_3 (Computer Vision -- ECCV 2024, LNCS)
+@inproceedings{groundingdino,
+  title     = {{Grounding {DINO}: Marrying {DINO} with Grounded Pre-Training for Open-Set Object Detection}},
+  author    = {Liu, Shilong and Zeng, Zhaoyang and Ren, Tianhe and Li, Feng and Zhang, Hao and Yang, Jie and Jiang, Qing and Li, Chunyuan and Yang, Jianwei and Su, Hang and Zhu, Jun and Zhang, Lei},
+  booktitle = {Computer Vision -- {ECCV} 2024},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  pages     = {38--55},
+  year      = {2024},
+  doi       = {10.1007/978-3-031-72970-6_3},
+  eprint    = {2303.05499},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2303.05499},
+  note      = {Code: \url{https://github.com/IDEA-Research/GroundingDINO}; weights: \url{https://huggingface.co/IDEA-Research/grounding-dino-base}}
+}
+
+% venue: OpenReview "ICLR 2025 Oral" (forum Ha6RTeWMd0). 18 authors.
+@inproceedings{sam2,
+  title     = {{{SAM} 2: Segment Anything in Images and Videos}},
+  author    = {Ravi, Nikhila and Gabeur, Valentin and Hu, Yuan-Ting and Hu, Ronghang and Ryali, Chaitanya and Ma, Tengyu and Khedr, Haitham and R{\"a}dle, Roman and Rolland, Chloe and Gustafson, Laura and others},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+  eprint    = {2408.00714},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2408.00714},
+  note      = {Code: \url{https://github.com/facebookresearch/sam2}}
+}
+
+% arXiv 2511.16719 (cited in facebookresearch/sam3 README). venue: OpenReview "ICLR 2026 Poster" (forum r35clVtGzw). 38 authors.
+@inproceedings{sam3,
+  title     = {{{SAM} 3: Segment Anything with Concepts}},
+  author    = {Carion, Nicolas and Gustafson, Laura and Hu, Yuan-Ting and Debnath, Shoubhik and Hu, Ronghang and Suris, Didac and Ryali, Chaitanya and Alwala, Kalyan Vasudev and Khedr, Haitham and Huang, Andrew and others},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  eprint    = {2511.16719},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2511.16719},
+  note      = {Code: \url{https://github.com/facebookresearch/sam3}}
+}
+
+% ---------------------------------------------------------------- 3D detection
+% venue: arXiv comment "Camera-ready version of 3DODI workshop at ICCV 2021"
+@inproceedings{fcos3d,
+  title     = {{{FCOS3D}: Fully Convolutional One-Stage Monocular {3D} Object Detection}},
+  author    = {Wang, Tai and Zhu, Xinge and Pang, Jiangmiao and Lin, Dahua},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)},
+  year      = {2021},
+  eprint    = {2104.10956},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2104.10956}
+}
+
+% venue: arXiv comment "Conference on Robot Learning (CoRL) 2021"
+@inproceedings{pgd,
+  title     = {{Probabilistic and Geometric Depth: Detecting Objects in Perspective}},
+  author    = {Wang, Tai and Zhu, Xinge and Pang, Jiangmiao and Lin, Dahua},
+  booktitle = {Conference on Robot Learning (CoRL)},
+  year      = {2021},
+  eprint    = {2107.14160},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2107.14160}
+}
+
+% venue: arXiv comment "Accepted by CVPR 2019"
+@inproceedings{pseudolidar,
+  title     = {{Pseudo-{LiDAR} from Visual Depth Estimation: Bridging the Gap in {3D} Object Detection for Autonomous Driving}},
+  author    = {Wang, Yan and Chao, Wei-Lun and Garg, Divyansh and Hariharan, Bharath and Campbell, Mark and Weinberger, Kilian Q.},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2019},
+  eprint    = {1812.07179},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/1812.07179}
+}
+
+% venue: arXiv comment "Accepted to International Conference on Learning Representations (ICLR) 2020"
+@inproceedings{pseudolidarpp,
+  title     = {{Pseudo-{LiDAR}++: Accurate Depth for {3D} Object Detection in Autonomous Driving}},
+  author    = {You, Yurong and Wang, Yan and Chao, Wei-Lun and Garg, Divyansh and Pleiss, Geoff and Hariharan, Bharath and Campbell, Mark and Weinberger, Kilian Q.},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2020},
+  eprint    = {1906.06310},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/1906.06310}
+}
+
+% venue: arXiv comment "In Proceedings of the ICCV 2021"
+@inproceedings{dd3d,
+  title     = {{Is Pseudo-{Lidar} Needed for Monocular {3D} Object Detection?}},
+  author    = {Park, Dennis and Ambrus, Rares and Guizilini, Vitor and Li, Jie and Gaidon, Adrien},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2021},
+  eprint    = {2108.06417},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2108.06417}
+}
+
+% venue: arXiv comment "ECCV 2020"
+@inproceedings{lss,
+  title     = {{Lift, Splat, Shoot: Encoding Images from Arbitrary Camera Rigs by Implicitly Unprojecting to {3D}}},
+  author    = {Philion, Jonah and Fidler, Sanja},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2020},
+  eprint    = {2008.05711},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2008.05711}
+}
+
+% venue: arXiv comment "Accepted to CORL 2021"
+@inproceedings{detr3d,
+  title     = {{{DETR3D}: {3D} Object Detection from Multi-View Images via {3D}-to-{2D} Queries}},
+  author    = {Wang, Yue and Guizilini, Vitor and Zhang, Tianyuan and Wang, Yilun and Zhao, Hang and Solomon, Justin},
+  booktitle = {Conference on Robot Learning (CoRL)},
+  year      = {2021},
+  eprint    = {2110.06922},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2110.06922}
+}
+
+% venue: arXiv comment "Accepted to ECCV 2022"
+@inproceedings{bevformer,
+  title     = {{{BEVFormer}: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers}},
+  author    = {Li, Zhiqi and Wang, Wenhai and Li, Hongyang and Xie, Enze and Sima, Chonghao and Lu, Tong and Yu, Qiao and Dai, Jifeng},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2022},
+  eprint    = {2203.17270},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2203.17270}
+}
+
+% ---------------------------------------------------------------- learning / estimation tools
+% venue: ICLR 2022 virtual site "2022 Poster", links OpenReview forum nZeVKeeFYf9
+% (openreview.net itself returned a bot-challenge page, so it was confirmed via iclr.cc)
+@inproceedings{lora,
+  title     = {{{LoRA}: Low-Rank Adaptation of Large Language Models}},
+  author    = {Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2022},
+  eprint    = {2106.09685},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2106.09685}
+}
+
+% venue: NeurIPS proceedings metadata (Advances in Neural Information Processing Systems, pp. 3146--3154);
+% search result for proceedings page identifies it as volume 30 (NIPS 2017)
+@inproceedings{lightgbm,
+  title     = {{{LightGBM}: A Highly Efficient Gradient Boosting Decision Tree}},
+  author    = {Ke, Guolin and Meng, Qi and Finley, Thomas and Wang, Taifeng and Chen, Wei and Ma, Weidong and Ye, Qiwei and Liu, Tie-Yan},
+  booktitle = {Advances in Neural Information Processing Systems (NIPS)},
+  volume    = {30},
+  pages     = {3146--3154},
+  year      = {2017},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html}
+}
+
+% Crossref DOI 10.1109/IVS.2017.7995698
+% UNVERIFIED in fresh publisher check: publisher DOI inaccessible in this pass; metadata retained, entry not cited in v6.
+@inproceedings{lshape,
+  title     = {{Efficient {L}-Shape Fitting for Vehicle Detection Using Laser Scanners}},
+  author    = {Zhang, Xiao and Xu, Wenda and Dong, Chiyu and Dolan, John M.},
+  booktitle = {IEEE Intelligent Vehicles Symposium (IV)},
+  pages     = {54--59},
+  year      = {2017},
+  doi       = {10.1109/IVS.2017.7995698},
+  url       = {https://doi.org/10.1109/IVS.2017.7995698}
+}
+
+% Crossref DOI 10.1109/34.88573
+% UNVERIFIED in fresh publisher check: publisher JavaScript challenge; metadata retained, entry not cited in v6.
+@article{umeyama,
+  title   = {{Least-Squares Estimation of Transformation Parameters Between Two Point Patterns}},
+  author  = {Umeyama, S.},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  volume  = {13},
+  number  = {4},
+  pages   = {376--380},
+  year    = {1991},
+  doi     = {10.1109/34.88573},
+  url     = {https://doi.org/10.1109/34.88573}
+}
+
+% Crossref DOI 10.1145/358669.358692 (Crossref stores the short title "Random sample consensus";
+% full title with subtitle confirmed on SRI International's publication page; ACM DL returned 403)
+% UNVERIFIED in fresh publisher check: ACM DOI inaccessible; metadata retained, entry not cited in v6.
+@article{ransac,
+  title   = {{Random Sample Consensus: A Paradigm for Model Fitting with Applications to Image Analysis and Automated Cartography}},
+  author  = {Fischler, Martin A. and Bolles, Robert C.},
+  journal = {Communications of the ACM},
+  volume  = {24},
+  number  = {6},
+  pages   = {381--395},
+  year    = {1981},
+  doi     = {10.1145/358669.358692},
+  url     = {https://doi.org/10.1145/358669.358692}
+}
+
+% Crossref DOI 10.1007/978-3-030-58452-8_28 (Computer Vision -- ECCV 2020, LNCS)
+@inproceedings{sqpnp,
+  title     = {{A Consistently Fast and Globally Optimal Solution to the Perspective-n-Point Problem}},
+  author    = {Terzakis, George and Lourakis, Manolis},
+  booktitle = {Computer Vision -- {ECCV} 2020},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  pages     = {478--494},
+  year      = {2020},
+  doi       = {10.1007/978-3-030-58452-8_28},
+  url       = {https://doi.org/10.1007/978-3-030-58452-8_28}
+}
+
+% Crossref DOI 10.1201/9780429246593 and the Routledge product page both give 1994 (not 1993);
+% Routledge page: "Copyright 1994", Chapman & Hall. Year set to what the web sources show.
+% UNVERIFIED in fresh publisher check: publisher product/DOI inaccessible; metadata retained, entry not cited in v6.
+@book{efron,
+  title     = {{An Introduction to the Bootstrap}},
+  author    = {Efron, Bradley and Tibshirani, R. J.},
+  publisher = {Chapman and Hall/CRC},
+  year      = {1994},
+  doi       = {10.1201/9780429246593},
+  url       = {https://doi.org/10.1201/9780429246593}
+}
+
+% Crossref DOI 10.1115/1.3662552
+% UNVERIFIED in fresh publisher check: ASME DOI inaccessible; metadata retained, entry not cited in v6.
+@article{kalman,
+  title   = {{A New Approach to Linear Filtering and Prediction Problems}},
+  author  = {Kalman, R. E.},
+  journal = {Journal of Basic Engineering},
+  volume  = {82},
+  number  = {1},
+  pages   = {35--45},
+  year    = {1960},
+  doi     = {10.1115/1.3662552},
+  url     = {https://doi.org/10.1115/1.3662552}
+}
+
+% Crossref DOI 10.1214/aoms/1177703732
+% UNVERIFIED in fresh publisher check: publisher response has no usable metadata; metadata retained, entry not cited in v6.
+@article{huber,
+  title   = {{Robust Estimation of a Location Parameter}},
+  author  = {Huber, Peter J.},
+  journal = {The Annals of Mathematical Statistics},
+  volume  = {35},
+  number  = {1},
+  pages   = {73--101},
+  year    = {1964},
+  doi     = {10.1214/aoms/1177703732},
+  url     = {https://doi.org/10.1214/aoms/1177703732}
+}
+
+% Pass 2: title, full authors and year confirmed by opening the entry URL.
+@inproceedings{yang2025mood,
+  title     = {{3D-MOOD: Lifting 2D to 3D for Monocular Open-Set Object Detection}},
+  author    = {Yang, Yung-Hsu and Piccinelli, Luigi and Segu, Mattia and Li, Siyuan and Huang, Rui and Fu, Yuqian and Pollefeys, Marc and Blum, Hermann and Bauer, Zuria},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2507.23567}
+}
+
+% Pass 2: title, full authors and year confirmed by opening the entry URL.
+@inproceedings{yao2026ovmono3d,
+  title     = {{Open Vocabulary Monocular 3D Object Detection}},
+  author    = {Yao, Jin and Gu, Hao and Chen, Xuweiyi and Wang, Jiayun and Cheng, Zezhou},
+  booktitle = {International Conference on 3D Vision (3DV)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2411.16833}
+}
+
+% Pass 2: title, full authors and year confirmed by opening the entry URL.
+@inproceedings{park2022solofusion,
+  title     = {{Time Will Tell: New Outlooks and A Baseline for Temporal Multi-View 3D Object Detection}},
+  author    = {Park, Jinhyung and Xu, Chenfeng and Yang, Shijia and Keutzer, Kurt and Kitani, Kris and Tomizuka, Masayoshi and Zhan, Wei},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2023},
+  url       = {https://arxiv.org/abs/2210.02443}
+}
+
+% Pass 2: title, full authors and year confirmed by opening the entry URL.
+@inproceedings{li2023bevdepth,
+  title     = {{BEVDepth: Acquisition of Reliable Depth for Multi-view 3D Object Detection}},
+  author    = {Li, Yinhao and Ge, Zheng and Yu, Guanyi and Yang, Jinrong and Wang, Zengran and Shi, Yukang and Sun, Jianjian and Li, Zeming},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+  year      = {2023},
+  url       = {https://arxiv.org/abs/2206.10092}
+}
+
+% Pass 2: title, full authors and year confirmed by opening the entry URL.
+@article{yang2023vidar,
+  title     = {{Visual Point Cloud Forecasting enables Scalable Autonomous Driving}},
+  author    = {Yang, Zetong and Chen, Li and Sun, Yanan and Li, Hongyang},
+  journal = {arXiv preprint},
+  year = {2023},
+  url       = {https://arxiv.org/abs/2312.17655}
+}
+
+% Pass 2: title, full authors and year confirmed by opening the entry URL.
+@inproceedings{li2025preworld,
+  title     = {{Semi-Supervised Vision-Centric 3D Occupancy World Model for Autonomous Driving}},
+  author    = {Li, Xiang and Li, Pengfei and Zheng, Yupeng and Sun, Wei and Wang, Yan and Chen, Yilun},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2502.07309}
+}
+
+@article{moge2,
+  title = {{{MoGe-2}: Accurate Monocular Geometry with Metric Scale and Sharp Details}},
+  author = {Wang, Ruicheng and Xu, Sicheng and Dong, Yue and Deng, Yu and Xiang, Jianfeng and Lv, Zelong and Sun, Guangzhong and Tong, Xin and Yang, Jiaolong},
+  journal = {arXiv preprint},
+  year = {2025},
+  url = {https://arxiv.org/abs/2507.02546}
+}
+
+% v6.6: authors, title, submission year and identifier checked on the arXiv abstract page.
+@article{sparse4dv3,
+  title = {{{Sparse4D} v3: Advancing End-to-End {3D} Detection and Tracking}},
+  author = {Lin, Xuewu and Pei, Zixiang and Lin, Tianwei and Huang, Lichao and Su, Zhizhong},
+  journal = {arXiv preprint},
+  year = {2023},
+  url = {https://arxiv.org/abs/2311.11722}
+}

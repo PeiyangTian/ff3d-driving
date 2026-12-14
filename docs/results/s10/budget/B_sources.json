@@ -1,0 +1,5 @@
+{
+  "pi3": "pi3/mono_depth.unidepth_v2",
+  "vggt": "vggt/mono_depth.unidepth_v2",
+  "_release_context": "Historical experiment record. Current front-camera detector headlines use Q_front_reference nms_front; raw/native comparisons remain historical."
+}
