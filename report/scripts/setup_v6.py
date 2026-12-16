@@ -72,7 +72,7 @@ def setup():
 \suppressfloats[t]
 \IfFileExists{v6/planner_body.tex}{\input{v6/planner_body}}{\input{v6/bridge_body}}
 \FloatBarrier
-\begingroup\small\raggedright\interlinepenalty=10000\setlength{\bibsep}{0pt}
+\begingroup\small\raggedright\interlinepenalty=10000\setlength{\bibsep}{-1.6pt}
 \bibliographystyle{v6numeric}
 \renewcommand{\bibsection}{\section*{References}}
 \bibliography{refs}
