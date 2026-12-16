@@ -1,8 +1,10 @@
-"""Fetch pinned, hash-checked inference weights; ModelScope first, resumable HTTP-206 ranges second.
+"""Fetch pinned, hash-checked inference weights from Hugging Face, with resumable range requests.
 
 Usage: python setup/fetch_weights.py --manifest weights/manifest.json
 The manifest is an output: it records the source, size and hash of every file that was fetched.
 Uses only the standard library and populates a private Hugging Face cache under weights/hf-cache.
+Where huggingface.co is slow or blocked, set HF_ENDPOINT to a mirror (for example https://hf-mirror.com)
+and FF3D_MODELSCOPE=1 to prefer identical files on ModelScope; the hash check is the same.
 """
 import argparse
 import concurrent.futures
@@ -19,6 +21,7 @@ import urllib.parse
 
 ROOT = Path(os.environ.get("FF3D_ROOT", Path(__file__).resolve().parents[1]))
 WEIGHTS = ROOT / "weights"
+HF = os.environ.get("HF_ENDPOINT", "https://huggingface.co").rstrip("/")
 HUB = WEIGHTS / "hf-cache" / "hub"
 REPOS = (
     ("facebook/VGGT-1B", "860abec7937da0a4c03c41d3c269c366e82abdf9"),
@@ -75,7 +78,7 @@ def download(url, dest, size, expected, git=False):
     remote = [url]
 
     def resolve():
-        if urllib.parse.urlsplit(url).netloc != "hf-mirror.com":
+        if urllib.parse.urlsplit(url).netloc != urllib.parse.urlsplit(HF).netloc:
             return url
         parsed = urllib.parse.urlsplit(url)
         c = http.client.HTTPSConnection(parsed.netloc, timeout=60)
@@ -139,7 +142,7 @@ def fetch_repo(pair):
     if metadata.exists():
         meta = json.loads(metadata.read_text())
     else:
-        meta = get_json(f"https://hf-mirror.com/api/models/{repo}?blobs=true")
+        meta = get_json(f"{HF}/api/models/{repo}?blobs=true")
         metadata.parent.mkdir(parents=True, exist_ok=True)
         metadata.write_text(json.dumps(meta, indent=2) + "\n")
     sha = meta["sha"]
@@ -147,11 +150,13 @@ def fetch_repo(pair):
         raise ValueError(f"Upstream revision changed for {repo}: {sha} != {revision}")
     base = HUB / ("models--" + repo.replace("/", "--"))
     snapshot = base / "snapshots" / sha
-    try:
-        ms = get_json(f"https://modelscope.cn/api/v1/models/{repo}/repo/files?Revision=master&Recursive=true")
-        ms_files = {v["Path"]: v for v in ms["Data"]["Files"]}
-    except (OSError, KeyError):
-        ms_files = {}
+    ms_files = {}
+    if os.environ.get("FF3D_MODELSCOPE") == "1":
+        try:
+            ms = get_json(f"https://modelscope.cn/api/v1/models/{repo}/repo/files?Revision=master&Recursive=true")
+            ms_files = {v["Path"]: v for v in ms["Data"]["Files"]}
+        except (OSError, KeyError):
+            pass
     records = []
     for info in meta["siblings"]:
         name = info["rfilename"]
@@ -170,9 +175,9 @@ def fetch_repo(pair):
         dest = snapshot / name
         dest.parent.mkdir(parents=True, exist_ok=True)
         # Mirror ACLs reject some SHA resolve URLs; content hashes still pin every byte from main.
-        url = f"https://hf-mirror.com/{repo}/resolve/main/{name}"
+        url = f"{HF}/{repo}/resolve/main/{name}"
         if repo == "blanchon/CUT3R":
-            url = f"https://hf-mirror.com/{repo}/resolve/{sha}/{name}"
+            url = f"{HF}/{repo}/resolve/{sha}/{name}"
         candidate = ms_files.get(name)
         if candidate and candidate["Size"] == size and (not lfs or candidate["Sha256"] == expected):
             url = f"https://modelscope.cn/models/{repo}/resolve/master/{name}"

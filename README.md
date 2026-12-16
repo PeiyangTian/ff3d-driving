@@ -109,7 +109,8 @@ layout of our GPU server. Their default paths start with `/mnt/workspace/...`; s
 where a script reads it, and edit the path at the top of the script otherwise.
 
 `setup/download_weights.sh` downloads and hash-checks the checkpoints of the first seven models
-(VGGT, MASt3R, MonST3R, CUT3R, SAM 2.1, Grounding DINO and Depth Anything V2) into `$FF3D_ROOT/weights`.
+(VGGT, MASt3R, MonST3R, CUT3R, SAM 2.1, Grounding DINO and Depth Anything V2) from Hugging Face into
+`$FF3D_ROOT/weights`. The unit tests do not need them.
 The other models come from the sources listed in the next section.
 
 ## External models and data
