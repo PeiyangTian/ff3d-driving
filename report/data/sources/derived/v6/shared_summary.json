@@ -15,10 +15,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     },
     {
@@ -36,10 +36,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     },
     {
@@ -57,10 +57,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     },
     {
@@ -78,10 +78,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     },
     {
@@ -99,10 +99,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     },
     {
@@ -120,10 +120,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     },
     {
@@ -301,10 +301,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     },
     {
@@ -322,10 +322,10 @@
       },
       "interval_source": {
         "path": "derived/v6/geometry_summary.json",
-        "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
+        "commit": "8f39232b91ab6686140ec2246cdfaeb7472b5bca",
         "dirty": true,
         "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-        "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
+        "sha256": "2f01fa61e8c5daefa3c2d9e28aa768e258bc92e74849deb1b926c6066eaaa4ab"
       }
     }
   ],

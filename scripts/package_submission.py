@@ -33,6 +33,24 @@ They need no dataset, weights or GPU and no FF3D_* variables; 48 tests pass and 
 skipped. Run the code and the tests on Linux or macOS, or on Windows inside WSL: several
 drivers use fcntl file locks, which Python does not provide on Windows.
 
+Where to look first:
+
+| File | What it does | Report |
+|---|---|---|
+| perception/export_masks.py | Object masks from Grounding DINO and SAM 2.1, or from annotated boxes | Section 3.1 |
+| geometry/lift.py | Metric scale; from the depth inside a mask to a point in the vehicle frame | Section 3.2 |
+| geometry/lift_head.py, training/lift_head_train.py | Features, targets and fitting of the lifting head | Section 3.3 |
+| training/lift_head_confidence.py | Confidence head | Section 3.4 |
+| eval/localization.py, eval/metrics.py | Matching, recall, average precision and scene bootstrap | Section 4.1 |
+| geometry/recon_*.py | Adapters that run the external depth and reconstruction models | Sections 4.2, 4.3 |
+| analysis/parallax_*.py | Recall against the time span of the input frames | Figure 3 |
+| training/lift_head_metric3d.py | Comparison of the Metric3D v2 pipeline with the detectors | Tables 2, 3 |
+| training/surround_driver.py, surround_worker.py, surround_train.py | Six cameras, official protocol | Section 4.6 |
+| training/train.py, training/s14_train.py | Fine-tuning of VGGT and UniDepth V2 with LiDAR depth | Section 4.8 |
+
+The models themselves are external code and are not included; Table 11 of the report lists
+their sources.
+
 | Directory | Purpose |
 |---|---|
 | datasets | Dataset readers and clip construction; camera-time frame alignment. |
