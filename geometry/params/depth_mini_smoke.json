@@ -64,7 +64,7 @@
   "n_points": 55865,
   "n_scenes": 3,
   "n_clips": 28,
-  "source": "/home/junti/projects/ReconLR/s2_root/outputs/depth_calib/oracle_gt/vggt_points.npz",
+  "source": "outputs/depth_calib/oracle_gt/vggt_points.npz",
   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
  },
  "cut3r": {
@@ -135,7 +135,7 @@
   "n_points": 55865,
   "n_scenes": 3,
   "n_clips": 28,
-  "source": "/home/junti/projects/ReconLR/s2_root/outputs/depth_calib/oracle_gt/cut3r_points.npz",
+  "source": "outputs/depth_calib/oracle_gt/cut3r_points.npz",
   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
  },
  "mast3r": {
@@ -210,7 +210,7 @@
   "n_points": 55865,
   "n_scenes": 3,
   "n_clips": 28,
-  "source": "/home/junti/projects/ReconLR/s2_root/outputs/depth_calib/oracle_gt/mast3r_points.npz",
+  "source": "outputs/depth_calib/oracle_gt/mast3r_points.npz",
   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
  },
  "monst3r": {
@@ -284,7 +284,7 @@
   "n_points": 55865,
   "n_scenes": 3,
   "n_clips": 28,
-  "source": "/home/junti/projects/ReconLR/s2_root/outputs/depth_calib/oracle_gt/monst3r_points.npz",
+  "source": "outputs/depth_calib/oracle_gt/monst3r_points.npz",
   "commit": "8a7426e (filled in by hand: git cannot read this Windows worktree from WSL)"
  }
 }

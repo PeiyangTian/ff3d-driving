@@ -1,5 +1,6 @@
-# Server: uv venv --python <NAS-python-3.11> <NAS-env>; install torch/vision with --torch-backend cu128.
-# Remaining pip requirements are shared with the Nov 30 laptop; the laptop path is not revalidated here.
+# conda env create -f environment.yml && conda activate ff3d
+# Created from scratch on macOS arm64; the unit tests (python scripts/run_tests.py) pass there and on Linux.
+# On the GPU server the packages were installed with uv, with the CUDA 12.8 builds of torch and torchvision.
 name: ff3d
 channels:
   - conda-forge

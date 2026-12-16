@@ -4603,21 +4603,21 @@
   },
   {
     "path": "derived/v6/geometry_summary.json",
-    "commit": "15ae529a1ea2b59035632b3894a85446fc7b010a",
+    "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
     "dirty": true,
     "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-    "sha256": "d4e59b3594eff864abb9a81f762256408081dd6f988882291887f6a9e53c2c2b"
+    "sha256": "fb67aae9f48d41f82eea903ee443fd9ff07b166b3eb8385e5555a0638ab99ecd"
   },
   {
     "path": "derived/v6/shared_summary.json",
-    "commit": "15ae529a1ea2b59035632b3894a85446fc7b010a",
+    "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
     "dirty": true,
     "ref": "exact shared-export points/medians with supplied marginal CIs",
-    "sha256": "cbecce1963a5c47919916654a82131ce46503a65ba8844c0aaca306a67ff7d0f"
+    "sha256": "fa36b255771e61d432ea8125f60f4f6e3607edcda2db6e509f987e442eadbfe1"
   },
   {
     "path": "derived/v6/cdf_summary.json",
-    "commit": "15ae529a1ea2b59035632b3894a85446fc7b010a",
+    "commit": "7cb89571052d2522c75a9ac6cd46804ca5bce969",
     "dirty": true,
     "ref": "derived from the pinned per-object error table by scripts/summarize_cdf.py",
     "sha256": "e604d658a35383f83d81aa581a28194c15f2e70e8e5eb99190aa659451cd4d31"

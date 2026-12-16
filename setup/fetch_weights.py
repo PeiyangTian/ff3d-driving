@@ -1,6 +1,7 @@
 """Fetch pinned, hash-checked inference weights; ModelScope first, resumable HTTP-206 ranges second.
 
-Usage: python setup/fetch_weights.py --manifest /path/to/runs/s1/manifest.json
+Usage: python setup/fetch_weights.py --manifest weights/manifest.json
+The manifest is an output: it records the source, size and hash of every file that was fetched.
 Uses only the standard library and populates a private Hugging Face cache under weights/hf-cache.
 """
 import argparse
@@ -82,7 +83,7 @@ def download(url, dest, size, expected, git=False):
             c.request("HEAD", parsed.path + ("?" + parsed.query if parsed.query else ""))
             r = c.getresponse()
             headers = {k.lower(): v for k, v in r.getheaders()}
-            if r.status not in (200, 302, 307):
+            if r.status not in (200, 301, 302, 307, 308):
                 raise OSError(f"Resolve HTTP {r.status}")
             if headers.get("x-linked-size") and int(headers["x-linked-size"]) != size:
                 raise ValueError("Resolve size differs from pinned metadata")
@@ -212,7 +213,7 @@ def fetch_repo(pair):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--manifest", required=True)
+    ap.add_argument("--manifest", required=True, help="output file that records the downloaded weights")
     ap.add_argument("--repos", nargs="+", help="fetch only these repository IDs (for independent resume jobs)")
     args = ap.parse_args()
     selected = [pair for pair in REPOS if args.repos is None or pair[0] in args.repos]

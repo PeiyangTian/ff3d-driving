@@ -31,7 +31,7 @@
  },
  "run": "lidar_oracle/native",
  "mask_source": "oracle_gt",
- "clips": "/home/junti/projects/ReconLR/s2_root/outputs/clips.json",
+ "clips": "outputs/clips.json",
  "n_clips": 28,
  "n_scenes_offsets": 3,
  "offsets_n": {

@@ -32,8 +32,7 @@ training/lift_head_apply.py with --src and --heads output sets, and eval/localiz
 oracle_gt unidepth_v2/native+head --keys center_head --unit scene --boot 1000.
 That basic example has different inputs/backbone and is not the headline AP table.
 
-The original environment.yml is retained. It has not been recreated during release
-preparation; the tested Python/dependency versions are recorded with the release
-checks. External model packages may require separate compatible environments.
+environment.yml installs the versions used for the project and has been recreated from
+scratch on macOS arm64. External model packages may require separate environments.
 
 The tables subcommand now renders the checked v6.7b aggregate records, with nms_front detector references and a separate official six-camera panel; it does not rerun scoring or bootstrap calculations. To evaluate a provided official submission, run `python analysis/surround_eval.py --dataroot "$FF3D_DATAROOT" --results pipeline="$SURROUND_RESULTS" --out "$FF3D_PROJECT_ROOT/scored" --boot 1000`. The earlier M-only reporting path uses historical native-front references and is not the current headline. Q_front_reference documents the formatter range filter and second NMS.

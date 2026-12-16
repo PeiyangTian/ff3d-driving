@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
-# Server: source repro/env.sh and activate the pre-G0 ff3d environment first.
-# No conda activation or package installation; laptop download path is untested after this port.
+# Download the checkpoints of the seven models listed in setup/fetch_weights.py to $FF3D_ROOT/weights
+# (default: weights/ in this checkout). Activate the ff3d environment first. Every file is checked against
+# its pinned hash; interrupted downloads resume. weights/manifest.json is written by the script.
+# Linux and macOS only (WSL on Windows).
 set -euo pipefail
 CODE="$(cd "$(dirname "$0")/.." && pwd)"
 export FF3D_ROOT="${FF3D_ROOT:-$CODE}"

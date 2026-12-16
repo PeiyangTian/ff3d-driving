@@ -70,6 +70,9 @@ def run():
                 caption=re.search(r'\\caption\{([^{}\n]*)\}',text)[1]
                 rows=[l for l in text.splitlines() if ' & ' in l and l.endswith(r' \\') and not l.startswith('Asset &')]
                 return caption,rows
+            if name=='ap':
+                # The caption was reworded in v6.9; every row must stay the same.
+                text=re.sub(r'(?s)\\caption\{.*?(?=\n\\label)','',text)
             text=re.sub(r'(\\begin\{table\})\[[^]]*\]',r'\1',text)
             text=re.sub(r'\\addlinespace\[[^]]*\]','',text)
             return '\n'.join(line for line in text.splitlines() if line.strip())

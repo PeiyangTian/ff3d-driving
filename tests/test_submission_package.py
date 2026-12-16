@@ -33,6 +33,7 @@ def test_archive_uses_tracked_source_and_external_output():
             assert archive.read('variants/example/geometry/example.py')==b'value = 2\n'
             assert table.encode() in archive.read('SUBMISSION_README.md')
             assert 'docs/results/bulk.json' not in archive.namelist()
+            assert hashlib.sha256(b'value = 1\n').hexdigest() in archive.read('MANIFEST.txt').decode()
             assert 'analysis/untracked_canary.py' not in archive.namelist()
         assert not (repo/'SUBMISSION_README.md').exists() and not (repo/'submission').exists()
         package.main(['--output-dir',str(output)])

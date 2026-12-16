@@ -15,6 +15,7 @@ def main():
     ap.add_argument('--scratch',type=Path)
     ap.add_argument('--output',type=Path)
     args=ap.parse_args()
+    if args.scratch:args.scratch=args.scratch.resolve()  # tests run with another working directory
     code=Path(__file__).resolve().parents[1]
     with tempfile.TemporaryDirectory(prefix='ff3d_tests_',dir=args.scratch) as folder:
         temporary=Path(folder);assets=temporary/'assets';(assets/'outputs').mkdir(parents=True)

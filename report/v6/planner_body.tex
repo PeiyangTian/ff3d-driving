@@ -200,7 +200,7 @@ The conclusion does not depend on the LiDAR fit either. When the scale is instea
 
 Multi-frame models should benefit from a longer history, because a moving camera sees a static object from different positions.
 \Cref{fig:temporal} shows that they do, but mainly for static cars, by which we mean cars whose annotated speed is at most 0.5\,m/s.
-Compared with a single image, eight frames spread over 4.67\,s raise the recall of VGGT by 15.9 points for static cars and give no clear change for moving cars; for Pi3 the gain for static cars is 12.6 points, and moving cars improve as well.
+Compared with a single image, eight frames spread over 4.67\,s raise the recall of VGGT by 15.9 points for static cars and give no clear change for moving cars; for Pi3 the gain for static cars is 12.6 points, and moving cars, which start from a higher recall with a single image (64.5\% against 54.6\% for static cars), improve as well.
 Most of this gain is reached with about two seconds of history; doubling the span from 2.33 to 4.67\,s adds less than one point.
 We attribute the limited effect to the geometry of driving.
 The vehicle moves mostly along its optical axis, so the objects ahead of it show little parallax, and the objects that matter most often move themselves, which breaks the static-scene assumption behind multi-view geometry.
@@ -281,7 +281,7 @@ VGGT, by contrast, locates more cars at night than in daylight (58\% against 40\
 
 Because the head is learned, we also ask how specific it is to its training data.
 These transfer tests use oracle masks and a camera-only variant of the head, without the speed input and other camera-specific features, and most of them were run with UniDepth~V2.
-Within nuScenes the head transfers well: applied to the rear and front-left cameras, a head fitted on the front camera is 0.9 and 2.9 points behind a head fitted on the target camera (\cref{tab:transfer} in Appendix~\ref{app:results}).
+Within nuScenes the head transfers well: applied to the rear and front-left cameras, a head fitted on the front camera is about 1 and 3 points behind a head fitted on the target camera (\cref{tab:transfer} in Appendix~\ref{app:results}).
 Across datasets the transfer is partial.
 On KITTI, without any KITTI label and with the error measured in the horizontal plane of the camera, the nuScenes heads locate 81.2\% of cars and 85.7\% of pedestrians with Metric3D~v2 and 73.7\% and 81.2\% with UniDepth~V2, so the advantage of the better backbone carries over.
 With UniDepth~V2, however, the transferred head locates fewer cars than a single offset per class that was fitted on nuScenes and carried over (78.3\%), and a head fitted on KITTI boxes is 11 points better.

@@ -67,10 +67,13 @@ and in [docs](docs/PROTOCOL.md).
 
 Datasets, weights and caches are not bundled. Use the frozen cache layout in [the reproduction guide](docs/REPRODUCTION.md).
 
-1. Install the environment and set the data location:
+1. Install the environment:
    ```bash
    conda env create -f environment.yml
    conda activate ff3d
+   ```
+   This is enough for the unit tests (`python scripts/run_tests.py`). The cached replay below also needs the data locations:
+   ```bash
    export ROOT=/path/to/experiment-assets
    export FF3D_PROJECT_ROOT="$ROOT"
    export FF3D_CODE_ROOT="$PWD"
@@ -101,8 +104,13 @@ Datasets, weights and caches are not bundled. Use the frozen cache layout in [th
 To fit models again, use the training drivers with the declared training scene lists;
 do not select thresholds, checkpoints or parameters on validation scenes. The basic
 `lift_head_train.py` / `lift_head_apply.py` CLI is documented in their usage strings.
-Some historical experiment drivers retain machine-specific defaults; the reproduction
-guide lists the environment overrides and the retained paths.
+Many scripts, mainly in `analysis/`, `viz/`, `setup/` and `training/`, were written for the directory
+layout of our GPU server. Their default paths start with `/mnt/workspace/...`; set `FF3D_PROJECT_ROOT`
+where a script reads it, and edit the path at the top of the script otherwise.
+
+`setup/download_weights.sh` downloads and hash-checks the checkpoints of the first seven models
+(VGGT, MASt3R, MonST3R, CUT3R, SAM 2.1, Grounding DINO and Depth Anything V2) into `$FF3D_ROOT/weights`.
+The other models come from the sources listed in the next section.
 
 ## External models and data
 
@@ -136,7 +144,7 @@ reported as unknown rather than inferred.
 | `viz/` | Figures and video-rendering code. |
 | `setup/` | External code/checkpoint setup and compatibility helpers. |
 | `scripts/`, `tests/` | Reproduction helpers, source packaging and synthetic tests. |
-| `docs/` | Interfaces, protocol, reproduction instructions and compact result records. |
+| `docs/` | Interfaces, protocol, reproduction instructions and compact result records. `proposal.md`, `baseline_results.md` and `results/2026-11-30/` hold the proposal and the results of the progress report on nuScenes-mini; the numbers in the final report replace them. |
 | `variants/` | Separate experiment implementations; see the table in variants/README.md. |
 | `report/` | LaTeX source, bibliography, figures, tables and the accepted built report. |
 
@@ -149,10 +157,9 @@ bash scripts/make_submission_zip.sh
 The optional Depth Anything 3 preprocessing check needs its external source package;
 set `FF3D_DA3_SRC` to its `src` directory to include it. It is explicitly skipped when
 that dependency is absent. No model weights or dataset are needed by the synthetic suite.
-Run the code and the tests on Linux, or on Windows inside WSL: several drivers use `fcntl`
+Run the code and the tests on Linux or macOS, or on Windows inside WSL: several drivers use `fcntl`
 file locks, which Python does not provide on Windows. `nuscenes-devkit` must be installed.
-The supplied environment file is the original project specification; the tested
-dependency versions are recorded with the release checks.
+The suite gives 48 passed and 1 skipped, both on Linux and on macOS arm64.
 
 Report: report/report.pdf
 
