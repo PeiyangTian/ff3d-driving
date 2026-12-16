@@ -149,6 +149,8 @@ bash scripts/make_submission_zip.sh
 The optional Depth Anything 3 preprocessing check needs its external source package;
 set `FF3D_DA3_SRC` to its `src` directory to include it. It is explicitly skipped when
 that dependency is absent. No model weights or dataset are needed by the synthetic suite.
+Run the code and the tests on Linux, or on Windows inside WSL: several drivers use `fcntl`
+file locks, which Python does not provide on Windows. `nuscenes-devkit` must be installed.
 The supplied environment file is the original project specification; the tested
 dependency versions are recorded with the release checks.
 
