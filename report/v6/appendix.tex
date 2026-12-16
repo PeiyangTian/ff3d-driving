@@ -67,6 +67,14 @@ For cars PGD is ahead of the pipeline with heads fitted on 150 scenes at every d
 
 
 
+\paragraph{Error distribution.}
+\Cref{fig:cdf} extends the recall of \cref{tab:main} to every tolerance between 0 and 5\,m.
+The lead of the Metric3D~v2 head over PGD is not tied to the tolerance of 2\,m. For pedestrians it is 11.1 points at 0.5\,m (paired interval [8.2, 13.8]) and 8.6 points at 5\,m ([6.6, 10.8]). For cars it grows from 2.5 points at 0.5\,m ([0.3, 4.8]) to 10.3 points at 2\,m and stays near ten points up to 5\,m; only below 0.3\,m does PGD locate slightly more cars.
+Further down, the order does depend on the tolerance. Pi3, for example, locates fewer cars than the two detectors at 2\,m but more from about 3.6\,m on, where the curves of the detectors flatten because some objects have no detector output inside their mask.
+The LiDAR reference has a different profile. For pedestrians its curve rises steeply and reaches 67.8\% at 0.5\,m, and the Metric3D~v2 head catches up with it only at about 2\,m. For cars its curve rises late, because the figure shows the reference with the class offset, which is a crude rule for cars. With the lifting head, LiDAR locates 44.1\% of the cars within 0.5\,m and 60.5\% within 1\,m, against 37.7\% and 61.2\% for the camera. The camera thus matches LiDAR from a tolerance of about 1\,m for cars and 2\,m for pedestrians, and at smaller tolerances LiDAR locates more objects of both classes.
+
+\input{v6/floats/cdf}
+
 \paragraph{Scale without LiDAR.}
 \Cref{tab:scale-controls} compares the LiDAR-fitted scale of the multi-frame models with a scale that needs no LiDAR.
 The LiDAR-free scale is computed separately for each reference frame by fusing four cues in log space: the distance travelled according to wheel odometry, the height of the camera above the ground plane, the depth predicted by the single-image model UniDepth~V2, and the typical size of the object classes. The weights of the cues were fitted on training scenes.
@@ -109,7 +117,7 @@ The difference is clear for pedestrians (5.8 points, interval [3.3, 8.3]) and no
 
 \Cref{tab:assets} lists the external code, model weights and datasets that we used, with their sources.
 All models were used with their released weights; the only weights trained in this project are those of the two heads and of the fine-tuning experiments of \cref{sec:finetune}.
-Our code is available at \par\noindent\mbox{\url{https://github.com/PeiyangTian/ff3d-driving}}.\par\noindent
+Our code is available at \mbox{\url{https://github.com/PeiyangTian/ff3d-driving}}.
 It contains the scripts for every experiment of this report and the result tables from which the numbers above are taken.
 Depth inference with UniDepth~V2 takes 0.062\,s per image; we did not measure the running time of the complete pipeline.
 

@@ -221,7 +221,7 @@ Fitting the head on all 700 training scenes instead of 150 adds one to two point
 
 At the 2\,m tolerance the recall of the Metric3D~v2 head is close to that of the LiDAR reference for pedestrians and higher for cars, but this does not mean that the camera matches LiDAR.
 The reference converts sparse returns with simple rules and fails mainly where returns are missing; Appendix~\ref{app:results} repeats the comparison for the objects with at least five returns.
-Where it has returns, LiDAR is much more precise: with the same lifting head, its median error is 0.51\,m for cars and 0.16\,m for pedestrians.
+Where it has returns, LiDAR is much more precise: with the same lifting head, its median error is 0.51\,m for cars and 0.16\,m for pedestrians, and within 0.5\,m of the true centre it locates 44.1\% of the cars and 67.1\% of the pedestrians, against 37.7\% and 35.8\% for the camera.
 The camera system reaches the coarse tolerance; it does not reach the precision.
 
 \subsection{Comparison with trained camera detectors}\label{sec:detectors}
@@ -235,6 +235,7 @@ The first comparison isolates localization.
 For every oracle mask we take the highest-scoring detector output whose projected 3D centre falls inside the mask, so that the detector, like our pipeline, contributes one estimate per object, and an object without such an output counts as a miss.
 Under this rule PGD locates 70.8\% of cars and 68.5\% of pedestrians, and FCOS3D 70.4\% and 67.4\% (group (d) of \cref{tab:main}).
 The Metric3D~v2 head is ahead by 10.3 points for cars (paired interval [8.5, 12.1]) and by 11.6 points for pedestrians ([9.0, 14.6]), and in \cref{fig:range} its recall is higher in every range bin beyond 10\,m, with a gap that widens with range.
+The lead is not specific to the 2\,m tolerance: it holds for cars at every tolerance from 0.3\,m to 5\,m, and for pedestrians at every tolerance up to 5\,m (\cref{fig:cdf} in Appendix~\ref{app:results}).
 This comparison is favourable to our pipeline in one respect: its masks come from the annotations, whereas a detector must find the object, and 6.2\% of cars and 8.2\% of pedestrians have no PGD output inside their mask.
 An alternative association by box overlap gives 73.2\% and 68.2\% for PGD and leads to the same conclusion. Both use the raw outputs of the detectors, which is the favourable choice for them: after the duplicate suppression described next, PGD locates 69.8\% of the cars and 66.2\% of the pedestrians.
 
@@ -393,4 +394,4 @@ The most promising direction is to give the system the geometric cue that a sing
 \section*{Individual contributions}
 % Draft wording of the planner; the group confirms it before submission. Typeset as given.
 Jun Tian designed the study and the experiments, implemented the pipeline, the two heads and the evaluation, ran the experiments, analysed the results and wrote the report.
-Peiyang Tian set up the project repository with the model setup scripts and the smoke tests, produced the error-distribution figure, checked the references and the code release, and prepared and published the video.
+Peiyang Tian set up the project repository with the model setup scripts and the smoke tests, produced the error-distribution figure (\cref{fig:cdf}), checked the references and the code release, and prepared and published the video.

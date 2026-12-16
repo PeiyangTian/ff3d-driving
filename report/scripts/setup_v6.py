@@ -17,7 +17,7 @@ def setup():
         pre=pre.replace(r"\input{numbers}",r"\input{v6/metadata}"+"\n"+r"\input{numbers}")
     pre=re.sub(r"(?m)^\\author\{.*$",lambda _:r"\author{\ReportAuthors}",pre)
     pre=re.sub(r"(?m)^\\date\{.*$",lambda _:r"\date{CS543 Computer Vision, Group 35, final project report, December 2026}",pre)
-    pre=re.sub(r"(?m)^\\newcommand\{\\VideoURL\}.*$",lambda _:r"\newcommand{\VideoURL}{[link to be added]}",pre)
+    pre=re.sub(r"(?m)^\\newcommand\{\\VideoURL\}.*$",lambda _:r"\newcommand{\VideoURL}{\url{https://youtu.be/3jYsxEvauGY}}",pre)
     pre=re.sub(r"(?m)^\\newcommand\{\\VOnlyMediaRoot\}.*\n", "",pre)
     pre+=r"\newcommand{\VOnlyMediaRoot}{v6/figures/s13}"+"\n"
     pre=pre.replace(r"\input{numbers}",r"\input{numbers}"+"\n"+r"\newcommand{\vSixCI}[3]{#1\,{\fontsize{7.5}{8}\selectfont[#2, #3]}}")

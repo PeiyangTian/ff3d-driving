@@ -4603,16 +4603,23 @@
   },
   {
     "path": "derived/v6/geometry_summary.json",
-    "commit": "df721a571006940d0f310b9a5967a403719ccf13",
+    "commit": "15ae529a1ea2b59035632b3894a85446fc7b010a",
     "dirty": true,
     "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
-    "sha256": "3b53ff3f7ef7317e647c2ae7844a8000b5350cb7cfa35bd0d6bb079bba98ed18"
+    "sha256": "d4e59b3594eff864abb9a81f762256408081dd6f988882291887f6a9e53c2c2b"
   },
   {
     "path": "derived/v6/shared_summary.json",
-    "commit": "df721a571006940d0f310b9a5967a403719ccf13",
+    "commit": "15ae529a1ea2b59035632b3894a85446fc7b010a",
     "dirty": true,
     "ref": "exact shared-export points/medians with supplied marginal CIs",
-    "sha256": "b49eeec3d46f12917e3590162012343be580c796b5ee34760f4023660198ae3e"
+    "sha256": "cbecce1963a5c47919916654a82131ce46503a65ba8844c0aaca306a67ff7d0f"
+  },
+  {
+    "path": "derived/v6/cdf_summary.json",
+    "commit": "15ae529a1ea2b59035632b3894a85446fc7b010a",
+    "dirty": true,
+    "ref": "derived from the pinned per-object error table by scripts/summarize_cdf.py",
+    "sha256": "e604d658a35383f83d81aa581a28194c15f2e70e8e5eb99190aa659451cd4d31"
   }
 ]

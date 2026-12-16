@@ -11,6 +11,7 @@ from pathlib import Path
 import pull_numbers as p
 import rescore_v6_baselines as rows
 import summarize_v6_shared_rows as shared
+import summarize_cdf
 import setup_v6,import_v6_prose,plot_v6,check_prose_numbers,apply_v6_planner,check_v65_facts,check_v66_facts,check_v67_facts
 
 def main():
@@ -23,6 +24,7 @@ def main():
   sync()
  rows.rescore()
  shared.summarize()
+ summarize_cdf.main()
  subprocess.run([sys.executable,str(p.ROOT/'scripts/pull_numbers.py'),'--tables-only'],check=True)
  setup_v6.setup();import_v6_prose.main(args.prose or p.ROOT/'v6/planner_source.tex');apply_v6_planner.apply();plot_v6.render()
  check_prose_numbers.run(p.ROOT/'v6/planner_source.tex',check_prose_numbers.REVIEW/'number_check.md')

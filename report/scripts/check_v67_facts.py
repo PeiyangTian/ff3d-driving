@@ -74,7 +74,9 @@ def run():
             text=re.sub(r'\\addlinespace\[[^]]*\]','',text)
             return '\n'.join(line for line in text.splitlines() if line.strip())
         assert content(expand(old(path).decode('utf8'),previous))==content(expand((ROOT/path).read_text(encoding='utf8'),current)),name
-    for path in (ROOT/'v6/figures').glob('*.pdf'):assert path.read_bytes()==old(path.relative_to(ROOT).as_posix()),path
+    for path in (ROOT/'v6/figures').glob('*.pdf'):
+        if path.name=='cdf.pdf':continue  # added in v6.8, see summarize_cdf.py
+        assert path.read_bytes()==old(path.relative_to(ROOT).as_posix()),path
     assert (ROOT/'v6/figures/s13/gallery_main.pdf').read_bytes()==old('v6/figures/s13/gallery_main.pdf')
     assert (ROOT/'refs.bib').read_bytes()==old('refs.bib')
     (ROOT/'v6/v67_fact_checks.json').write_text(json.dumps({'unconfirmed':[],'other_tables_figures_and_references_unchanged':True,'records':evidence},indent=2)+'\n',encoding='utf8',newline='\n')

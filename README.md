@@ -154,4 +154,4 @@ dependency versions are recorded with the release checks.
 
 Report: report/report.pdf
 
-Video: link to be added.
+Video: https://youtu.be/3jYsxEvauGY

@@ -184,7 +184,7 @@ def apply():
     # Assets flow directly after Appendix C prose, with repeated column headers.
     # Longtable may break only between complete rows; no float padding is used.
     caption=r'\caption{'+captions['tab:assets']+r'}\label{tab:assets}\\'
-    text=text.replace(r'\begin{table}[tb]\centering\footnotesize',r'\begingroup\footnotesize')
+    text=text.replace(r'\begin{table}[tb]\centering\footnotesize',r'\begingroup\footnotesize\setlength{\LTpre}{10pt}')
     text=re.sub(r'\\caption\{.*?\}\n\\label\{tab:assets\}\n','',text,flags=re.S)
     text=text.replace(r'\begin{tabular}',r'\begin{longtable}')
     spec_end=text.index(r'\toprule')
@@ -194,7 +194,7 @@ def apply():
     text=text.replace(r'\bottomrule\end{tabular}',r'\end{longtable}').replace(r'\end{table}',r'\endgroup')
     (V/'tables/assets.tex').write_text(text,encoding='utf-8',newline='\n')
     # Every main caption, including the algorithm, comes from the planner snapshot.
-    for label in ('pipeline','stages','temporal','range','pr','gallery','rings'):
+    for label in ('pipeline','stages','temporal','range','pr','gallery','rings','cdf'):
         path=V/'floats'/f'{label}.tex';text=path.read_text(encoding='utf-8');m=re.search(r'\\caption\{',text);_,end=braced(text,m.end())
         text=text[:m.end()]+captions['fig:'+label]+text[end-1:];path.write_text(text,encoding='utf-8',newline='\n')
     algorithm=blocks['alg:pipeline'];algorithm='\n'.join(line[2:] if line.startswith('% ') else line for line in algorithm.splitlines())
@@ -204,7 +204,7 @@ def apply():
     (V/'floats/algorithm.tex').write_text(algorithm+'\n',encoding='utf-8',newline='\n')
     appendix=checks(uncomment((V/'planner_appendix.tex').read_text(encoding='utf-8')),decisions,records)
     appendix=mapped(appendix).replace(r'\appendix','',1)
-    appendix=appendix.replace(r'\url{https://github.com/PeiyangTian/ff3d-driving}.',r'\par\noindent\mbox{\url{https://github.com/PeiyangTian/ff3d-driving}}.\par\noindent')
+    appendix=appendix.replace(r'\url{https://github.com/PeiyangTian/ff3d-driving}.',r'\mbox{\url{https://github.com/PeiyangTian/ff3d-driving}}.')
     order=[('tab:additional-ap','ap'),('tab:scale-controls','scale_controls'),('tab:transfer','transfer'),('tab:adaptation','adaptation'),('tab:training-data','training_data'),('tab:assets','assets')]
     used=set();out=[]
     for paragraph in re.split(r'\n\s*\n',appendix):
@@ -212,7 +212,9 @@ def apply():
         for key,name in order:
             if key in paragraph and key not in used:
                 used.add(key);out.append(r'\input{v6/tables/'+name+'}')
-    assert len(used)==len(order),used
+        if 'fig:cdf' in paragraph and 'fig:cdf' not in used:
+            used.add('fig:cdf');out.append(r'\input{v6/floats/cdf}')
+    assert len(used)==len(order)+1,used
     placed='\n\n'.join(out)+'\n'
     # Encounter the first appendix table early enough to share the implementation
     # page; this changes float placement only, without a paragraph edit.
