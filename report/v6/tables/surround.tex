@@ -1,0 +1,23 @@
+\begin{table}[tbp]\centering\small\setlength{\tabcolsep}{0.75pt}
+\caption{Average precision (\%) of cars and pedestrians on all six cameras, computed with the official nuScenes
+detection toolkit on the 6,019 validation keyframes. Our pipeline processes each camera separately. In its first two
+rows the heads are those fitted on the front camera and estimates from different cameras are not merged; in the third
+row the heads are fitted on all six cameras of 150 training scenes, and of two estimates of one class from different
+cameras that lie within 2\,m of each other only the higher-ranked one is kept. PGD and FCOS3D are
+single-image detectors, and Sparse4Dv3 fuses the six cameras over time; all three are trained with 3D boxes on the
+nuScenes training set, and their public checkpoints reproduce the published scores in our evaluation.}
+\label{tab:surround}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+ & \multicolumn{4}{c}{Cars} & \multicolumn{4}{c}{Pedestrians} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Method & AP@0.5m & AP@1m & AP@2m & AP@4m & AP@0.5m & AP@1m & AP@2m & AP@4m \\
+\midrule
+Ours, front-camera heads (\nTraincalScenes{} scenes) & \csname value3045\endcsname & \csname value3046\endcsname & \csname value3047\endcsname & \csname value3048\endcsname & \csname value3049\endcsname & \csname value3050\endcsname & \csname value3051\endcsname & \csname value3052\endcsname \\
+Ours, front-camera heads (\curveScenesHigh{} scenes) & \csname value3053\endcsname & \csname value3054\endcsname & \csname value3055\endcsname & \csname value3056\endcsname & \csname value3057\endcsname & \csname value3058\endcsname & \csname value3059\endcsname & \csname value3060\endcsname \\
+Ours, six-camera heads (\nTraincalScenes{} scenes), merged & \csname value3061\endcsname & \csname value3062\endcsname & \csname value3063\endcsname & \csname value3064\endcsname & \csname value3065\endcsname & \csname value3066\endcsname & \csname value3067\endcsname & \csname value3068\endcsname \\
+\midrule
+FCOS3D~\cite{fcos3d} & \csname value3069\endcsname & \csname value3070\endcsname & \csname value3071\endcsname & \csname value3072\endcsname & \csname value3073\endcsname & \csname value3074\endcsname & \csname value3075\endcsname & \csname value3076\endcsname \\
+PGD~\cite{pgd} & \csname value3077\endcsname & \csname value3078\endcsname & \csname value3079\endcsname & \csname value3080\endcsname & \csname value3081\endcsname & \csname value3082\endcsname & \csname value3083\endcsname & \csname value3084\endcsname \\
+Sparse4Dv3~\cite{sparse4dv3} & \csname value3085\endcsname & \csname value3086\endcsname & \csname value3087\endcsname & \csname value3088\endcsname & \csname value3089\endcsname & \csname value3090\endcsname & \csname value3091\endcsname & \csname value3092\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

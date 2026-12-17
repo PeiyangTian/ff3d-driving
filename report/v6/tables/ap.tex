@@ -1,0 +1,16 @@
+\begin{table}[tb]\centering\small\setlength{\tabcolsep}{2.5pt}
+\caption{End-to-end average precision (\%) at the four matching distances of the nuScenes benchmark, for the
+methods of Table~\ref{tab:e2e}. The detector rows use the front-camera outputs after the standard duplicate suppression. For cars PGD has the higher AP at every distance, except at 2\,m against the heads fitted on 700 scenes; its lead over the heads fitted on 150 scenes is clear at 0.5 and 4\,m. For pedestrians our pipeline is ahead at 0.5, 1 and 2\,m.}
+\label{tab:additional-ap}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+ & \multicolumn{4}{c}{Cars} & \multicolumn{4}{c}{Pedestrians} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Method & AP@0.5m & AP@1m & AP@2m & AP@4m & AP@0.5m & AP@1m & AP@2m & AP@4m \\
+\midrule
+Ours, Metric3D v2 (\nTraincalScenes{} scenes) & \csname plPointvalue2941\endcsname & \csname plPointvalue2942\endcsname & \csname plPointvalue2943\endcsname & \csname plPointvalue2944\endcsname & \csname plPointvalue2945\endcsname & \csname plPointvalue2946\endcsname & \csname plPointvalue2947\endcsname & \csname plPointvalue2948\endcsname \\
+Ours, Metric3D v2 (\curveScenesHigh{} scenes) & \csname plPointvalue2953\endcsname & \csname plPointvalue2954\endcsname & \csname plPointvalue2955\endcsname & \csname plPointvalue2956\endcsname & \csname plPointvalue2957\endcsname & \csname plPointvalue2958\endcsname & \csname plPointvalue2959\endcsname & \csname plPointvalue2960\endcsname \\
+Ours, UniDepth V2 (\nTraincalScenes{} scenes) & \csname plPointvalue2965\endcsname & \csname plPointvalue2966\endcsname & \csname plPointvalue2967\endcsname & \csname plPointvalue2968\endcsname & \csname plPointvalue2969\endcsname & \csname plPointvalue2970\endcsname & \csname plPointvalue2971\endcsname & \csname plPointvalue2972\endcsname \\
+PGD~\cite{pgd} & \csname plPointvalue2977\endcsname & \csname plPointvalue2978\endcsname & \csname plPointvalue2979\endcsname & \csname plPointvalue2980\endcsname & \csname plPointvalue2981\endcsname & \csname plPointvalue2982\endcsname & \csname plPointvalue2983\endcsname & \csname plPointvalue2984\endcsname \\
+FCOS3D~\cite{fcos3d} & \csname plPointvalue2989\endcsname & \csname plPointvalue2990\endcsname & \csname plPointvalue2991\endcsname & \csname plPointvalue2992\endcsname & \csname plPointvalue2993\endcsname & \csname plPointvalue2994\endcsname & \csname plPointvalue2995\endcsname & \csname plPointvalue2996\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

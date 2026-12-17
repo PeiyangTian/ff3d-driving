@@ -1,0 +1,32 @@
+{
+ "features": {
+  "$ROOT/cs543/root/outputs/s10_train700/features/oracle_gt/unidepth_v2__native/shard000of001.npz": "bb0439704a224a989aa637a8cedde8c380e0e5ea19de2dd7f6a62cf774e27963"
+ },
+ "n_before": 42209,
+ "n_after": 42209,
+ "clips": "$ROOT/cs543/runs/s10/extended/train700_all.json",
+ "features_predeclared": [
+  "is_car",
+  "log_range",
+  "bearing",
+  "log_depth_median",
+  "ang_left",
+  "ang_right",
+  "ang_width",
+  "bearing_offset_bbox",
+  "elev_top",
+  "elev_bottom",
+  "elev_height",
+  "lateral_m",
+  "height_m",
+  "q05",
+  "q10",
+  "q25",
+  "q75",
+  "q90",
+  "q95",
+  "core_q10",
+  "core_q50",
+  "core_q90"
+ ]
+}

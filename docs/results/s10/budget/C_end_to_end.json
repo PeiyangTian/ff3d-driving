@@ -1,0 +1,13 @@
+{
+  "tables": [
+    "detector_transfer/lidar_oracle/README.md",
+    "detector_transfer/native_oracle_early/README.md",
+    "detector_transfer/pi3/README.md",
+    "detector_transfer/unidepth_curve/README.md",
+    "detector_transfer/unidepth_v2/README.md",
+    "detector_transfer/vggt/README.md"
+  ],
+  "protocol": "S4 frozen matching, all eligible GT denominators",
+  "status": "finished",
+  "_release_context": "Historical experiment record. Current front-camera detector headlines use Q_front_reference nms_front; raw/native comparisons remain historical."
+}

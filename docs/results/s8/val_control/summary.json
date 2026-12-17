@@ -1,0 +1,85 @@
+{
+  "kind": "real_data_coordinate_positive_control_only",
+  "not_a_model_result": true,
+  "split": "val",
+  "n_clips": 950,
+  "n_scenes": 50,
+  "partial": true,
+  "expected_clips": 2887,
+  "clip_list_sha256": "f25ff9c5a5427d38a105ea78d7be2d359513b42586d5040bc4f67e9227a08905",
+  "code_revision": "4be0211cd173890573bbb22fe46f7272728098ba",
+  "dirty": "",
+  "commands": [
+    [
+      "$ROOT/cs543/wt/s8/.venv/bin/python",
+      "setup/audit_s1.py",
+      "control"
+    ],
+    [
+      "$ROOT/cs543/wt/s8/.venv/bin/python",
+      "eval/localization.py",
+      "oracle_gt",
+      "gt_control/native",
+      "--keys",
+      "center_prior",
+      "--unit",
+      "scene",
+      "--boot",
+      "1000",
+      "--name",
+      "coordinate_control"
+    ]
+  ],
+  "bootstrap_seed": 0,
+  "bootstrap_draws": 1000,
+  "bootstrap_unit": "scene",
+  "metrics": [
+    {
+      "label": "car",
+      "n": 1874,
+      "median_m": 1.6869939089423152e-13,
+      "median_ci": [
+        1.4988454354814964e-13,
+        1.8669924419799312e-13
+      ],
+      "max_m": 8.05896509031066e-13,
+      "r2": 100,
+      "r2_ci": [
+        100,
+        100
+      ]
+    },
+    {
+      "label": "pedestrian",
+      "n": 1271,
+      "median_m": 1.299080495788968e-13,
+      "median_ci": [
+        1.1134513005270335e-13,
+        1.53686493104307e-13
+      ],
+      "max_m": 8.832638542762817e-13,
+      "r2": 100,
+      "r2_ci": [
+        100,
+        100
+      ]
+    }
+  ],
+  "coordinate": {
+    "kind": "coordinate_positive_control",
+    "objects": 3145,
+    "max_3d_conversion_error_m": 8.832645520262641e-13
+  },
+  "output_set": "s8_val_coordinate_f25ff9c5a5427d38",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "nuscenes-devkit": "1.2.0"
+  },
+  "executed_source_sha256": {
+    "setup/audit_s1.py": "a53d893105288325e82d3a564af6baf9676d88b9ab8eb9448d36899873189514",
+    "datasets/nuscenes_io.py": "4b60bde2fbdd4381025ef492c50212f3ee1cf2f92b5d8c42743bcc2ce4a52b9d",
+    "eval/localization.py": "8fbcdf6d65ac6b8c4decee1e81d54909f305a0b0b15ed2eae5a86ec7dcd4a353",
+    "eval/metrics.py": "3c9fd1a8a71ad2edf7ecc0d944839ed1139f9fe9904af0dffe24e451953c3cdd",
+    "eval/gt_filter.py": "953b58c21bd9246848b90c42228370a44f4d00898d8a1cbb972303e2999d0565"
+  }
+}

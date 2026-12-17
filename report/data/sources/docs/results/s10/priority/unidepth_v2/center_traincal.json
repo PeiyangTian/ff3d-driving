@@ -1,0 +1,295 @@
+{
+ "clips": "$ROOT/cs543/runs/s2/generations/vggt_1a637e593aee/clips/s2_traincal_vggt_1a637e593aee_lidar_oracle.json",
+ "commit": "951892f",
+ "depth_quantile": {
+  "cut3r": {
+   "car": {
+    "core": 0.9,
+    "q": 0.75
+   },
+   "pedestrian": {
+    "core": 0.85,
+    "q": 0.85
+   }
+  },
+  "dav2_metric": {
+   "car": {
+    "core": 0.85,
+    "q": 0.65
+   },
+   "pedestrian": {
+    "core": 0.35,
+    "q": 0.35
+   }
+  },
+  "vggt": {
+   "car": {
+    "core": 0.55,
+    "q": 0.55
+   },
+   "pedestrian": {
+    "core": 0.05,
+    "q": 0.05
+   }
+  },
+  "unidepth_v2": {
+   "car": {
+    "q": 0.35,
+    "core": 0.35
+   },
+   "pedestrian": {
+    "q": 0.2,
+    "core": 0.15
+   }
+  }
+ },
+ "depth_quantile_commit": "9a00dd4",
+ "depth_quantile_fit": {
+  "cut3r": {
+   "car": {
+    "core": {
+     "median_abs_err": 2.428394029359442,
+     "median_abs_err_at_median": 2.652375545541272,
+     "median_err": -1.4080950612214806,
+     "median_err_at_median": -2.2787130581277353,
+     "n": 2097,
+     "q": 0.9
+    },
+    "q": {
+     "median_abs_err": 2.391709015440778,
+     "median_abs_err_at_median": 2.5949507235120883,
+     "median_err": -1.4017271542802305,
+     "median_err_at_median": -2.1486755162065734,
+     "n": 2097,
+     "q": 0.75
+    }
+   },
+   "pedestrian": {
+    "core": {
+     "median_abs_err": 2.4586680858686734,
+     "median_abs_err_at_median": 2.669205335215473,
+     "median_err": -0.8887774770357435,
+     "median_err_at_median": -1.5956445199119216,
+     "n": 1379,
+     "q": 0.85
+    },
+    "q": {
+     "median_abs_err": 2.549051191965102,
+     "median_abs_err_at_median": 2.647716834521969,
+     "median_err": -0.8206577680539553,
+     "median_err_at_median": -1.5660966199121695,
+     "n": 1379,
+     "q": 0.85
+    }
+   }
+  },
+  "dav2_metric": {
+   "car": {
+    "core": {
+     "median_abs_err": 1.8097089735713823,
+     "median_abs_err_at_median": 1.918815654670233,
+     "median_err": -0.6880322161654817,
+     "median_err_at_median": -1.3676887076180861,
+     "n": 2097,
+     "q": 0.85
+    },
+    "q": {
+     "median_abs_err": 1.862507646778166,
+     "median_abs_err_at_median": 1.9220894493527254,
+     "median_err": -0.8814429104114048,
+     "median_err_at_median": -1.2512094766390192,
+     "n": 2097,
+     "q": 0.65
+    }
+   },
+   "pedestrian": {
+    "core": {
+     "median_abs_err": 2.8337818317817636,
+     "median_abs_err_at_median": 2.8730062273552406,
+     "median_err": -0.3534734323522546,
+     "median_err_at_median": 0.0744434441203019,
+     "n": 1379,
+     "q": 0.35
+    },
+    "q": {
+     "median_abs_err": 2.786183329709999,
+     "median_abs_err_at_median": 2.856897718921701,
+     "median_err": -0.3368520199101219,
+     "median_err_at_median": 0.0840651547790614,
+     "n": 1379,
+     "q": 0.35
+    }
+   }
+  },
+  "vggt": {
+   "car": {
+    "core": {
+     "median_abs_err": 1.9182665965479835,
+     "median_abs_err_at_median": 1.9602778575343116,
+     "median_err": -0.7054137667865348,
+     "median_err_at_median": -0.7850987538758147,
+     "n": 2097,
+     "q": 0.55
+    },
+    "q": {
+     "median_abs_err": 1.9730813246837968,
+     "median_abs_err_at_median": 1.9857351129471432,
+     "median_err": -0.5620406465971577,
+     "median_err_at_median": -0.6739445654218894,
+     "n": 2097,
+     "q": 0.55
+    }
+   },
+   "pedestrian": {
+    "core": {
+     "median_abs_err": 2.025665051269229,
+     "median_abs_err_at_median": 2.4464574841785094,
+     "median_err": -0.7123295670881333,
+     "median_err_at_median": 0.03133294074374149,
+     "n": 1379,
+     "q": 0.05
+    },
+    "q": {
+     "median_abs_err": 1.9722298371706017,
+     "median_abs_err_at_median": 2.4145341901111266,
+     "median_err": -0.8701111176403487,
+     "median_err_at_median": 0.055170146148867616,
+     "n": 1379,
+     "q": 0.05
+    }
+   }
+  },
+  "unidepth_v2": {
+   "car": {
+    "q": {
+     "n": 5680,
+     "q": 0.35,
+     "median_abs_err": 0.80154956958539,
+     "median_err": -0.21209684516179284,
+     "median_abs_err_at_median": 0.88194212209042,
+     "median_err_at_median": 0.033278105469770836
+    },
+    "core": {
+     "n": 5680,
+     "q": 0.35,
+     "median_abs_err": 0.8060763318223785,
+     "median_err": -0.23065013224149045,
+     "median_abs_err_at_median": 0.8397594389306633,
+     "median_err_at_median": -0.07777742528629172
+    }
+   },
+   "pedestrian": {
+    "q": {
+     "n": 2449,
+     "q": 0.2,
+     "median_abs_err": 0.8987851431423444,
+     "median_err": 0.03208165134846297,
+     "median_abs_err_at_median": 0.9419472384408074,
+     "median_err_at_median": 0.21693139432324315
+    },
+    "core": {
+     "n": 2449,
+     "q": 0.15,
+     "median_abs_err": 0.9062941889268039,
+     "median_err": 0.004395531322726853,
+     "median_abs_err_at_median": 0.946192828338809,
+     "median_err_at_median": 0.18678299874332005
+    }
+   }
+  }
+ },
+ "depth_quantile_n_clips": 2898,
+ "depth_quantile_split": "train",
+ "dims": {
+  "car": [
+   4.619270266477996,
+   1.9605177054956864,
+   1.7351115509123034
+  ],
+  "pedestrian": [
+   0.7256775142993752,
+   0.6675101669652789,
+   1.768392930743703
+  ]
+ },
+ "dims_n": {
+  "car": 413318,
+  "pedestrian": 185847
+ },
+ "extent_fallback": {
+  "car": [
+   "border",
+   "occluded"
+  ],
+  "pedestrian": [
+   "border",
+   "occluded"
+  ]
+ },
+ "mask_source": "oracle_gt",
+ "n_clips": 1182,
+ "n_scenes_dims": 700,
+ "n_scenes_offsets": 62,
+ "name": "center_traincal",
+ "offsets": {
+  "car": {
+   "center_bbox_ray": 1.6913171310873554,
+   "center_prior_fit": 1.6829226069223133
+  },
+  "pedestrian": {
+   "center_bbox_ray": 0.05607448059801813,
+   "center_prior_fit": 0.05670773468879919
+  }
+ },
+ "offsets_n": {
+  "car": {
+   "center_bbox_ray": 2097,
+   "center_prior_fit": 2097
+  },
+  "pedestrian": {
+   "center_bbox_ray": 1379,
+   "center_prior_fit": 1379
+  }
+ },
+ "run": "lidar_oracle/native",
+ "s2_compatibility_note": "Shared class dimensions/offsets/fallbacks use the VGGT anchor fit. Per-model quantiles use their recorded train cohorts. Legacy scalar fit metadata describes the anchor; s2_component_provenance is authoritative per model. Consumer re-lifts may differ from S2 generation tables.",
+ "s2_component_provenance": {
+  "cut3r": {
+   "clips": "$ROOT/cs543/runs/s2/generations/cut3r_0ba88389f7dd/cohorts/traincal.json",
+   "clips_sha256": "a400ed5a6bfdf6ab584ffe5dde501bf2cf700a3bc386206bd82d4d32540a9559",
+   "folder": "$ROOT/cs543/runs/s2/generations/cut3r_0ba88389f7dd",
+   "n_clips": 1182,
+   "n_scenes": 62,
+   "params_sha256": {
+    "center": "e73942189c9930e178fd44029ba52879b6b531fe79279644792ca52ffd641e8f",
+    "depth": "132aedde6712ceb97bb4ccb79ef7147ca7c33aa48638234ad38349e128992c68",
+    "scale_fusion": "143031b0f58507cea1ac95f1141885bc899a505319e9523101bba660b00f75f9"
+   }
+  },
+  "dav2_metric": {
+   "clips": "$ROOT/cs543/runs/s2/generations/dav2_metric_4ba019c97cd6/cohorts/traincal.json",
+   "clips_sha256": "a400ed5a6bfdf6ab584ffe5dde501bf2cf700a3bc386206bd82d4d32540a9559",
+   "folder": "$ROOT/cs543/runs/s2/generations/dav2_metric_4ba019c97cd6",
+   "n_clips": 1182,
+   "n_scenes": 62,
+   "params_sha256": {
+    "center": "4562e5d25f40c8939ed0299bb618c2921a75d6b38689cf025a7ba554fa488ad6",
+    "depth": "7a73377075f6f10aabebfa55fe0de8c798063897525b90203b480f88c25c3cba",
+    "scale_fusion": "6be6cb4c80c44ebd0778bb7cc0d48c237a4066e667753db5cc4f5a907d0f3245"
+   }
+  },
+  "vggt": {
+   "clips": "$ROOT/cs543/runs/s2/generations/vggt_1a637e593aee/cohorts/traincal.json",
+   "clips_sha256": "a400ed5a6bfdf6ab584ffe5dde501bf2cf700a3bc386206bd82d4d32540a9559",
+   "folder": "$ROOT/cs543/runs/s2/generations/vggt_1a637e593aee",
+   "n_clips": 1182,
+   "n_scenes": 62,
+   "params_sha256": {
+    "center": "caa37aa49ab5380c213cc5105bdff3dd33ee720b7f97b23dbac99562bfcd3122",
+    "depth": "9acfb156af0f1c0c27b73869377c67993364ce47e6c6604d715a25f7445eb011",
+    "scale_fusion": "c5e47f55a958f54869b5ebef024f52c495e40fd948053259d69baf466969cb01"
+   }
+  }
+ },
+ "split": "train"
+}

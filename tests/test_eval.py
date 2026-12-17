@@ -76,8 +76,8 @@ def test_radial_lateral_signs():
     # ground truth 20 m straight ahead of a camera at the origin (ego frame: x forward, y left)
     assert np.allclose(radial_lateral([18, 0], [20, 0], [0, 0]), (-2, 0))   # too near
     assert np.allclose(radial_lateral([20, -1], [20, 0], [0, 0]), (0, 1))   # to the right
-    r, l = radial_lateral([3, 4.5], [3, 4], [1, 0])
-    assert abs(np.hypot(r, l) - 0.5) < 1e-12                                # the two parts make up the error
+    radial, lateral = radial_lateral([3, 4.5], [3, 4], [1, 0])
+    assert abs(np.hypot(radial, lateral) - 0.5) < 1e-12                      # the two parts make up the error
 
 
 def test_cluster_bootstrap():
@@ -89,6 +89,13 @@ def test_cluster_bootstrap():
     # paired form: a model compared with itself has a zero difference in every resample
     pairs = [(g, g) for g in groups]
     assert cluster_bootstrap(pairs, lambda a, b: a.mean() - b.mean(), n_boot=50) == (0.0, 0.0)
+
+
+def test_scene_clusters_include_zero_object_scenes():
+    from localization import clusters
+    rows = [dict(scene="scene-a", hit=1.0), dict(scene="scene-a", hit=0.0), dict(scene="scene-c", hit=1.0)]
+    groups = clusters(rows, "scene", "hit", unit_order=["scene-a", "scene-b", "scene-c"])
+    assert [g.tolist() for g in groups] == [[1.0, 0.0], [], [1.0]]
 
 
 def test_depth_errors():

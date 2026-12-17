@@ -1,0 +1,11 @@
+# M1: frozen Metric3D v2 for S10's 700-scene training list
+
+Input is the exact bytes of `$P/runs/s10/budget_8/train.json`: 13,508 reference images from 700 official train scenes, SHA256 `418b3292cc4c7196dd1ac0a2e04ad280a6171fed0d070883038865a722fc57c0`. No scene/list reconstruction or fitting occurs.
+
+The producer calls `geometry/recon_s16.py metric3d_v2` unchanged from scientific revision `43d2fd0540836d446192ed29f0b290f5920bfada`. It uses the identical ViT-giant2 checkpoint (HF revision `80d2d1410afb4b23cd9d18c6be9144483d4b70b6`, SHA256 `22d64c4dec098fa56eb17b6f22b1fb7d16b4742c66a9c8ee73e7dae61c0d2a1b`), 616×1064 aspect-preserving resize/pad, calibrated focal handling, single reference RGB, native metric camera z, FP32 output and original resolution.
+
+One detached controller runs a separate two-image inference smoke and then up to two disjoint GPU workers, using only the frozen shared interpreter and existing private Metric3D dependencies. Workers use the original batch size of one, seed 543 and the same allocation cap. There are no dependency updates, Git pulls, polling loops, calibration or head fits.
+
+Canonical caches: `$P/root/outputs/s16_m1_train700/recon/metric3d_v2`. Successful publication exposes this directory as `metric3d_v2` in the existing H training reconstruction collection and `outputs/s10_train700/recon`. Existing S16 traincal/val Metric3D caches are exposed under the ordinary `outputs/traincal/recon` and `outputs/val/recon` collections, plus existing matching H validation views. S10 can use run `metric3d_v2/native` with unchanged lifting inputs. No existing model output is replaced.
+
+Before `gates/s16_done_4`, the controller requires all 13,508 cache IDs, the shared required NPZ keys (`depth`, `seconds`, `vram_mb`, `metadata_json`), original-resolution float32 camera-z metres, and the same contract for all 2,898 traincal and 2,887 val caches. Twenty overlapping clips are selected uniformly without replacement with seed 543 before inference; freshly produced depth arrays must exactly equal their attempt-3 counterparts. Per-image timings, GPU worker hours, identities/hashes, aliases, commands and exact parity outcomes are written to `$P/runs/s16/m1_4/manifest.json`. Failure writes `runs/s16/FAILED_4` and never publishes the success gate.

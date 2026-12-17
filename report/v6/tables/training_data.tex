@@ -1,0 +1,24 @@
+\begin{table}[tb]\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Training data declared for the fourteen released checkpoints, summarized from the papers and model
+cards, and whether nuScenes or KITTI is among them. A dataset that is not listed may still be contained in
+broad pretraining collections, so the last column reports declarations, not a guarantee.}
+\label{tab:training-data}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{9cm}>{\raggedright\arraybackslash}p{3.6cm}@{}}\toprule
+Model & Declared training data & nuScenes or KITTI declared \\
+\midrule
+VGGT~\cite{vggt} & Indoor, object-centric, multi-view and synthetic; Mapillary, Virtual KITTI & no \\
+CUT3R~\cite{cut3r} & Broad mixture including Waymo and synthetic driving & no (KITTI held out) \\
+MASt3R~\cite{mast3r} & Waymo in paper and inherited DUSt3R; mixed indoor/outdoor & no \\
+MonST3R~\cite{monst3r} & Waymo and synthetic dynamic sequences; DUSt3R initialization & no \\
+Pi3~\cite{pi3} & Synthetic urban scenes; VGGT encoder initialization & no \\
+VGGT-$\Omega$~\cite{vggt_omega} & Paper includes driving data; exact reproduction mixture unspecified & not fully disclosed \\
+MapAnything~\cite{mapanything} & Indoor/outdoor and Mapillary street depth; released configuration & no \\
+Metric3D v2~\cite{metric3dv2} & Waymo, Cityscapes, DSEC, PandaSet; mixed indoor/outdoor & no \\
+UniK3D~\cite{unik3d} & Waymo, Argoverse 2, A2D2, DrivingStereo, aiMotive; other domains & no \\
+UniDepth V2~\cite{unidepthv2} & Waymo, Argoverse 2, A2D2, DrivingStereo; other domains & no \\
+MoGe-2~\cite{moge2} & General mixture; direct metric supervision varies by corpus & no \\
+Depth Anything 3 Metric~\cite{depthanything3} & Driving and general corpora; one training dataset unnamed & not fully disclosed \\
+Depth Anything V2 Metric~\cite{depthanything2} & Virtual KITTI for metric outdoor tuning; broad pseudo-labels & not documented \\
+Depth Pro~\cite{depthpro} & General mixture; both datasets listed for testing & no \\
+\bottomrule\end{tabular}
+\end{table}

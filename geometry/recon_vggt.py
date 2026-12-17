@@ -19,7 +19,7 @@ from vggt.utils.load_fn import load_and_preprocess_images
 from vggt.utils.pose_enc import pose_encoding_to_extri_intri
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "datasets"))
-from nuscenes_io import OUT, frame, load_clips  # noqa: E402
+from nuscenes_io import OUT, clip_image_paths, load_clips  # noqa: E402
 
 clips = load_clips(sys.argv[1] if len(sys.argv) > 1 else None)
 n_frames = int(os.environ.get("N_FRAMES", 0))
@@ -40,7 +40,8 @@ for clip in clips:
     first = ref + 1 - n_frames if n_frames else 0
     assert first >= 0 and ref == len(tokens) - 1, "frame subsetting assumes the reference frame is the last one"
     order = [ref] + list(range(first, ref))  # VGGT's first image defines the reference frame
-    images = load_and_preprocess_images([frame(tokens[i])["path"] for i in order]).to(dev)
+    paths = clip_image_paths(clip)
+    images = load_and_preprocess_images([paths[i] for i in order]).to(dev)
     torch.cuda.reset_peak_memory_stats()
     torch.cuda.synchronize()
     t0 = time.time()

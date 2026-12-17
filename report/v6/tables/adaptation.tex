@@ -1,0 +1,18 @@
+\begin{table}[tb]\centering\small\setlength{\tabcolsep}{2pt}
+\caption{Fine-tuning UniDepth~V2 with sparse LiDAR depth. AbsRel is the absolute relative depth error at the
+LiDAR pixels of the validation scenes, on the original image and on the image without its top 37 pixel rows
+(shifted crop). All recipes except \emph{adapters only} train the adapters and the decoder. R@2 uses
+oracle masks and a lifting head fitted on the respective depth. Brackets give 95\% scene-bootstrap intervals.}
+\label{tab:adaptation}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Recipe & AbsRel & AbsRel, shifted crop & Car R@2 (\%) & Ped. R@2 (\%) \\
+\midrule
+Frozen model & \csname acFrozenPixel\endcsname & \csname acFrozenShift\endcsname & \csname value2139\endcsname & \csname value2141\endcsname \\
+First recipe & \csname acFirstPixel\endcsname & \csname acFirstShift\endcsname & -- & -- \\
+Adapters only & \csname acLoraPixel\endcsname & \csname acLoraShift\endcsname & \csname value2143\endcsname & \csname value2145\endcsname \\
+Structure term & \csname acStructurePixel\endcsname & \csname acStructureShift\endcsname & \csname value2147\endcsname & \csname value2149\endcsname \\
+Structure term + box-rendered depth & \csname acBoxesPixel\endcsname & \csname acBoxesShift\endcsname & \csname value2151\endcsname & \csname value2153\endcsname \\
+Structure term + augmentation & \csname acStructureAugPixel\endcsname & \csname acStructureAugShift\endcsname & \csname value2155\endcsname & \csname value2157\endcsname \\
+Augmentation only & \csname acAugPixel\endcsname & \csname acAugShift\endcsname & \csname value2159\endcsname & \csname value2161\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

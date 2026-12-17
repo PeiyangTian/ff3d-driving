@@ -1,0 +1,132 @@
+{
+ "car": {
+  "n": 254,
+  "metrics": {
+   "lifted": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "median_error": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "radial_bias": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "abs_radial": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "abs_tangential": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "R@0.5": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "R@1": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "R@2": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "R@4": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "radial_squared_share": {
+    "value": NaN,
+    "low": NaN,
+    "high": NaN,
+    "finite_boot": 0
+   }
+  }
+ },
+ "pedestrian": {
+  "n": 101,
+  "metrics": {
+   "lifted": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "median_error": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "radial_bias": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "abs_radial": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "abs_tangential": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "finite_boot": 1000
+   },
+   "R@0.5": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "R@1": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "R@2": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "R@4": {
+    "value": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "finite_boot": 1000
+   },
+   "radial_squared_share": {
+    "value": NaN,
+    "low": NaN,
+    "high": NaN,
+    "finite_boot": 0
+   }
+  }
+ }
+}

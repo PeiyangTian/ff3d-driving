@@ -1,0 +1,2 @@
+# MMCV 1.7.2 imports pkg_resources during its pure-Python wheel build.
+setuptools==80.9.0

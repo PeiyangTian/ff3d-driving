@@ -1,0 +1,37 @@
+\begin{table}[tb]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Transfer of the lifting head across cameras and datasets (oracle masks, R@2 in \%, 95\% intervals;
+UniDepth~V2 depth except in the last row). \emph{Surface point} is the surface point of Section~\ref{sec:approach}
+without any correction, \emph{fitted offset} pushes it along the viewing ray by one distance per class that was
+fitted on nuScenes training scenes (1.68\,m for cars and 0.06\,m for pedestrians, in place of the unfitted class
+offset of Table~\ref{tab:main}), \emph{source head} is a lifting head fitted on the nuScenes front camera, and
+\emph{target head} is a head fitted on the target camera or dataset. In this table the error is measured in the
+horizontal plane of the camera, and the intervals resample scenes on nuScenes and raw drives on KITTI.}
+\label{tab:transfer}
+\begin{tabular}{@{}lrr@{}}\toprule
+Estimator & Car R@2 & Pedestrian R@2 \\
+\midrule
+\multicolumn{3}{l}{\textit{nuScenes front}} \\
+Surface point & \csname value3101\endcsname & \csname value3102\endcsname \\
+Fitted offset & \csname value3103\endcsname & \csname value3104\endcsname \\
+Source head & \csname value3105\endcsname & \csname value3106\endcsname \\
+\midrule
+\multicolumn{3}{l}{\textit{nuScenes rear}} \\
+Surface point & \csname value3107\endcsname & \csname value3108\endcsname \\
+Fitted offset & \csname value3109\endcsname & \csname value3110\endcsname \\
+Source head & \csname value3111\endcsname & \csname value3112\endcsname \\
+Target head & \csname value3113\endcsname & \csname value3114\endcsname \\
+\midrule
+\multicolumn{3}{l}{\textit{nuScenes front-left}} \\
+Surface point & \csname value3115\endcsname & \csname value3116\endcsname \\
+Fitted offset & \csname value3117\endcsname & \csname value3118\endcsname \\
+Source head & \csname value3119\endcsname & \csname value3120\endcsname \\
+Target head & \csname value3121\endcsname & \csname value3122\endcsname \\
+\midrule
+\multicolumn{3}{l}{\textit{KITTI}} \\
+Surface point & \csname value3123\endcsname & \csname value3124\endcsname \\
+Fitted offset & \csname value3125\endcsname & \csname value3126\endcsname \\
+Source head & \csname value3127\endcsname & \csname value3128\endcsname \\
+Target head & \csname value3129\endcsname & \csname value3130\endcsname \\
+Source head, Metric3D v2 & \csname value3131\endcsname & \csname value3132\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

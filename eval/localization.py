@@ -12,9 +12,10 @@ Reads outputs/lifted/<mask_source>/<run>/<clip_id>.json (docs/interfaces.md).
 Writes outputs/eval/<mask_source>/<name>.md and, under rows/<name>/, one CSV of per-object rows per run and
 centre variant.
 Usage: python eval/localization.py <mask_source> <model>/<scale_method> [...] [--name localization]
-           [--unit clip|scene] [--boot 1000] [--common] [--pairs model|scale]
+           [--unit clip|scene] [--boot 1000] [--common] [--pairs model|scale] [--keys center,center_prior]
   --common  score only the clips where every listed run has a scale (some methods do not apply to every clip)
-  --pairs   paired differences between models at the same scale (default) or between scales of the same model"""
+  --pairs   paired differences between models at the same scale (default) or between scales of the same model
+  --keys    centre variants to score (geometry/center.py adds more); an object without the key counts as not lifted"""
 import argparse
 import csv
 import json
@@ -55,7 +56,7 @@ def evaluate(run, key, mask_source, clips, ctx):
         c = ctx[clip["clip_id"]]
         with open(f"{OUT}/lifted/{mask_source}/{run}/{clip['clip_id']}.json") as fh:
             preds = [dict(xy=o[key][:2], label=o["label"], score=o.get("score", 1.0), token=o.get("gt_ann_token"))
-                     for o in json.load(fh)["objects"]]
+                     for o in json.load(fh)["objects"] if key in o]
         if mask_source != "oracle_gt":  # the benchmark applies the class range limit to predictions too
             preds = [p for p in preds if p["label"] in EVAL_RANGE and np.hypot(*p["xy"]) <= EVAL_RANGE[p["label"]]]
         data.append(dict(preds=preds, gts=[dict(xy=g["center"][:2], label=g["label"]) for g in c["scored"]],
@@ -77,7 +78,8 @@ def evaluate(run, key, mask_source, clips, ctx):
         for gi, g in enumerate(c["scored"]):
             row = dict(clip=clip["clip_id"], scene=clip["scene"], ann_token=g["ann_token"], label=g["label"],
                        range=g["range"], visibility=g["visibility"], speed=g["speed"], ego_speed=c["ego_speed"],
-                       dynamic_share=c["dynamic_share"], night=c["night"], err=np.inf, radial=np.nan, lateral=np.nan)
+                       dynamic_share=c["dynamic_share"], night=c["night"], rain=c["rain"],
+                       condition=c["condition"], location=c["location"], err=np.inf, radial=np.nan, lateral=np.nan)
             pi = matches[THRESHOLDS[-1]][ci]["gt_to_pred"].get(gi)
             if pi is not None:
                 xy = d["preds"][pi]["xy"]
@@ -122,12 +124,13 @@ def line(name, rows):
     return f"| {name} | " + " | ".join(cells) + " |"
 
 
-def clusters(rows, unit, *fields):
+def clusters(rows, unit, *fields, unit_order=None):
     """Per-cluster arrays of the given row fields, in a fixed cluster order."""
-    groups = {}
+    groups = dict.fromkeys(unit_order or [], None)
+    groups = {k: [] for k in groups}
     for r in rows:
         groups.setdefault(r[unit], []).append([float(r[f]) for f in fields])
-    arrays = [np.array(v, float) for v in groups.values()]
+    arrays = [np.array(v, float).reshape(-1, len(fields)) for v in groups.values()]
     return [a[:, 0] for a in arrays] if len(fields) == 1 else [tuple(a[:, k] for k in range(len(fields))) for a in arrays]
 
 
@@ -145,6 +148,7 @@ if __name__ == "__main__":
     ap.add_argument("--boot", type=int, default=1000)
     ap.add_argument("--common", action="store_true")
     ap.add_argument("--pairs", default="model", choices=("model", "scale"))
+    ap.add_argument("--keys", default=",".join(k for k, _ in KEYS))
     args = ap.parse_args()
     clips, note = load_clips(), ""
     if args.common:
@@ -158,6 +162,8 @@ if __name__ == "__main__":
         note = f" Only the {len(kept)} of {len(clips)} clips where every listed run has a scale are scored."
         clips = kept
     ctx = {c["clip_id"]: context(c) for c in clips}
+    # Include scenes with no objects of a class as empty clusters in the scene bootstrap.
+    unit_order = list(dict.fromkeys(c["scene"] for c in clips)) if args.unit == "scene" else None
     out_dir = f"{OUT}/eval/{args.mask_source}"
     os.makedirs(f"{out_dir}/rows/{args.name}", exist_ok=True)
     n_units = len({c[{"clip": "clip_id", "scene": "scene"}[args.unit]] for c in clips})
@@ -166,7 +172,8 @@ if __name__ == "__main__":
           "from the detector). R@t: share within t metres in the ground plane. Error statistics are over those "
           "objects only. Radial < 0 means nearer to the camera than the box centre." + note, ""]
 
-    for key, title in KEYS:
+    for key in args.keys.split(","):
+        title = dict(KEYS).get(key, f"`{key}`")
         results = {run: evaluate(run, key, args.mask_source, clips, ctx) for run in args.runs}
         table = {run: rows for run, (rows, _) in results.items()}
         for run, rows in table.items():
@@ -187,9 +194,9 @@ if __name__ == "__main__":
             for label in EVAL_RANGE:
                 sel, cells = [r for r in rows if r["label"] == label], []
                 for tau in (1.0, 2.0, 4.0):
-                    lo, hi = cluster_bootstrap(clusters(sel, args.unit, f"hit@{tau:g}"), np.mean, args.boot)
+                    lo, hi = cluster_bootstrap(clusters(sel, args.unit, f"hit@{tau:g}", unit_order=unit_order), np.mean, args.boot)
                     cells.append(f"{np.mean([r[f'hit@{tau:g}'] for r in sel]):.0%} [{lo:.0%}, {hi:.0%}]")
-                lo, hi = cluster_bootstrap(clusters(sel, args.unit, "err"), finite_median, args.boot)
+                lo, hi = cluster_bootstrap(clusters(sel, args.unit, "err", unit_order=unit_order), finite_median, args.boot)
                 cells.append(f"{finite_median(np.array([r['err'] for r in sel])):.2f} [{lo:.2f}, {hi:.2f}]")
                 md.append(f"| {run} / {label} | " + " | ".join(cells) + " |")
 
@@ -206,10 +213,10 @@ if __name__ == "__main__":
                     assert [r["ann_token"] for r in ra] == [r["ann_token"] for r in rb]
                     both = [dict(r, hb=q["hit@2"], eb=q["err"]) for r, q in zip(ra, rb)]
                     d_hit = 100 * (np.mean([r["hit@2"] for r in ra]) - np.mean([r["hit@2"] for r in rb]))
-                    lo, hi = cluster_bootstrap(clusters(both, args.unit, "hit@2", "hb"),
+                    lo, hi = cluster_bootstrap(clusters(both, args.unit, "hit@2", "hb", unit_order=unit_order),
                                                lambda x, y: 100 * (x.mean() - y.mean()), args.boot)
                     d_err = finite_median(np.array([r["err"] for r in ra])) - finite_median(np.array([r["err"] for r in rb]))
-                    elo, ehi = cluster_bootstrap(clusters(both, args.unit, "err", "eb"),
+                    elo, ehi = cluster_bootstrap(clusters(both, args.unit, "err", "eb", unit_order=unit_order),
                                                  lambda x, y: finite_median(x) - finite_median(y), args.boot)
                     md.append(f"| {a} − {b} / {label} | {d_hit:+.0f} [{lo:+.0f}, {hi:+.0f}] | {d_err:+.2f} [{elo:+.2f}, {ehi:+.2f}] |")
 
@@ -244,6 +251,10 @@ if __name__ == "__main__":
                   [("none", lambda r: r["dynamic_share"] == 0), ("up to 2%", lambda r: 0 < r["dynamic_share"] <= 0.02),
                    ("over 2%", lambda r: r["dynamic_share"] > 0.02)])
         breakdown("time of day", [("day", lambda r: not r["night"]), ("night", lambda r: r["night"])])
+        breakdown("condition (night takes precedence over rain)",
+                  [(name, lambda r, name=name: r["condition"] == name) for name in ("day_clear", "night", "rain")])
+        breakdown("location", [(name, lambda r, name=name: r["location"] == name)
+                               for name in sorted({c["location"] for c in ctx.values()})])
         md.append("")
 
     with open(f"{out_dir}/{args.name}.md", "w") as fh:

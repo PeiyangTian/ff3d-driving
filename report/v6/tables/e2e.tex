@@ -1,0 +1,19 @@
+\begin{table}[tbp]\centering\small\setlength{\tabcolsep}{3pt}
+\caption{End-to-end localization on the nuScenes validation set (front camera), without oracle masks. Our pipeline takes
+its masks from Grounding DINO and SAM~2.1 and ranks its estimates with the confidence head; the number of
+training scenes used to fit the two heads is given in parentheses. For the detectors, the duplicate suppression
+of their standard nuScenes evaluation is applied to the front-camera outputs. AP@2m is the average precision (\%) at a matching
+distance of 2\,m, with 95\% scene-bootstrap intervals, and R@P0.7 is the recall (\%) at a precision of 0.7.}
+\label{tab:e2e}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Cars} & \multicolumn{2}{c}{Pedestrians} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & AP@2m & R@P0.7 & AP@2m & R@P0.7 \\
+\midrule
+Ours, Metric3D v2 (\nTraincalScenes{} scenes) & \csname value2937\endcsname & \csname value2938\endcsname & \csname value2939\endcsname & \csname value2940\endcsname \\
+Ours, Metric3D v2 (\curveScenesHigh{} scenes) & \csname value2949\endcsname & \csname value2950\endcsname & \csname value2951\endcsname & \csname value2952\endcsname \\
+Ours, UniDepth V2 (\nTraincalScenes{} scenes) & \csname value2961\endcsname & \csname value2962\endcsname & \csname value2963\endcsname & \csname value2964\endcsname \\
+PGD~\cite{pgd} & \csname value2973\endcsname & \csname value2974\endcsname & \csname value2975\endcsname & \csname value2976\endcsname \\
+FCOS3D~\cite{fcos3d} & \csname value2985\endcsname & \csname value2986\endcsname & \csname value2987\endcsname & \csname value2988\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,0 +1,517 @@
+{
+  "cohort": {
+    "clips": 2887,
+    "scenes": 150,
+    "cars": 5767,
+    "pedestrians": 2143
+  },
+  "revision": "86cd25fea28092973103469b19ae1d6030c65ec9",
+  "bootstrap": {
+    "unit": "scene",
+    "draws": 1000,
+    "seed": 0
+  },
+  "rows": [
+    {
+      "run": "unidepth_v2/native",
+      "tier": "lidar_free",
+      "class": "car",
+      "n": 5767,
+      "R@2": {
+        "center_prior": {
+          "value": 0.7255071961158315,
+          "low": 0.6983776324097505,
+          "high": 0.7520862891778124,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.6887463152418936,
+          "low": 0.6609453967696851,
+          "high": 0.7175449723144692,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7650424830934628,
+          "low": 0.7432280142736728,
+          "high": 0.785677248208271,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -3.6760880873937922,
+          "low": -4.792257636203436,
+          "high": -2.63522095572326,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 7.629616785156927,
+          "low": 5.565958058106504,
+          "high": 9.819779392871563,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "unidepth_v2/native",
+      "tier": "lidar_free",
+      "class": "pedestrian",
+      "n": 2143,
+      "R@2": {
+        "center_prior": {
+          "value": 0.6364909006066263,
+          "low": 0.5934383284274252,
+          "high": 0.6761676235282336,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.5576294913672422,
+          "low": 0.5086843480136481,
+          "high": 0.6089977992035214,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7573495100326645,
+          "low": 0.7225368019006924,
+          "high": 0.7891089561652476,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -7.886140923938404,
+          "low": -9.88444506157356,
+          "high": -5.94946396202076,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 19.97200186654223,
+          "low": 16.68857175809301,
+          "high": 23.03897989881695,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "pi3/lidar",
+      "tier": "lidar",
+      "class": "car",
+      "n": 5767,
+      "R@2": {
+        "center_prior": {
+          "value": 0.6505982313161089,
+          "low": 0.6222823639277234,
+          "high": 0.6779124260723011,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.613837350442171,
+          "low": 0.5863514011762949,
+          "high": 0.6404075523413248,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7345240159528351,
+          "low": 0.7139421388721324,
+          "high": 0.7539127803040364,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -3.6760880873937922,
+          "low": -5.598125488776066,
+          "high": -1.7647755870430375,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 12.068666551066412,
+          "low": 9.91017154124858,
+          "high": 14.276956702439241,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "pi3/lidar",
+      "tier": "lidar",
+      "class": "pedestrian",
+      "n": 2143,
+      "R@2": {
+        "center_prior": {
+          "value": 0.6476901539897341,
+          "low": 0.6067560115253577,
+          "high": 0.6881114950389227,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.5739617358842743,
+          "low": 0.5214976467331118,
+          "high": 0.6246582498475067,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7648156789547363,
+          "low": 0.7309200584380218,
+          "high": 0.7967709124122224,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -7.372841810545964,
+          "low": -10.013977431658528,
+          "high": -4.588364879831976,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 19.085394307046197,
+          "low": 15.90931902252657,
+          "high": 22.599611179018048,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "pi3/mono_depth.unidepth_v2",
+      "tier": "lidar_free",
+      "class": "car",
+      "n": 5767,
+      "R@2": {
+        "center_prior": {
+          "value": 0.6531992370383215,
+          "low": 0.6242668352488885,
+          "high": 0.6814514519947401,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.6160915554014219,
+          "low": 0.5880247639352929,
+          "high": 0.6405611004703885,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7262007976417548,
+          "low": 0.7038675364002747,
+          "high": 0.7485429843832196,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -3.71076816368996,
+          "low": -5.247616765497219,
+          "high": -2.345159586598994,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 11.010924224033293,
+          "low": 9.00948806498478,
+          "high": 13.071589250432817,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "pi3/mono_depth.unidepth_v2",
+      "tier": "lidar_free",
+      "class": "pedestrian",
+      "n": 2143,
+      "R@2": {
+        "center_prior": {
+          "value": 0.6406906206252917,
+          "low": 0.5966334040068829,
+          "high": 0.6837752648862137,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.592627158189454,
+          "low": 0.5421577471772964,
+          "high": 0.6413570812607738,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7596826878208119,
+          "low": 0.7249676492482798,
+          "high": 0.7918186573318342,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -4.806346243583761,
+          "low": -6.450845799924261,
+          "high": -3.1218583009533067,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 16.70555296313579,
+          "low": 13.679586576158426,
+          "high": 20.058731187711672,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "vggt/lidar",
+      "tier": "lidar",
+      "class": "car",
+      "n": 5767,
+      "R@2": {
+        "center_prior": {
+          "value": 0.4139067105947633,
+          "low": 0.38289680921943653,
+          "high": 0.4457327823943995,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.5214149471128836,
+          "low": 0.4899554844659487,
+          "high": 0.5527466894965708,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.6421016126235478,
+          "low": 0.6202232301152564,
+          "high": 0.6640444291048289,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": 10.750823651812034,
+          "low": 8.233987247307017,
+          "high": 13.246267914899336,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 12.068666551066412,
+          "low": 9.392612509633329,
+          "high": 14.624172203323688,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "vggt/lidar",
+      "tier": "lidar",
+      "class": "pedestrian",
+      "n": 2143,
+      "R@2": {
+        "center_prior": {
+          "value": 0.5044330377974802,
+          "low": 0.45420771066212134,
+          "high": 0.5438679934080147,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.39617358842743816,
+          "low": 0.34279041584812975,
+          "high": 0.4438309372213748,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7218852076528232,
+          "low": 0.6811649724709076,
+          "high": 0.7580876407255562,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -10.8259449370042,
+          "low": -15.02747709072873,
+          "high": -7.0934227859400085,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 32.5711619225385,
+          "low": 28.555844652542767,
+          "high": 38.54130408088085,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "vggt/mono_depth.unidepth_v2",
+      "tier": "lidar_free",
+      "class": "car",
+      "n": 5767,
+      "R@2": {
+        "center_prior": {
+          "value": 0.44234437315762093,
+          "low": 0.40831362866471727,
+          "high": 0.4751060085697348,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.5170799375758627,
+          "low": 0.48664154873667914,
+          "high": 0.5463510764437152,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.6431420149124328,
+          "low": 0.6199449695080816,
+          "high": 0.6651807897171348,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": 7.473556441824172,
+          "low": 5.296377618340755,
+          "high": 9.730087052015916,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 12.606207733657014,
+          "low": 10.431029543510638,
+          "high": 15.000913659503604,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "vggt/mono_depth.unidepth_v2",
+      "tier": "lidar_free",
+      "class": "pedestrian",
+      "n": 2143,
+      "R@2": {
+        "center_prior": {
+          "value": 0.4913672421838544,
+          "low": 0.4442848177800017,
+          "high": 0.5302163000968749,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.4148390107326178,
+          "low": 0.36449653388058373,
+          "high": 0.4589564515716587,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.7265515632291181,
+          "low": 0.6872287640084457,
+          "high": 0.763213003257701,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -7.652823145123659,
+          "low": -11.046950948949753,
+          "high": -4.650186865380811,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 31.171255249650024,
+          "low": 26.778658892546797,
+          "high": 37.30124413010718,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "lidar_oracle/native",
+      "tier": "lidar",
+      "class": "car",
+      "n": 5767,
+      "R@2": {
+        "center_prior": {
+          "value": 0.6679382694641928,
+          "low": 0.6412002526718218,
+          "high": 0.6961051126251303,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.6604820530605168,
+          "low": 0.6349423216166284,
+          "high": 0.6878435135647885,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.6986301369863014,
+          "low": 0.676257782867955,
+          "high": 0.7216141441704784,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -0.7456216403676088,
+          "low": -1.298617660514445,
+          "high": -0.21326962936940108,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 3.8148083925784637,
+          "low": 2.696276218481981,
+          "high": 5.03117630807835,
+          "finite_boot": 1000
+        }
+      }
+    },
+    {
+      "run": "lidar_oracle/native",
+      "tier": "lidar",
+      "class": "pedestrian",
+      "n": 2143,
+      "R@2": {
+        "center_prior": {
+          "value": 0.7951469902006533,
+          "low": 0.758931237258962,
+          "high": 0.8252984099430187,
+          "finite_boot": 1000
+        },
+        "center_head_shuffled": {
+          "value": 0.7545496966868875,
+          "low": 0.7177432117274696,
+          "high": 0.7903141870542565,
+          "finite_boot": 1000
+        },
+        "center_head": {
+          "value": 0.80727951469902,
+          "low": 0.7754691480003151,
+          "high": 0.8351942833678322,
+          "finite_boot": 1000
+        }
+      },
+      "paired_R@2_points": {
+        "center_head_shuffled_minus_center_prior": {
+          "value": -4.059729351376575,
+          "low": -5.59320312667986,
+          "high": -2.5698797206825144,
+          "finite_boot": 1000
+        },
+        "center_head_minus_center_head_shuffled": {
+          "value": 5.272981801213253,
+          "low": 3.13314182242651,
+          "high": 7.3770473388502085,
+          "finite_boot": 1000
+        }
+      }
+    }
+  ],
+  "input_sha256": {
+    "$ROOT/cs543/runs/s10/priority/unidepth_v2/s4_rows/unidepth_v2_native__center_prior__s10_s4.csv": "39f83d5c559ae9ce438f466c88d0f701e4f474eb6f417ca03f0ea64928dc7646",
+    "$ROOT/cs543/runs/s10/priority/unidepth_v2/s4_rows/unidepth_v2_native__center_head_shuffled__s10_s4.csv": "2e40653c3f16dff8ce1a75e2b113a9dc5d304454e7c8d688078673d5a4af6a25",
+    "$ROOT/cs543/runs/s10/priority/unidepth_v2/s4_rows/unidepth_v2_native__center_head__s10_s4.csv": "93a557f6ffc12282abe63ce63e875fe49b270536dfe1f8bf0680e97e5afc61ce",
+    "$ROOT/cs543/runs/s10/priority/pi3/s4_rows/pi3_lidar__center_prior__s10_s4.csv": "2b4e233345bd47264701f00b1bc3a481838decc94dde0f9aef54601b8a6275c1",
+    "$ROOT/cs543/runs/s10/priority/pi3/s4_rows/pi3_lidar__center_head_shuffled__s10_s4.csv": "563f446ae93f1d8bdb17262dc942f3c2b50efaec518f9d39835c5a8b5569380b",
+    "$ROOT/cs543/runs/s10/priority/pi3/s4_rows/pi3_lidar__center_head__s10_s4.csv": "c83104672767fa09cbe49b11bbc7e357ba09ac11a7d9df5d0a663704dac3346a",
+    "$ROOT/cs543/runs/s10/priority/pi3/s4_rows/pi3_mono_depth.unidepth_v2__center_prior__s10_s4.csv": "805b072809f5a16fde31ad77662b6e99df41e3b85d1bf6b2f0ede2e872b8f802",
+    "$ROOT/cs543/runs/s10/priority/pi3/s4_rows/pi3_mono_depth.unidepth_v2__center_head_shuffled__s10_s4.csv": "f98dc3615afef226e92efe0c61a953a9c82bc2df8037cd8a23ede97041af426f",
+    "$ROOT/cs543/runs/s10/priority/pi3/s4_rows/pi3_mono_depth.unidepth_v2__center_head__s10_s4.csv": "dd80ab3bd045b7dba9f59597715f1a2cc51302491cce10ad8c4f3e26bfcd2625",
+    "$ROOT/cs543/runs/s10/priority/vggt/s4_rows/vggt_lidar__center_prior__s10_s4.csv": "1f09f3c2b21164fb8ef28c4d0132bd44c78df6e917de620ee324a14b03a50c04",
+    "$ROOT/cs543/runs/s10/priority/vggt/s4_rows/vggt_lidar__center_head_shuffled__s10_s4.csv": "e4b496a1d902ba03a467f61b6e9707030c859c396d15a0bfa6bacb3f26853e8c",
+    "$ROOT/cs543/runs/s10/priority/vggt/s4_rows/vggt_lidar__center_head__s10_s4.csv": "8c6a3de666c6a4629adad6d085bfc26ec94d423f67fe3c6dd9ec20b7f73c8822",
+    "$ROOT/cs543/runs/s10/priority/vggt/s4_rows/vggt_mono_depth.unidepth_v2__center_prior__s10_s4.csv": "89c03df1da56520197d42535a6d6ab0ab8d3abbf18e0bae16f3cbd2723a6ae5a",
+    "$ROOT/cs543/runs/s10/priority/vggt/s4_rows/vggt_mono_depth.unidepth_v2__center_head_shuffled__s10_s4.csv": "0f4841c7c95c431d53c81b9879c95c94baa29fe10ef6e62c3a388e7be7cf1047",
+    "$ROOT/cs543/runs/s10/priority/vggt/s4_rows/vggt_mono_depth.unidepth_v2__center_head__s10_s4.csv": "508115803cce30a52323351257e877066965cd95fb4293ee14248b0ef45fe740",
+    "$ROOT/cs543/runs/s10/priority/lidar_oracle/s4_rows/lidar_oracle_native__center_prior__s10_s4.csv": "26efd2e4ade78494a4b01c6e89049fd2360e7c629e6366613f7b640c7a794635",
+    "$ROOT/cs543/runs/s10/priority/lidar_oracle/s4_rows/lidar_oracle_native__center_head_shuffled__s10_s4.csv": "27f4eb625245d3ead3fc41575ebf9e46211c9b79dece539cc1215ca8f025a180",
+    "$ROOT/cs543/runs/s10/priority/lidar_oracle/s4_rows/lidar_oracle_native__center_head__s10_s4.csv": "cd6d303a8736ce357c4c9193734197f8e077a232bb309953740d5a0007533db7"
+  },
+  "_release_context": "Historical experiment record. Current front-camera detector headlines use Q_front_reference nms_front; raw/native comparisons remain historical."
+}

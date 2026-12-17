@@ -1,0 +1,7397 @@
+[
+  {
+    "split": "all",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.09866429566007043,
+    "masked": 0.10543987150009196,
+    "delta": 0.0067755758400215305,
+    "ci": [
+      0.0038539798651458733,
+      0.009957800265976481
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "all",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 1.981363245639798,
+    "masked": 2.0679111106458974,
+    "delta": 0.08654786500609934,
+    "ci": [
+      0.048148991166917995,
+      0.1272171097461039
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "all",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 106,
+    "scenes": 150,
+    "scenes_with_data": 106,
+    "baseline": 0.027048692140986402,
+    "masked": 0.02979223024863518,
+    "delta": 0.002743538107648779,
+    "ci": [
+      0.0009517939755723995,
+      0.005261268259271919
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "all",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.7051371304404164,
+    "masked": 0.6824312784364278,
+    "delta": -0.022705852003988558,
+    "ci": [
+      -0.032343583151828385,
+      -0.014015060355892098
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "all",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.8990937652662893,
+    "masked": 0.8915360497282424,
+    "delta": -0.00755771553804685,
+    "ci": [
+      -0.010760847842150088,
+      -0.004650326433610321
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "all",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.9495468826331445,
+    "masked": 0.945768024864121,
+    "delta": -0.003778857769023425,
+    "ci": [
+      -0.0053804239210748245,
+      -0.002325163216805049
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "all",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.7466666666666667,
+    "masked": 0.7466666666666667,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.9617120493045572,
+    "masked": 0.9815520277560762,
+    "delta": 0.01983997845151897,
+    "ci": [
+      0.008055760132358949,
+      0.03558150310476742
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.06467418021364699,
+    "masked": 0.07321724771792268,
+    "delta": 0.008543067504275692,
+    "ci": [
+      -0.00043805198975350155,
+      0.020013898538233342
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.7678571428571429,
+    "masked": 0.7589285714285714,
+    "delta": -0.008928571428571508,
+    "ci": [
+      -0.07000438596491229,
+      0.049560430180949085
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.8925932135127052,
+    "masked": 0.9013799166718371,
+    "delta": 0.008786703159131992,
+    "ci": [
+      -0.0009218207168640994,
+      0.018611099443284027
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.1243754807252825,
+    "masked": 0.11863303153689168,
+    "delta": -0.0057424491883908135,
+    "ci": [
+      -0.012483525457107913,
+      0.0017667599769090212
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.38,
+    "masked": 0.42,
+    "delta": 0.03999999999999998,
+    "ci": [
+      -0.013333333333333334,
+      0.09333333333333334
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "all",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.10203841830099937,
+    "masked": 0.10367796175709333,
+    "delta": 0.0016395434560939615,
+    "ci": [
+      -0.001522248317822915,
+      0.005161013806410439
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.8756737110152384,
+    "masked": 0.8764377490034364,
+    "delta": 0.0007640379881980186,
+    "ci": [
+      -0.005325959785945049,
+      0.006258332255627328
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 1.0011584289808013,
+    "masked": 0.998955158026281,
+    "delta": -0.002203270954520331,
+    "ci": [
+      -0.004364716654625984,
+      -0.0005231990114947349
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.06983504473910103,
+    "masked": 0.06954791241459228,
+    "delta": -0.0002871323245087487,
+    "ci": [
+      -0.005265848391592894,
+      0.004453941800295927
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.9671804032933186,
+    "masked": 0.9706673075458216,
+    "delta": 0.003486904252503087,
+    "ci": [
+      -0.004345565760112971,
+      0.012180880511119653
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 1.0450145787766851,
+    "masked": 1.0412560767003112,
+    "delta": -0.0037585020763739596,
+    "ci": [
+      -0.007367327699164647,
+      -0.00047182172973638805
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.0787813908957792,
+    "masked": 0.08354306516793107,
+    "delta": 0.004761674272151878,
+    "ci": [
+      0.001179029329618117,
+      0.009401114470922883
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.9459603915896918,
+    "masked": 0.9442700333813919,
+    "delta": -0.0016903582082998803,
+    "ci": [
+      -0.005743598586159284,
+      0.0015365446259669056
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 150,
+    "scenes": 150,
+    "scenes_with_data": 150,
+    "baseline": 0.9752218283936284,
+    "masked": 0.9773136896484389,
+    "delta": 0.002091861254810534,
+    "ci": [
+      -0.0012309556490254277,
+      0.005229943896183651
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 149,
+    "scenes": 150,
+    "scenes_with_data": 149,
+    "baseline": 0.15028177221774283,
+    "masked": 0.15589101935813107,
+    "delta": 0.0056092471403882405,
+    "ci": [
+      0.000159496440820357,
+      0.01219667621366247
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 149,
+    "scenes": 150,
+    "scenes_with_data": 149,
+    "baseline": 0.7944265168444489,
+    "masked": 0.7915258012774562,
+    "delta": -0.002900715566992673,
+    "ci": [
+      -0.023246307979910247,
+      0.015318790274716011
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 149,
+    "scenes": 150,
+    "scenes_with_data": 149,
+    "baseline": 0.8855009741926997,
+    "masked": 0.891392356610476,
+    "delta": 0.005891382417776314,
+    "ci": [
+      0.0009081883937965399,
+      0.011184301622237708
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 148,
+    "scenes": 150,
+    "scenes_with_data": 148,
+    "baseline": 0.1965305983079661,
+    "masked": 0.19900236525898987,
+    "delta": 0.002471766951023774,
+    "ci": [
+      -0.0032656704469517573,
+      0.010204053525482034
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 148,
+    "scenes": 150,
+    "scenes_with_data": 148,
+    "baseline": 0.6078123714424705,
+    "masked": 0.6059693425109447,
+    "delta": -0.0018430289315257697,
+    "ci": [
+      -0.02312833248973141,
+      0.01655863643805148
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "all",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 148,
+    "scenes": 150,
+    "scenes_with_data": 148,
+    "baseline": 0.8310948542951242,
+    "masked": 0.8401197584498639,
+    "delta": 0.009024904154739666,
+    "ci": [
+      0.002189436022162258,
+      0.016398104167626125
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.11606320383008202,
+    "masked": 0.1168703372458711,
+    "delta": 0.0008071334157890853,
+    "ci": [
+      -0.0017044451879239364,
+      0.0033316565006363806
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 1.9936751247866535,
+    "masked": 2.051416054571587,
+    "delta": 0.05774092978493339,
+    "ci": [
+      -0.003306770891237837,
+      0.15042381481095632
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 16,
+    "scenes": 150,
+    "scenes_with_data": 16,
+    "baseline": 0.025430582439688664,
+    "masked": 0.02705347096322921,
+    "delta": 0.0016228885235405471,
+    "ci": [
+      0.000494361101622856,
+      0.003132568237747368
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.6980461891050126,
+    "masked": 0.6846150320267967,
+    "delta": -0.01343115707821585,
+    "ci": [
+      -0.03742372049247054,
+      0.004767253183324529
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.8993487297016709,
+    "masked": 0.8948716773422656,
+    "delta": -0.00447705235940532,
+    "ci": [
+      -0.012474573497490074,
+      0.0015890843944415536
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9496743648508355,
+    "masked": 0.9474358386711328,
+    "delta": -0.00223852617970266,
+    "ci": [
+      -0.006237286748745091,
+      0.0007945421972205256
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.7083333333333334,
+    "masked": 0.7083333333333334,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9404157734377087,
+    "masked": 0.9408016848813349,
+    "delta": 0.0003859114436262079,
+    "ci": [
+      -0.005588756990096722,
+      0.00707475035239574
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.07041728979185717,
+    "masked": 0.06919519606704422,
+    "delta": -0.0012220937248129532,
+    "ci": [
+      -0.008193027121288048,
+      0.005608903481456976
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.7058823529411765,
+    "masked": 0.7058823529411765,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9039567830289634,
+    "masked": 0.9053444520254526,
+    "delta": 0.001387668996489122,
+    "ci": [
+      -0.007202497758536045,
+      0.01158190979249451
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.11338725579424902,
+    "masked": 0.11917192712168345,
+    "delta": 0.005784671327434432,
+    "ci": [
+      -0.003198085223707808,
+      0.016560502860010328
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.4583333333333333,
+    "masked": 0.4166666666666667,
+    "delta": -0.04166666666666663,
+    "ci": [
+      -0.2,
+      0.1
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.12581394497216591,
+    "masked": 0.12623986605166693,
+    "delta": 0.00042592107950101266,
+    "ci": [
+      -0.011508498923808922,
+      0.013812618058547601
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.847515671088988,
+    "masked": 0.854250341289295,
+    "delta": 0.006734670200307047,
+    "ci": [
+      -0.0015249612158623653,
+      0.01580061174843545
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9997402927373585,
+    "masked": 0.9995118432249924,
+    "delta": -0.00022844951236611344,
+    "ci": [
+      -0.0010064064494330082,
+      0.0002983483124470139
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.10505844836509592,
+    "masked": 0.1002726572123746,
+    "delta": -0.004785791152721319,
+    "ci": [
+      -0.029568004232519842,
+      0.015283750258957668
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9296452611787215,
+    "masked": 0.9428189888075783,
+    "delta": 0.013173727628856824,
+    "ci": [
+      -0.00018812293158455547,
+      0.03050955699058233
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 1.0330818871131904,
+    "masked": 1.0371268275763073,
+    "delta": 0.004044940463116875,
+    "ci": [
+      -0.0011841947285673865,
+      0.012340218794882138
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.089625106118491,
+    "masked": 0.09359063297259362,
+    "delta": 0.003965526854102619,
+    "ci": [
+      -0.0004139302297892565,
+      0.011443977479309853
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9110918133130029,
+    "masked": 0.9111176436753897,
+    "delta": 2.5830362386791705e-05,
+    "ci": [
+      -0.0035708208106613125,
+      0.003221578144053056
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9837597853063452,
+    "masked": 0.9865410781201532,
+    "delta": 0.0027812928138080117,
+    "ci": [
+      -0.00032733299015267936,
+      0.007133049245378595
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 23,
+    "scenes": 150,
+    "scenes_with_data": 23,
+    "baseline": 0.1638798132839415,
+    "masked": 0.16578507747184915,
+    "delta": 0.0019052641879076515,
+    "ci": [
+      -0.0015349397957096517,
+      0.005693483310207091
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 23,
+    "scenes": 150,
+    "scenes_with_data": 23,
+    "baseline": 0.7621143437364384,
+    "masked": 0.7649202634445735,
+    "delta": 0.0028059197081351517,
+    "ci": [
+      -0.019578611444555628,
+      0.03710812545150806
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 23,
+    "scenes": 150,
+    "scenes_with_data": 23,
+    "baseline": 0.8780107230538201,
+    "masked": 0.8796637932852562,
+    "delta": 0.0016530702314361267,
+    "ci": [
+      -0.006312532241912616,
+      0.011032650425161442
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 23,
+    "scenes": 150,
+    "scenes_with_data": 23,
+    "baseline": 0.2048815521032596,
+    "masked": 0.19919508810089712,
+    "delta": -0.0056864640023624735,
+    "ci": [
+      -0.014646358794923544,
+      0.0007078953367878352
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 23,
+    "scenes": 150,
+    "scenes_with_data": 23,
+    "baseline": 0.6272061416197718,
+    "masked": 0.6453756599759263,
+    "delta": 0.018169518356154435,
+    "ci": [
+      -0.010378709534764618,
+      0.0570847964913284
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 23,
+    "scenes": 150,
+    "scenes_with_data": 23,
+    "baseline": 0.8258657066390277,
+    "masked": 0.8324355269170514,
+    "delta": 0.006569820278023664,
+    "ci": [
+      -0.0038160752758852885,
+      0.02134145881000712
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.09861106725053444,
+    "masked": 0.10429902767138359,
+    "delta": 0.005687960420849153,
+    "ci": [
+      0.002448058150169861,
+      0.008972053446809567
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 1.8158695765967046,
+    "masked": 1.8483890729914545,
+    "delta": 0.032519496394749936,
+    "ci": [
+      0.003715843440480959,
+      0.06135110864477609
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.02461497246226242,
+    "masked": 0.025400482659450375,
+    "delta": 0.0007855101971879531,
+    "ci": [
+      -0.00024882400250206537,
+      0.0018000017205736987
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.7281641208322795,
+    "masked": 0.7169336841760113,
+    "delta": -0.011230436656268217,
+    "ci": [
+      -0.018680192988126176,
+      -0.00460638835336212
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.9093880402774267,
+    "masked": 0.9056445613920038,
+    "delta": -0.003743478885422924,
+    "ci": [
+      -0.006226730996042052,
+      -0.0015354627844538008
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.9546940201387133,
+    "masked": 0.9528222806960018,
+    "delta": -0.001871739442711462,
+    "ci": [
+      -0.003113365498021122,
+      -0.0007677313922269004
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.7419354838709677,
+    "masked": 0.7419354838709677,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.9499268192062863,
+    "masked": 0.9554015387245036,
+    "delta": 0.005474719518217319,
+    "ci": [
+      0.0024245939047736398,
+      0.008785380223758764
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.06770616759268083,
+    "masked": 0.06275914628463511,
+    "delta": -0.004947021308045724,
+    "ci": [
+      -0.008569129168138604,
+      -0.0017944328650892894
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.8260869565217391,
+    "masked": 0.8260869565217391,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.8923382849339013,
+    "masked": 0.8969390533998417,
+    "delta": 0.004600768465940375,
+    "ci": [
+      0.001245836738777176,
+      0.00844915240098533
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.12305534621534482,
+    "masked": 0.11732373167163919,
+    "delta": -0.005731614543705632,
+    "ci": [
+      -0.010002470535686047,
+      -0.002040496548955703
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.43548387096774194,
+    "masked": 0.45161290322580644,
+    "delta": 0.016129032258064502,
+    "ci": [
+      -0.037753991291727136,
+      0.07465513342379011
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.09390548614918705,
+    "masked": 0.09488555944177311,
+    "delta": 0.0009800732925860645,
+    "ci": [
+      -0.0015007884889086944,
+      0.004345736445987743
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.8856489834676905,
+    "masked": 0.8856654382087824,
+    "delta": 1.6454741091909142e-05,
+    "ci": [
+      -0.0054327592473018315,
+      0.006318106175146854
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.9988954757010128,
+    "masked": 0.9984327625468576,
+    "delta": -0.0004627131541551366,
+    "ci": [
+      -0.0019587886615828358,
+      0.0008185408218151381
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.06128309846301733,
+    "masked": 0.061074025152226666,
+    "delta": -0.00020907331079066116,
+    "ci": [
+      -0.0019245322016143748,
+      0.0016601719319958754
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.9735344519932625,
+    "masked": 0.9780539163265737,
+    "delta": 0.004519464333311185,
+    "ci": [
+      -0.003232808343550318,
+      0.017725347722657058
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 1.0477886337076885,
+    "masked": 1.0461896726222306,
+    "delta": -0.0015989610854578729,
+    "ci": [
+      -0.003974165642846102,
+      0.0008241477527707908
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.078559643391117,
+    "masked": 0.08303039187795999,
+    "delta": 0.004470748486842993,
+    "ci": [
+      -0.0006593524578932645,
+      0.013896034129502468
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.944430943148202,
+    "masked": 0.9443218676452316,
+    "delta": -0.00010907550297034607,
+    "ci": [
+      -0.004228743793091804,
+      0.003615505051263761
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.9775075377061363,
+    "masked": 0.9798241532347495,
+    "delta": 0.002316615528613175,
+    "ci": [
+      -0.0001470702874726494,
+      0.005145539926545945
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.14355450493176355,
+    "masked": 0.14458440713286727,
+    "delta": 0.0010299022011037162,
+    "ci": [
+      -0.004854584178719986,
+      0.007081175061558731
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.8132154857426136,
+    "masked": 0.807805880412732,
+    "delta": -0.0054096053298815505,
+    "ci": [
+      -0.021819877491910045,
+      0.00827459802505596
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 62,
+    "scenes": 150,
+    "scenes_with_data": 62,
+    "baseline": 0.896755589309786,
+    "masked": 0.9032061873400532,
+    "delta": 0.006450598030267152,
+    "ci": [
+      -0.00020100280555860733,
+      0.013616952750516819
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 61,
+    "scenes": 150,
+    "scenes_with_data": 61,
+    "baseline": 0.18234115001419476,
+    "masked": 0.18635302207380455,
+    "delta": 0.004011872059609789,
+    "ci": [
+      -0.005172701771884893,
+      0.019848601972575652
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 61,
+    "scenes": 150,
+    "scenes_with_data": 61,
+    "baseline": 0.6309165826641712,
+    "masked": 0.633134369991299,
+    "delta": 0.0022177873271278514,
+    "ci": [
+      -0.021627258538178033,
+      0.023482800920464175
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 61,
+    "scenes": 150,
+    "scenes_with_data": 61,
+    "baseline": 0.8394903405778055,
+    "masked": 0.8496294555202599,
+    "delta": 0.010139114942454452,
+    "ci": [
+      0.0018634727146274984,
+      0.02148822908317349
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.0816245632313616,
+    "masked": 0.08806624433207275,
+    "delta": 0.006441681100711152,
+    "ci": [
+      0.0003933880678014602,
+      0.012675414515412589
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 2.161556878551595,
+    "masked": 2.2750961579609195,
+    "delta": 0.1135392794093244,
+    "ci": [
+      0.04983582161315935,
+      0.18059337507508957
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 29,
+    "scenes": 150,
+    "scenes_with_data": 29,
+    "baseline": 0.02991342766837646,
+    "masked": 0.030769722590723213,
+    "delta": 0.0008562949223467516,
+    "ci": [
+      -0.0028127519829976508,
+      0.00454953070430182
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.6680277799916442,
+    "masked": 0.645613063549125,
+    "delta": -0.022414716442519245,
+    "ci": [
+      -0.03605763946778437,
+      -0.009193096391397428
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.8874401946539556,
+    "masked": 0.8797204835486331,
+    "delta": -0.0077197111053225465,
+    "ci": [
+      -0.012245195808529908,
+      -0.003365654052078638
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9437200973269779,
+    "masked": 0.9398602417743167,
+    "delta": -0.0038598555526612177,
+    "ci": [
+      -0.006122597904264849,
+      -0.00168282702603916
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.775,
+    "masked": 0.775,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9801561378622171,
+    "masked": 0.9820758005511749,
+    "delta": 0.0019196626889578239,
+    "ci": [
+      -0.013382824305651115,
+      0.02058041578287193
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.05362909572759649,
+    "masked": 0.060633732905866766,
+    "delta": 0.007004637178270275,
+    "ci": [
+      -0.003627128969183474,
+      0.019187777642694064
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.8064516129032258,
+    "masked": 0.7419354838709677,
+    "delta": -0.06451612903225801,
+    "ci": [
+      -0.2,
+      0.05714285714285714
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.8864871393540504,
+    "masked": 0.9100087888894057,
+    "delta": 0.023521649535355293,
+    "ci": [
+      0.0030613045322031695,
+      0.05272935509697266
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.12263356606427771,
+    "masked": 0.12351929099474576,
+    "delta": 0.0008857249304680542,
+    "ci": [
+      -0.014486031189774573,
+      0.024297135037769712
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.325,
+    "masked": 0.35,
+    "delta": 0.024999999999999967,
+    "ci": [
+      -0.05555555555555555,
+      0.1111111111111111
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.09655060710573857,
+    "masked": 0.09694091192055328,
+    "delta": 0.0003903048148147098,
+    "ci": [
+      -0.00484002346420748,
+      0.006274250029624585
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.8887353554601918,
+    "masked": 0.8902283053871507,
+    "delta": 0.0014929499269589197,
+    "ci": [
+      -0.00942209857658623,
+      0.01363698393388176
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 1.0030646615540775,
+    "masked": 0.9991354987602541,
+    "delta": -0.003929162793823382,
+    "ci": [
+      -0.011778088980348987,
+      0.000703946933218294
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.062654906290874,
+    "masked": 0.06320268070554666,
+    "delta": 0.0005477744146726582,
+    "ci": [
+      -0.0055987951594634175,
+      0.006858953713096933
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.9793744382393189,
+    "masked": 0.975490907946066,
+    "delta": -0.003883530293252946,
+    "ci": [
+      -0.01309280564488445,
+      0.0024932695850636614
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 1.0448335700307658,
+    "masked": 1.0366851874608825,
+    "delta": -0.008148382569883372,
+    "ci": [
+      -0.01765306947137774,
+      -0.0012693621525534634
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.07335219953586776,
+    "masked": 0.07843100199551127,
+    "delta": 0.005078802459643511,
+    "ci": [
+      -0.0011655515541505147,
+      0.013457320427260732
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.9573303732326597,
+    "masked": 0.9522931018626736,
+    "delta": -0.005037271369986107,
+    "ci": [
+      -0.017553129405404648,
+      0.005508523239153162
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.9686806987051396,
+    "masked": 0.9734980065163945,
+    "delta": 0.0048173078112548895,
+    "ci": [
+      -0.00026872255762837516,
+      0.009887585856294118
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.13859653505058275,
+    "masked": 0.13791103579036323,
+    "delta": -0.0006854992602195187,
+    "ci": [
+      -0.007776041809882291,
+      0.0062146755162434475
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.8375272829292687,
+    "masked": 0.8463359408508648,
+    "delta": 0.00880865792159613,
+    "ci": [
+      -0.026468173631697445,
+      0.05128008772666944
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.887106116050262,
+    "masked": 0.898156775042169,
+    "delta": 0.011050658991906936,
+    "ci": [
+      0.0037501427399585464,
+      0.019136952732855497
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.20158784184301956,
+    "masked": 0.19906421360462603,
+    "delta": -0.002523628238393527,
+    "ci": [
+      -0.012308229435786808,
+      0.005669307600086347
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.5902671242588851,
+    "masked": 0.5929979235433189,
+    "delta": 0.0027307992844338713,
+    "ci": [
+      -0.04055235200235471,
+      0.04528701003419532
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 40,
+    "scenes": 150,
+    "scenes_with_data": 40,
+    "baseline": 0.8266650193612236,
+    "masked": 0.8304069408280075,
+    "delta": 0.0037419214667838707,
+    "ci": [
+      -0.006769806587287866,
+      0.015886809408239375
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.10980244826254149,
+    "masked": 0.12591263092517474,
+    "delta": 0.016110182662633254,
+    "ci": [
+      0.005381391064829538,
+      0.029479276722259393
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 2.0823301462075796,
+    "masked": 2.2876718450126727,
+    "delta": 0.20534169880509312,
+    "ci": [
+      0.01461231551493997,
+      0.4160272243811856
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.030699594150836736,
+    "masked": 0.044291780898531384,
+    "delta": 0.013592186747694648,
+    "ci": [
+      0.004123079153321626,
+      0.02796689401916083
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.7168979253619776,
+    "masked": 0.6556051776836092,
+    "delta": -0.06129274767836845,
+    "ci": [
+      -0.10774032828516023,
+      -0.019653766936639023
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.8926154121034295,
+    "masked": 0.8726796800391573,
+    "delta": -0.019935732064272238,
+    "ci": [
+      -0.03555649259133841,
+      -0.0059534635813563155
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9463077060517148,
+    "masked": 0.9363398400195787,
+    "delta": -0.009967866032136063,
+    "ci": [
+      -0.01777824629566909,
+      -0.002976731790678156
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.75,
+    "masked": 0.75,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9801781898028578,
+    "masked": 1.0859654370713463,
+    "delta": 0.10578724726848854,
+    "ci": [
+      0.04154398446121174,
+      0.18842836809951063
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.07052381003600446,
+    "masked": 0.1254137201162501,
+    "delta": 0.054889910080245644,
+    "ci": [
+      0.0033718085507617773,
+      0.11269021149744399
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.6111111111111112,
+    "masked": 0.6666666666666666,
+    "delta": 0.05555555555555547,
+    "ci": [
+      -0.23095238095238096,
+      0.3500735294117646
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.8920649997561151,
+    "masked": 0.8945061577415955,
+    "delta": 0.002441157985480391,
+    "ci": [
+      -0.043425629534468865,
+      0.03377268754841208
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.14167724424199626,
+    "masked": 0.11333272817424545,
+    "delta": -0.02834451606775082,
+    "ci": [
+      -0.0501186518026007,
+      -0.0084274909588975
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.25,
+    "masked": 0.4583333333333333,
+    "delta": 0.20833333333333331,
+    "ci": [
+      0.0,
+      0.42105263157894735
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.10841931834744929,
+    "masked": 0.11505817983799711,
+    "delta": 0.0066388614905478205,
+    "ci": [
+      -0.005679749228168566,
+      0.020784954798343195
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.8562928896977322,
+    "masked": 0.8518026989642434,
+    "delta": -0.004490190733488775,
+    "ci": [
+      -0.03263195762090914,
+      0.022242854286914093
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 1.0052454735749041,
+    "masked": 0.9994474265927908,
+    "delta": -0.005798046982113281,
+    "ci": [
+      -0.011100821423856651,
+      -0.00153454795245912
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.06867106640670073,
+    "masked": 0.07128942922633055,
+    "delta": 0.0026183628196298214,
+    "ci": [
+      -0.017599717974841993,
+      0.023965732307330432
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9679775280230598,
+    "masked": 0.9713942196000479,
+    "delta": 0.0034166915769880957,
+    "ci": [
+      -0.027914930352833284,
+      0.045082172580219904
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 1.0500826431116208,
+    "masked": 1.0402583517584045,
+    "delta": -0.009824291353216275,
+    "ci": [
+      -0.02516499612797731,
+      0.002818841001956865
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.07755917565996377,
+    "masked": 0.08334000864972672,
+    "delta": 0.005780832989762952,
+    "ci": [
+      -0.004860665871699687,
+      0.018834975292606554
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9658300756019494,
+    "masked": 0.9639167371036724,
+    "delta": -0.0019133384982770174,
+    "ci": [
+      -0.006652602048921508,
+      0.003159912410773498
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.9716810052377474,
+    "masked": 0.9679604087988288,
+    "delta": -0.003720596438918533,
+    "ci": [
+      -0.020854638677999717,
+      0.011517669897402385
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.17410448529668252,
+    "masked": 0.20558460119402908,
+    "delta": 0.03148011589734656,
+    "ci": [
+      0.006604856072117374,
+      0.06213101595318159
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.7050195696113342,
+    "masked": 0.6836156713121578,
+    "delta": -0.021403898299176327,
+    "ci": [
+      -0.11428178506025531,
+      0.0670966086020351
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.8609294727190492,
+    "masked": 0.8608391363595822,
+    "delta": -9.033635946698038e-05,
+    "ci": [
+      -0.020329967941906512,
+      0.021017754838553893
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.21616370944238936,
+    "masked": 0.2308650058884479,
+    "delta": 0.014701296446058554,
+    "ci": [
+      -0.004660633366233614,
+      0.037626899142107824
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.5597455501400429,
+    "masked": 0.520779541707147,
+    "delta": -0.03896600843289588,
+    "ci": [
+      -0.1122666707201995,
+      0.030640466769709825
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 24,
+    "scenes": 150,
+    "scenes_with_data": 24,
+    "baseline": 0.8221506513869034,
+    "masked": 0.8395013629846471,
+    "delta": 0.017350711597743707,
+    "ci": [
+      -0.008643771294835201,
+      0.04525476318078594
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.025817411324089993,
+    "masked": 0.028765422408706,
+    "delta": 0.0029480110846160056,
+    "ci": [
+      0.0003195978719388275,
+      0.00556975347653146
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.0,
+    "masked": 0.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.8583574360605325,
+    "masked": 0.8694105114952169,
+    "delta": 0.011053075434684367,
+    "ci": [
+      0.004212221687020932,
+      0.018195749714125267
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.15639290315708326,
+    "masked": 0.14401007239864566,
+    "delta": -0.012382830758437602,
+    "ci": [
+      -0.020668485203572947,
+      -0.004428073372199292
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.16216216216216217,
+    "masked": 0.2702702702702703,
+    "delta": 0.10810810810810811,
+    "ci": [
+      0.024375725900116146,
+      0.225
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.12076097026361172,
+    "masked": 0.12498961419489653,
+    "delta": 0.004228643931284803,
+    "ci": [
+      -0.0045084571534829004,
+      0.015161974209224922
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.8389807394780056,
+    "masked": 0.8463776447995057,
+    "delta": 0.007396905321500169,
+    "ci": [
+      -0.010479161687668671,
+      0.026929910184436374
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.9972424541523429,
+    "masked": 0.99441216965067,
+    "delta": -0.002830284501672886,
+    "ci": [
+      -0.006973076799897086,
+      0.0009216439621770667
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.09180870334951753,
+    "masked": 0.09386645895887849,
+    "delta": 0.002057755609360959,
+    "ci": [
+      -0.009424085616181301,
+      0.014661087472835928
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.9382829412296824,
+    "masked": 0.95495744425285,
+    "delta": 0.01667450302316764,
+    "ci": [
+      -0.01011132686160752,
+      0.05031258391051797
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 1.0583785109201844,
+    "masked": 1.0531206986149648,
+    "delta": -0.0052578123052196,
+    "ci": [
+      -0.010311958568057519,
+      -0.0003350151736271427
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.09503996409210798,
+    "masked": 0.10544717924494422,
+    "delta": 0.010407215152836241,
+    "ci": [
+      -0.0016303034567001378,
+      0.02754493469786773
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.930326871103477,
+    "masked": 0.9276874800605962,
+    "delta": -0.002639391042880801,
+    "ci": [
+      -0.01807366329057389,
+      0.00974199079877657
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 37,
+    "scenes": 150,
+    "scenes_with_data": 37,
+    "baseline": 0.9772805975751871,
+    "masked": 0.9777144238861173,
+    "delta": 0.000433826310930141,
+    "ci": [
+      -0.007661356777319419,
+      0.007698652842291335
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 36,
+    "scenes": 150,
+    "scenes_with_data": 36,
+    "baseline": 0.1852717974613985,
+    "masked": 0.1885698651135808,
+    "delta": 0.003298067652182296,
+    "ci": [
+      -0.009542760870663263,
+      0.01462348385956965
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 36,
+    "scenes": 150,
+    "scenes_with_data": 36,
+    "baseline": 0.6763601320251345,
+    "masked": 0.7024218110368057,
+    "delta": 0.026061679011671224,
+    "ci": [
+      -0.00793685805999351,
+      0.07141200613462162
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 36,
+    "scenes": 150,
+    "scenes_with_data": 36,
+    "baseline": 0.8387304295907453,
+    "masked": 0.850956187524989,
+    "delta": 0.012225757934243742,
+    "ci": [
+      -0.0008100938168060347,
+      0.02558380987117397
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 35,
+    "scenes": 150,
+    "scenes_with_data": 35,
+    "baseline": 0.23018463118258603,
+    "masked": 0.2329069122150617,
+    "delta": 0.002722281032475682,
+    "ci": [
+      -0.017079525956731866,
+      0.031496882641088964
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 35,
+    "scenes": 150,
+    "scenes_with_data": 35,
+    "baseline": 0.46484575854184423,
+    "masked": 0.4683110738163082,
+    "delta": 0.003465315274463976,
+    "ci": [
+      -0.05451955134033933,
+      0.05423487614829875
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/stationary",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 35,
+    "scenes": 150,
+    "scenes_with_data": 35,
+    "baseline": 0.7816250594095957,
+    "masked": 0.8006289262049552,
+    "delta": 0.01900386679535948,
+    "ci": [
+      0.0014344390957531535,
+      0.04082819858897708
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.12251681530990473,
+    "masked": 0.13054566456541303,
+    "delta": 0.0080288492555083,
+    "ci": [
+      0.004285311658359997,
+      0.012240229599939863
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 1.981363245639798,
+    "masked": 2.0679111106458974,
+    "delta": 0.08654786500609934,
+    "ci": [
+      0.048148991166917995,
+      0.1272171097461039
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 106,
+    "scenes": 150,
+    "scenes_with_data": 106,
+    "baseline": 0.027048692140986402,
+    "masked": 0.02979223024863518,
+    "delta": 0.002743538107648779,
+    "ci": [
+      0.0009517939755723995,
+      0.005261268259271919
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.7051371304404164,
+    "masked": 0.6824312784364278,
+    "delta": -0.022705852003988558,
+    "ci": [
+      -0.032343583151828385,
+      -0.014015060355892098
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.8990937652662893,
+    "masked": 0.8915360497282424,
+    "delta": -0.00755771553804685,
+    "ci": [
+      -0.010760847842150088,
+      -0.004650326433610321
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.9495468826331445,
+    "masked": 0.945768024864121,
+    "delta": -0.003778857769023425,
+    "ci": [
+      -0.0053804239210748245,
+      -0.002325163216805049
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.9911504424778761,
+    "masked": 0.9911504424778761,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.9617120493045572,
+    "masked": 0.9815520277560762,
+    "delta": 0.01983997845151897,
+    "ci": [
+      0.008055760132358949,
+      0.03558150310476742
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.06467418021364699,
+    "masked": 0.07321724771792268,
+    "delta": 0.008543067504275692,
+    "ci": [
+      -0.00043805198975350155,
+      0.020013898538233342
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 112,
+    "scenes": 150,
+    "scenes_with_data": 112,
+    "baseline": 0.7678571428571429,
+    "masked": 0.7589285714285714,
+    "delta": -0.008928571428571508,
+    "ci": [
+      -0.07000438596491229,
+      0.049560430180949085
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.9038031583421777,
+    "masked": 0.9118477750040048,
+    "delta": 0.008044616661827098,
+    "ci": [
+      -0.004505122766367524,
+      0.020593320525176276
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.11389189992902914,
+    "masked": 0.11032373497153859,
+    "delta": -0.003568164957490544,
+    "ci": [
+      -0.011881741199113989,
+      0.0059580085013453245
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.45132743362831856,
+    "masked": 0.4690265486725664,
+    "delta": 0.017699115044247815,
+    "ci": [
+      -0.042391145528930446,
+      0.08108108108108109
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.09590802518049799,
+    "masked": 0.09669981007391887,
+    "delta": 0.0007917848934208827,
+    "ci": [
+      -0.0024100546562108097,
+      0.004276763614379522
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.8876882238194651,
+    "masked": 0.8862804379905641,
+    "delta": -0.0014077858289009981,
+    "ci": [
+      -0.006574983740081037,
+      0.0030906936705450603
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 1.0024406508272878,
+    "masked": 1.0004426851935162,
+    "delta": -0.0019979656337716367,
+    "ci": [
+      -0.00471256623864697,
+      -0.0002755327575955825
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.06264012997285845,
+    "masked": 0.0615852024841623,
+    "delta": -0.0010549274886961502,
+    "ci": [
+      -0.006863838645017859,
+      0.0043558651428993395
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.9766424041460134,
+    "masked": 0.9758112450842282,
+    "delta": -0.0008311590617852138,
+    "ci": [
+      -0.0055584395306913755,
+      0.004276483709224049
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 1.040638777986336,
+    "masked": 1.037371200498168,
+    "delta": -0.003267577488168083,
+    "ci": [
+      -0.007977121434719252,
+      0.0008435120062190299
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.07345778728282197,
+    "masked": 0.07637092162059048,
+    "delta": 0.0029131343377685054,
+    "ci": [
+      0.0003525926954217459,
+      0.0059864624330072036
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.9510793319258858,
+    "masked": 0.9496997189820064,
+    "delta": -0.001379612943879338,
+    "ci": [
+      -0.003230968416071551,
+      0.00039102820697185526
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.9745477181306401,
+    "masked": 0.9771824757830044,
+    "delta": 0.002634757652364317,
+    "ci": [
+      -0.0010757678658136018,
+      0.005898887928977517
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.1391345075383481,
+    "masked": 0.14548005964843028,
+    "delta": 0.00634555211008217,
+    "ci": [
+      0.00025480569898141684,
+      0.014387748498286406
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.8320405863444074,
+    "masked": 0.8199129132125306,
+    "delta": -0.012127673131876793,
+    "ci": [
+      -0.03484739333103357,
+      0.00913215830352762
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.9004013246853577,
+    "masked": 0.9042746759651444,
+    "delta": 0.0038733512797867187,
+    "ci": [
+      -0.001089097522972691,
+      0.009095980611741545
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.18610678281582715,
+    "masked": 0.1885009569097641,
+    "delta": 0.0023941740939369405,
+    "ci": [
+      -0.0023182224069131807,
+      0.007547375247173617
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.6520940657037263,
+    "masked": 0.6486068593632659,
+    "delta": -0.0034872063404604026,
+    "ci": [
+      -0.02399052136524533,
+      0.01522327629247985
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "ego/moving",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 113,
+    "scenes": 150,
+    "scenes_with_data": 113,
+    "baseline": 0.8464173571357747,
+    "masked": 0.8523514321540392,
+    "delta": 0.005934075018264484,
+    "ci": [
+      -0.00020589739260742655,
+      0.013144016985381379
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.022909623317450993,
+    "masked": 0.023562570679562522,
+    "delta": 0.0006529473621115292,
+    "ci": [
+      -0.0013325180032680414,
+      0.0028152841127095174
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.0,
+    "masked": 0.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.9076992111030793,
+    "masked": 0.9126742544888866,
+    "delta": 0.004975043385807343,
+    "ci": [
+      -0.007600214126580851,
+      0.020119977326619343
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.1051705481255286,
+    "masked": 0.10184727134081968,
+    "delta": -0.003323276784708923,
+    "ci": [
+      -0.021210143168144215,
+      0.012288289424421795
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.42857142857142855,
+    "masked": 0.5714285714285714,
+    "delta": 0.14285714285714285,
+    "ci": [
+      0.0,
+      0.5
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.11274099851280327,
+    "masked": 0.12856457026800464,
+    "delta": 0.01582357175520137,
+    "ci": [
+      -0.00276178144308756,
+      0.05708128373579911
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.8531636408304012,
+    "masked": 0.8620443269481858,
+    "delta": 0.008880686117784586,
+    "ci": [
+      -0.0004938243183168452,
+      0.025791299906205576
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.9975884681955752,
+    "masked": 0.9967613503906955,
+    "delta": -0.0008271178048797623,
+    "ci": [
+      -0.0032969757709568597,
+      0.0007673719745358021
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.07887575741094968,
+    "masked": 0.09753703430069063,
+    "delta": 0.018661276889740952,
+    "ci": [
+      -0.0029021850251897776,
+      0.06635219892756815
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.949573372800588,
+    "masked": 0.9583982247076143,
+    "delta": 0.00882485190702631,
+    "ci": [
+      0.0,
+      0.023155505107832042
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 1.0298239640561941,
+    "masked": 1.0286201162667896,
+    "delta": -0.0012038477894045219,
+    "ci": [
+      -0.0054819658584668385,
+      0.003180274118589455
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.07573308358035742,
+    "masked": 0.08721217800251767,
+    "delta": 0.011479094422160246,
+    "ci": [
+      0.000584182941020637,
+      0.03623925217288619
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.9126696952903652,
+    "masked": 0.9132503315852872,
+    "delta": 0.000580636294921999,
+    "ci": [
+      -0.0025974025974025983,
+      0.003968253968254081
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 7,
+    "scenes": 150,
+    "scenes_with_data": 7,
+    "baseline": 0.977612950867606,
+    "masked": 0.982902293418526,
+    "delta": 0.005289342550919951,
+    "ci": [
+      -0.003142038529697874,
+      0.018168019060047027
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.17705180952537244,
+    "masked": 0.18167492805964455,
+    "delta": 0.004623118534272108,
+    "ci": [
+      -0.003285342850576098,
+      0.014879890633346817
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.7097622561569431,
+    "masked": 0.7435102356354729,
+    "delta": 0.03374797947852981,
+    "ci": [
+      -0.04140312038794015,
+      0.15000000000000002
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.8117510714744594,
+    "masked": 0.8196021037184821,
+    "delta": 0.007851032244022726,
+    "ci": [
+      -0.01733377426746112,
+      0.03943400724601698
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.20563979284716083,
+    "masked": 0.18329838147081498,
+    "delta": -0.02234141137634585,
+    "ci": [
+      -0.05187346615128498,
+      -0.00339777222395224
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.547537246696958,
+    "masked": 0.6229317016601675,
+    "delta": 0.07539445496320951,
+    "ci": [
+      -0.004382232127974243,
+      0.2131198353219051
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/stationary",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.8181910731239821,
+    "masked": 0.8491230223936158,
+    "delta": 0.03093194926963372,
+    "ci": [
+      0.0024416106307129093,
+      0.08183497562840758
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.15442056051175365,
+    "masked": 0.15529118230258646,
+    "delta": 0.000870621790832804,
+    "ci": [
+      -0.002552530262461065,
+      0.004313999679263637
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 1.9936751247866535,
+    "masked": 2.051416054571587,
+    "delta": 0.05774092978493339,
+    "ci": [
+      -0.003306770891237837,
+      0.15042381481095632
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 16,
+    "scenes": 150,
+    "scenes_with_data": 16,
+    "baseline": 0.025430582439688664,
+    "masked": 0.02705347096322921,
+    "delta": 0.0016228885235405471,
+    "ci": [
+      0.000494361101622856,
+      0.003132568237747368
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.6980461891050126,
+    "masked": 0.6846150320267967,
+    "delta": -0.01343115707821585,
+    "ci": [
+      -0.03742372049247054,
+      0.004767253183324529
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.8993487297016709,
+    "masked": 0.8948716773422656,
+    "delta": -0.00447705235940532,
+    "ci": [
+      -0.012474573497490074,
+      0.0015890843944415536
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9496743648508355,
+    "masked": 0.9474358386711328,
+    "delta": -0.00223852617970266,
+    "ci": [
+      -0.006237286748745091,
+      0.0007945421972205256
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9404157734377087,
+    "masked": 0.9408016848813349,
+    "delta": 0.0003859114436262079,
+    "ci": [
+      -0.005588756990096722,
+      0.00707475035239574
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.07041728979185717,
+    "masked": 0.06919519606704422,
+    "delta": -0.0012220937248129532,
+    "ci": [
+      -0.008193027121288048,
+      0.005608903481456976
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.7058823529411765,
+    "masked": 0.7058823529411765,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9024157832337394,
+    "masked": 0.902326298069921,
+    "delta": -8.948516381834803e-05,
+    "ci": [
+      -0.012033711999530449,
+      0.013074339491295304
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.11677060601078097,
+    "masked": 0.1263056089138038,
+    "delta": 0.009535002903022824,
+    "ci": [
+      -0.0005518559355427559,
+      0.02251337750133506
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.47058823529411764,
+    "masked": 0.35294117647058826,
+    "delta": -0.11764705882352938,
+    "ci": [
+      -0.3078125,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.13119692292602114,
+    "masked": 0.1252826349037632,
+    "delta": -0.005914288022257935,
+    "ci": [
+      -0.01795397597382627,
+      0.0016799960046782387
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.8451900364895825,
+    "masked": 0.8510410530768108,
+    "delta": 0.005851016587228308,
+    "ci": [
+      -0.0038108540611715702,
+      0.017000994862692468
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 1.0006263381369165,
+    "masked": 1.0006443990979383,
+    "delta": 1.8060961021859612e-05,
+    "ci": [
+      -0.000353390472215995,
+      0.00043799161356419347
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.11583955640503851,
+    "masked": 0.10139909017600919,
+    "delta": -0.014440466229029322,
+    "ci": [
+      -0.04382417238006985,
+      0.0022392900622424335
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.921439568157953,
+    "masked": 0.9364040093193282,
+    "delta": 0.014964441161375186,
+    "ci": [
+      -0.0020899919705222075,
+      0.03887500618865061
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 1.0344233848425421,
+    "masked": 1.0406295910566967,
+    "delta": 0.006206206214154575,
+    "ci": [
+      -0.0006191080659187201,
+      0.017207173993609413
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.09534535069301661,
+    "masked": 0.09621705560733082,
+    "delta": 0.0008717049143142086,
+    "ci": [
+      -0.001543894944886324,
+      0.0037124302520592555
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9104420972046771,
+    "masked": 0.9102394780654319,
+    "delta": -0.00020261913924513042,
+    "ci": [
+      -0.004873825419117672,
+      0.004333139209179018
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9862908347811201,
+    "masked": 0.9880394012325879,
+    "delta": 0.0017485664514678145,
+    "ci": [
+      -0.0005921050616565037,
+      0.004822828562658486
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.1592308734340247,
+    "masked": 0.16017689491145076,
+    "delta": 0.0009460214774260622,
+    "ci": [
+      -0.0024606725878325002,
+      0.005166813063456413
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.7805915511174366,
+    "masked": 0.7724767438477854,
+    "delta": -0.008114807269651192,
+    "ci": [
+      -0.027689499854596577,
+      0.0040071943845625384
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.9013964824347708,
+    "masked": 0.9008620366617645,
+    "delta": -0.0005344457730063201,
+    "ci": [
+      -0.007469488223602099,
+      0.006361698042430862
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.2046139377230591,
+    "masked": 0.2048056904409261,
+    "delta": 0.00019175271786700532,
+    "ci": [
+      -0.003908782668396913,
+      0.003855859901334885
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.6553245751219415,
+    "masked": 0.6532970570285468,
+    "delta": -0.0020275180933947423,
+    "ci": [
+      -0.022518255108323833,
+      0.01307354370676731
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/none/ego/moving",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 17,
+    "scenes": 150,
+    "scenes_with_data": 17,
+    "baseline": 0.8285744008208088,
+    "masked": 0.8265458226312051,
+    "delta": -0.002028578189603669,
+    "ci": [
+      -0.008698504873941129,
+      0.0055785928329962825
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.02400539847431166,
+    "masked": 0.026715352222675237,
+    "delta": 0.002709953748363577,
+    "ci": [
+      -0.0005236535502126864,
+      0.005762507164521863
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.0,
+    "masked": 0.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.8388416489898146,
+    "masked": 0.8489679240233072,
+    "delta": 0.010126275033492615,
+    "ci": [
+      -0.0010634967616845175,
+      0.024274500546646934
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.17913568973275354,
+    "masked": 0.16742243954068786,
+    "delta": -0.011713250192065677,
+    "ci": [
+      -0.02791437733619002,
+      0.0013822788546407998
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.13333333333333333,
+    "masked": 0.2,
+    "delta": 0.06666666666666668,
+    "ci": [
+      0.0,
+      0.23076923076923078
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.11102077127291558,
+    "masked": 0.1144687112394176,
+    "delta": 0.0034479399665020144,
+    "ci": [
+      -0.005665590938770131,
+      0.016959228376717324
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.8577834943439895,
+    "masked": 0.8590862044952436,
+    "delta": 0.0013027101512541606,
+    "ci": [
+      -0.020203149869660292,
+      0.026444405212908625
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.9887310398950746,
+    "masked": 0.9877688546407529,
+    "delta": -0.0009621852543216791,
+    "ci": [
+      -0.006803725981409473,
+      0.004253974460176039
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.0943132754855681,
+    "masked": 0.09465419300670805,
+    "delta": 0.0003409175211399468,
+    "ci": [
+      -0.005824478085402315,
+      0.0070582443716793
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.9217569253949753,
+    "masked": 0.940399092334859,
+    "delta": 0.01864216693988363,
+    "ci": [
+      -0.012744100079535393,
+      0.07818950013650507
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 1.0704286296278014,
+    "masked": 1.0667704901474753,
+    "delta": -0.003658139480326117,
+    "ci": [
+      -0.012545918385555594,
+      0.005935242079025488
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.1142271355952895,
+    "masked": 0.13124500367885797,
+    "delta": 0.017017868083568463,
+    "ci": [
+      -0.00365103255344916,
+      0.05348123291529144
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.910878279181134,
+    "masked": 0.9082829815354765,
+    "delta": -0.0025952976456574683,
+    "ci": [
+      -0.016247993211591892,
+      0.009705929133917605
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.9841655394639638,
+    "masked": 0.9873235987438751,
+    "delta": 0.003158059279911307,
+    "ci": [
+      -0.0056112835810076915,
+      0.014363995403814762
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.17245529675109708,
+    "masked": 0.16868200834402788,
+    "delta": -0.0037732884070691974,
+    "ci": [
+      -0.02668597737887508,
+      0.016073395584184795
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.7028001851607573,
+    "masked": 0.7111505465894079,
+    "delta": 0.008350361428650643,
+    "ci": [
+      -0.011397511317042731,
+      0.037896088879228865
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.8581035487558951,
+    "masked": 0.8715063823857518,
+    "delta": 0.013402833629856725,
+    "ci": [
+      -0.009946649804847956,
+      0.038166570928856176
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 14,
+    "scenes": 150,
+    "scenes_with_data": 14,
+    "baseline": 0.17479561373121313,
+    "masked": 0.1963057216074861,
+    "delta": 0.02151010787627297,
+    "ci": [
+      -0.015914899618207266,
+      0.08777304670075177
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 14,
+    "scenes": 150,
+    "scenes_with_data": 14,
+    "baseline": 0.608303149372658,
+    "masked": 0.580837811151708,
+    "delta": -0.027465338220949986,
+    "ci": [
+      -0.12903676548690748,
+      0.034138316926865
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/stationary",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 14,
+    "scenes": 150,
+    "scenes_with_data": 14,
+    "baseline": 0.8336541793864777,
+    "masked": 0.8632639641288576,
+    "delta": 0.029609784742379963,
+    "ci": [
+      -0.0037241982831521863,
+      0.07916369550325647
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.12242138707273316,
+    "masked": 0.1290597751550139,
+    "delta": 0.006638388082280747,
+    "ci": [
+      0.002622532685115141,
+      0.010996022400394864
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 1.8158695765967046,
+    "masked": 1.8483890729914545,
+    "delta": 0.032519496394749936,
+    "ci": [
+      0.003715843440480959,
+      0.06135110864477609
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.02461497246226242,
+    "masked": 0.025400482659450375,
+    "delta": 0.0007855101971879531,
+    "ci": [
+      -0.00024882400250206537,
+      0.0018000017205736987
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.7281641208322795,
+    "masked": 0.7169336841760113,
+    "delta": -0.011230436656268217,
+    "ci": [
+      -0.018680192988126176,
+      -0.00460638835336212
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.9093880402774267,
+    "masked": 0.9056445613920038,
+    "delta": -0.003743478885422924,
+    "ci": [
+      -0.006226730996042052,
+      -0.0015354627844538008
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.9546940201387133,
+    "masked": 0.9528222806960018,
+    "delta": -0.001871739442711462,
+    "ci": [
+      -0.003113365498021122,
+      -0.0007677313922269004
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.9787234042553191,
+    "masked": 0.9787234042553191,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.9499268192062863,
+    "masked": 0.9554015387245036,
+    "delta": 0.005474719518217319,
+    "ci": [
+      0.0024245939047736398,
+      0.008785380223758764
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.06770616759268083,
+    "masked": 0.06275914628463511,
+    "delta": -0.004947021308045724,
+    "ci": [
+      -0.008569129168138604,
+      -0.0017944328650892894
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 46,
+    "scenes": 150,
+    "scenes_with_data": 46,
+    "baseline": 0.8260869565217391,
+    "masked": 0.8260869565217391,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.9094116793841417,
+    "masked": 0.9122489883072463,
+    "delta": 0.002837308923104631,
+    "ci": [
+      0.000171732770495292,
+      0.005346032533593387
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.10515736424170374,
+    "masked": 0.10133478235173003,
+    "delta": -0.0038225818899737113,
+    "ci": [
+      -0.00670729958304938,
+      -0.0009960572347056454
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.5319148936170213,
+    "masked": 0.5319148936170213,
+    "delta": 0.0,
+    "ci": [
+      -0.06,
+      0.06382978723404255
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.08844316110969921,
+    "masked": 0.0886356173786951,
+    "delta": 0.00019245626899588864,
+    "ci": [
+      -0.000936416476521549,
+      0.001430852448214825
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.8945422246773824,
+    "masked": 0.8941481723726776,
+    "delta": -0.000394052304704795,
+    "ci": [
+      -0.0028582427328194297,
+      0.0020139737068019877
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 1.0021394445752485,
+    "masked": 1.001836137410508,
+    "delta": -0.0003033071647404739,
+    "ci": [
+      -0.001059113415884831,
+      0.00023387285257394283
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.05074155260475644,
+    "masked": 0.05035695030505175,
+    "delta": -0.0003846022997046894,
+    "ci": [
+      -0.001603175012165114,
+      0.0007141893298871268
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.9900591945246309,
+    "masked": 0.9900714133452063,
+    "delta": 1.2218820575449207e-05,
+    "ci": [
+      -0.0012177304554468903,
+      0.0013630349352056594
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 1.0405631030948868,
+    "masked": 1.0396213266035352,
+    "delta": -0.0009417764913515203,
+    "ci": [
+      -0.002398049423778661,
+      0.0004254184855964622
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.06717640119829596,
+    "masked": 0.06764274981384362,
+    "delta": 0.00046634861554765983,
+    "ci": [
+      -0.000818761040411677,
+      0.0016848292618855422
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.9551392401589683,
+    "masked": 0.9558236398079195,
+    "delta": 0.0006843996489511728,
+    "ci": [
+      -0.00188852261439462,
+      0.0038062991866385687
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.9753826435281064,
+    "masked": 0.9774307131786457,
+    "delta": 0.002048069650539275,
+    "ci": [
+      0.0005183801425751417,
+      0.0036164137352857418
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.13433084796814648,
+    "masked": 0.13689368334207136,
+    "delta": 0.0025628353739248766,
+    "ci": [
+      -0.0011883784173636084,
+      0.007699789094272698
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.8484544114602273,
+    "masked": 0.8386533273776227,
+    "delta": -0.009801084082604605,
+    "ci": [
+      -0.03112247935298527,
+      0.003552235261967299
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.9090913469333681,
+    "masked": 0.9133231463680218,
+    "delta": 0.0042317994346536825,
+    "ci": [
+      -0.0007721024667333163,
+      0.009199407810961055
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.1845887565665723,
+    "masked": 0.1833883881701547,
+    "delta": -0.0012003683964176004,
+    "ci": [
+      -0.004704132655707451,
+      0.0024307002268873566
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.6376524989637709,
+    "masked": 0.6487120683690495,
+    "delta": 0.011059569405278635,
+    "ci": [
+      -0.005394205586949045,
+      0.030979064314129123
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/0-2%/ego/moving",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 47,
+    "scenes": 150,
+    "scenes_with_data": 47,
+    "baseline": 0.8412287715709668,
+    "masked": 0.8455681125304647,
+    "delta": 0.00433934095949795,
+    "ci": [
+      0.0008557634344741778,
+      0.007701363734894074
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.02082993561349333,
+    "masked": 0.025237343138273235,
+    "delta": 0.004407407524779906,
+    "ci": [
+      -0.0033999466102738584,
+      0.012887169684641833
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.0,
+    "masked": 0.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.8591877287141441,
+    "masked": 0.8692392504652764,
+    "delta": 0.01005152175113233,
+    "ci": [
+      -0.00643477309961229,
+      0.02421321944084492
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.15220212091444274,
+    "masked": 0.1406415531551628,
+    "delta": -0.011560567759279938,
+    "ci": [
+      -0.027999331632356402,
+      0.007726844101797652
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.0,
+    "masked": 0.2222222222222222,
+    "delta": 0.2222222222222222,
+    "ci": [
+      0.0,
+      0.5454545454545454
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.12089167910023822,
+    "masked": 0.12537494533174912,
+    "delta": 0.004483266231510893,
+    "ci": [
+      -0.010008370426886714,
+      0.02731334782366989
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.8509544394507779,
+    "masked": 0.8548461019036595,
+    "delta": 0.003891662452881639,
+    "ci": [
+      -0.044524031294488516,
+      0.051438292993026984
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 1.0024258387680076,
+    "masked": 1.0004818424248478,
+    "delta": -0.0019439963431597818,
+    "ci": [
+      -0.008615356184418926,
+      0.005292834483411233
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.08559075982754871,
+    "masked": 0.09369598933825794,
+    "delta": 0.00810522951070923,
+    "ci": [
+      -0.008160531546436187,
+      0.032234340319914664
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.979881957026381,
+    "masked": 0.9658648713039804,
+    "delta": -0.01401708572240068,
+    "ci": [
+      -0.05338764565569615,
+      0.00010347561171045125
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 1.050906204087157,
+    "masked": 1.0466463244816437,
+    "delta": -0.004259879605513328,
+    "ci": [
+      -0.01070244193717562,
+      0.0024295800753440363
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.07667295603247264,
+    "masked": 0.08458446991594784,
+    "delta": 0.007911513883475205,
+    "ci": [
+      -0.011653933057903356,
+      0.04678098125953755
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.9614251149189634,
+    "masked": 0.9501028322960346,
+    "delta": -0.011322282622928781,
+    "ci": [
+      -0.07664269346457865,
+      0.03548049958022457
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.9648569964432515,
+    "masked": 0.9662808302645544,
+    "delta": 0.0014238338213028445,
+    "ci": [
+      -0.016359938743531494,
+      0.013538418132794926
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.1874174658701313,
+    "masked": 0.19161415125197348,
+    "delta": 0.0041966853818421745,
+    "ci": [
+      -0.022496609885688097,
+      0.030545468517504382
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.6659795203904503,
+    "masked": 0.73713869404994,
+    "delta": 0.07115917365948976,
+    "ci": [
+      -0.03627074964804942,
+      0.21767001334327823
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.8113060878534171,
+    "masked": 0.8327337516054452,
+    "delta": 0.021427663752028092,
+    "ci": [
+      0.0040950472645812615,
+      0.041346277132671305
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.3162485740428007,
+    "masked": 0.30476855660129637,
+    "delta": -0.011480017441504342,
+    "ci": [
+      -0.04990965294449359,
+      0.018111736951298404
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.22873071383740357,
+    "masked": 0.28265879001173116,
+    "delta": 0.0539280761743276,
+    "ci": [
+      -0.031834904097385555,
+      0.19141588683327415
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/stationary",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 9,
+    "scenes": 150,
+    "scenes_with_data": 9,
+    "baseline": 0.6942347967998721,
+    "masked": 0.6975856131716244,
+    "delta": 0.0033508163717522743,
+    "ci": [
+      -0.02616952642743324,
+      0.04216817090211322
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.0992746164107427,
+    "masked": 0.1063068930657565,
+    "delta": 0.007032276655013797,
+    "ci": [
+      -0.0010430433533166852,
+      0.01458539634381266
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 2.161556878551595,
+    "masked": 2.2750961579609195,
+    "delta": 0.1135392794093244,
+    "ci": [
+      0.04983582161315935,
+      0.18059337507508957
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 29,
+    "scenes": 150,
+    "scenes_with_data": 29,
+    "baseline": 0.02991342766837646,
+    "masked": 0.030769722590723213,
+    "delta": 0.0008562949223467516,
+    "ci": [
+      -0.0028127519829976508,
+      0.00454953070430182
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.6680277799916442,
+    "masked": 0.645613063549125,
+    "delta": -0.022414716442519245,
+    "ci": [
+      -0.03605763946778437,
+      -0.009193096391397428
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.8874401946539556,
+    "masked": 0.8797204835486331,
+    "delta": -0.0077197111053225465,
+    "ci": [
+      -0.012245195808529908,
+      -0.003365654052078638
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9437200973269779,
+    "masked": 0.9398602417743167,
+    "delta": -0.0038598555526612177,
+    "ci": [
+      -0.006122597904264849,
+      -0.00168282702603916
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9801561378622171,
+    "masked": 0.9820758005511749,
+    "delta": 0.0019196626889578239,
+    "ci": [
+      -0.013382824305651115,
+      0.02058041578287193
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.05362909572759649,
+    "masked": 0.060633732905866766,
+    "delta": 0.007004637178270275,
+    "ci": [
+      -0.003627128969183474,
+      0.019187777642694064
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.8064516129032258,
+    "masked": 0.7419354838709677,
+    "delta": -0.06451612903225801,
+    "ci": [
+      -0.2,
+      0.05714285714285714
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.8944127747011201,
+    "masked": 0.9218451064964114,
+    "delta": 0.027432331795291254,
+    "ci": [
+      0.0004043714667230412,
+      0.06481494263966822
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.11404914691422985,
+    "masked": 0.11854831165785049,
+    "delta": 0.004499164743620637,
+    "ci": [
+      -0.013738970360177185,
+      0.033883652949892214
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.41935483870967744,
+    "masked": 0.3870967741935484,
+    "delta": -0.03225806451612906,
+    "ci": [
+      -0.10818318318318318,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.08948384426862575,
+    "masked": 0.08868586996246416,
+    "delta": -0.000797974306161589,
+    "ci": [
+      -0.00603862403109074,
+      0.004099825694082012
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.8997040084951828,
+    "masked": 0.9005005580113901,
+    "delta": 0.0007965495162072234,
+    "ci": [
+      -0.0061057962211390066,
+      0.008584546945708397
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 1.0032501262339042,
+    "masked": 0.9987446247931142,
+    "delta": -0.004505501440789983,
+    "ci": [
+      -0.014428714275724465,
+      0.0007876089196999367
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.05599611010280717,
+    "masked": 0.05434978465088856,
+    "delta": -0.0016463254519186107,
+    "ci": [
+      -0.007926500239738303,
+      0.003798341284534187
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9792270940753334,
+    "masked": 0.9782855637453813,
+    "delta": -0.0009415303299520339,
+    "ci": [
+      -0.008257102274907327,
+      0.0044722222292130145
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 1.0430705472402004,
+    "masked": 1.033793244454855,
+    "delta": -0.009277302785345443,
+    "ci": [
+      -0.021209516868805185,
+      -0.0003629273052791107
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.07238810894007924,
+    "masked": 0.07664451130893289,
+    "delta": 0.004256402368853648,
+    "ci": [
+      -0.00039222913804510965,
+      0.010687115165398954
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9561415772592166,
+    "masked": 0.9529289865755689,
+    "delta": -0.0032125906836476537,
+    "ci": [
+      -0.007410644196662956,
+      -0.0003104087705799079
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9697908058134295,
+    "masked": 0.9755933157507997,
+    "delta": 0.005802509937370193,
+    "ci": [
+      0.001094827137504692,
+      0.011300612502958255
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.12442271642555257,
+    "masked": 0.12231980872086351,
+    "delta": -0.002102907704689058,
+    "ci": [
+      -0.00766768300646567,
+      0.0034944151322531232
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.887331472053442,
+    "masked": 0.8780383673414559,
+    "delta": -0.009293104711986078,
+    "ci": [
+      -0.036938670827656124,
+      0.009102484479430262
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.9091125758493461,
+    "masked": 0.9171505560399276,
+    "delta": 0.00803798019058144,
+    "ci": [
+      0.0004241479398986895,
+      0.016406202684681136
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.1682992421721154,
+    "masked": 0.1683758559604314,
+    "delta": 7.661378831599897e-05,
+    "ci": [
+      -0.0062374509524151705,
+      0.006580341626417319
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.6952293079296377,
+    "masked": 0.6830963816653928,
+    "delta": -0.012132926264244892,
+    "ci": [
+      -0.05641544376710152,
+      0.019656578189104993
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/2-10%/ego/moving",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 31,
+    "scenes": 150,
+    "scenes_with_data": 31,
+    "baseline": 0.865112503330648,
+    "masked": 0.868967971437925,
+    "delta": 0.0038554681072769936,
+    "ci": [
+      -0.006245951510811349,
+      0.01507931946089979
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.04122107635550968,
+    "masked": 0.04525271046343274,
+    "delta": 0.004031634107923059,
+    "ci": [
+      -0.003049284422077947,
+      0.012792666823130018
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.0,
+    "masked": 0.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 0,
+    "scenes": 150,
+    "scenes_with_data": 0,
+    "baseline": null,
+    "masked": null,
+    "delta": null,
+    "ci": [
+      null,
+      null
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.8483360605406064,
+    "masked": 0.8702995048939538,
+    "delta": 0.021963444353347406,
+    "ci": [
+      0.006628668505935894,
+      0.0379219670505589
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.16558152428534897,
+    "masked": 0.1397218679762283,
+    "delta": -0.025859656309120682,
+    "ci": [
+      -0.04524350338421176,
+      -0.007318207048087575
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.16666666666666666,
+    "masked": 0.16666666666666666,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.15427203819468882,
+    "masked": 0.14654309279302216,
+    "delta": -0.007728945401666659,
+    "ci": [
+      -0.037591510405308004,
+      0.008542542297242155
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.7574665841094256,
+    "masked": 0.7836257640638041,
+    "delta": 0.026159179954378553,
+    "ci": [
+      -0.02970573605264634,
+      0.11622327132450548
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 1.0103422298215787,
+    "masked": 0.9991752371508329,
+    "delta": -0.011166992670745834,
+    "ci": [
+      -0.03314371754186515,
+      -0.00028269112224688087
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.10996262522067352,
+    "masked": 0.0878704903714546,
+    "delta": -0.022092134849218917,
+    "ci": [
+      -0.07700132995030658,
+      0.007856387598185424
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.9040272869553462,
+    "masked": 0.9709779396072413,
+    "delta": 0.06695065265189515,
+    "ci": [
+      -0.02346278317152095,
+      0.24514390847069514
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 1.072775312408672,
+    "masked": 1.057291793723209,
+    "delta": -0.01548351868546316,
+    "ci": [
+      -0.041045647988016576,
+      0.00042282176783535973
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.0971472413539829,
+    "masked": 0.09352085026981878,
+    "delta": -0.003626391084164113,
+    "ci": [
+      -0.01355125445242629,
+      0.004185476983077204
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.9529010236347354,
+    "masked": 0.9594190379080985,
+    "delta": 0.006518014273363071,
+    "ci": [
+      -0.00237152090065663,
+      0.022316473759314892
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.978315899043328,
+    "masked": 0.964789362719591,
+    "delta": -0.013526536323737015,
+    "ci": [
+      -0.050759281090061587,
+      0.00474212217967096
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.22231453456007888,
+    "masked": 0.24061801488381027,
+    "delta": 0.018303480323731386,
+    "ci": [
+      -0.0008616035173969739,
+      0.04896381734169855
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.5924287925062955,
+    "masked": 0.5874362230369313,
+    "delta": -0.004992569469364216,
+    "ci": [
+      -0.04138888888888883,
+      0.030998452497058182
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.8584135024001484,
+    "masked": 0.8582684380589045,
+    "delta": -0.00014506434124383905,
+    "ci": [
+      -0.025064888684713026,
+      0.030769678361950416
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.25487459594755946,
+    "masked": 0.26012575446429953,
+    "delta": 0.005251158516740073,
+    "ci": [
+      -0.005707734862879343,
+      0.016505546865307447
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.4015929255048263,
+    "masked": 0.32960648456338115,
+    "delta": -0.07198644094144513,
+    "ci": [
+      -0.22395012315270932,
+      0.033955199041405836
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/stationary",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 6,
+    "scenes": 150,
+    "scenes_with_data": 6,
+    "baseline": 0.7547431596637368,
+    "masked": 0.7605513777438517,
+    "delta": 0.005808218080114891,
+    "ci": [
+      -0.01326389561867939,
+      0.0270721571165932
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "rotation_deg",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.1326629055648854,
+    "masked": 0.15279927107908875,
+    "delta": 0.020136365514203336,
+    "ci": [
+      0.006576369619994253,
+      0.03739660393386389
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "direction_deg",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 2.0823301462075796,
+    "masked": 2.2876718450126727,
+    "delta": 0.20534169880509312,
+    "ci": [
+      0.01461231551493997,
+      0.4160272243811856
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ate_m",
+    "unit": "clip",
+    "n": 15,
+    "scenes": 150,
+    "scenes_with_data": 15,
+    "baseline": 0.030699594150836736,
+    "masked": 0.044291780898531384,
+    "delta": 0.013592186747694648,
+    "ci": [
+      0.004123079153321626,
+      0.02796689401916083
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "auc5",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.7168979253619776,
+    "masked": 0.6556051776836092,
+    "delta": -0.06129274767836845,
+    "ci": [
+      -0.10774032828516023,
+      -0.019653766936639023
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "auc15",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.8926154121034295,
+    "masked": 0.8726796800391573,
+    "delta": -0.019935732064272238,
+    "ci": [
+      -0.03555649259133841,
+      -0.0059534635813563155
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "auc30",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9463077060517148,
+    "masked": 0.9363398400195787,
+    "delta": -0.009967866032136063,
+    "ci": [
+      -0.01777824629566909,
+      -0.002976731790678156
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "dataset ego poses"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ego_motion_available",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ego_motion_ratio",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9801781898028578,
+    "masked": 1.0859654370713463,
+    "delta": 0.10578724726848854,
+    "ci": [
+      0.04154398446121174,
+      0.18842836809951063
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ego_motion_abs_log_ratio",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.07052381003600446,
+    "masked": 0.1254137201162501,
+    "delta": 0.054889910080245644,
+    "ci": [
+      0.0033718085507617773,
+      0.11269021149744399
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ego_motion_within10",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.6111111111111112,
+    "masked": 0.6666666666666666,
+    "delta": 0.05555555555555547,
+    "ci": [
+      -0.23095238095238096,
+      0.3500735294117646
+    ],
+    "scale_tier": "odometry upper bound",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ground_plane_available",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 1.0,
+    "masked": 1.0,
+    "delta": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ground_plane_ratio",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9066413128279512,
+    "masked": 0.9025750420241427,
+    "delta": -0.004066270803808503,
+    "ci": [
+      -0.06510797652708729,
+      0.037056322709581306
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ground_plane_abs_log_ratio",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.13370915089421204,
+    "masked": 0.10453634824025114,
+    "delta": -0.029172802653960897,
+    "ci": [
+      -0.05804672021452324,
+      -0.0009580764839436336
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "ground_plane_within10",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.2777777777777778,
+    "masked": 0.5555555555555556,
+    "delta": 0.2777777777777778,
+    "ci": [
+      0.0,
+      0.5384615384615384
+    ],
+    "scale_tier": "LiDAR-free",
+    "scale_reference": "LiDAR-fitted scale"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_abs_rel_0_80",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.09313507839836946,
+    "masked": 0.10456320885298878,
+    "delta": 0.011428130454619323,
+    "ci": [
+      -0.0020793866598448315,
+      0.027996408241701895
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_delta1_0_80",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.8892349915605009,
+    "masked": 0.8745283439310565,
+    "delta": -0.014706647629444403,
+    "ci": [
+      -0.04205547882794032,
+      0.008320742361629859
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_median_ratio_0_80",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 1.0035465548260125,
+    "masked": 0.9995381564067767,
+    "delta": -0.004008398419235837,
+    "ci": [
+      -0.008338514580780538,
+      -0.0005068507068093112
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_abs_rel_0_10",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.0549072134687098,
+    "masked": 0.06576240884462255,
+    "delta": 0.010855195375912743,
+    "ci": [
+      -0.010200140643763813,
+      0.036775446246004546
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_delta1_0_10",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9892942750456309,
+    "masked": 0.9715329795976501,
+    "delta": -0.017761295447980885,
+    "ci": [
+      -0.03853025340363315,
+      -0.0036106489308737975
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_median_ratio_0_10",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 1.0425184200126036,
+    "masked": 1.0345805377701367,
+    "delta": -0.007937882242466943,
+    "ci": [
+      -0.028639968775624438,
+      0.007597968561129913
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_abs_rel_10_20",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.07102982042862409,
+    "masked": 0.0799463947763627,
+    "delta": 0.008916574347738612,
+    "ci": [
+      -0.004871450391564857,
+      0.025890750085268113
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_delta1_10_20",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9701397595910208,
+    "masked": 0.9654159701688635,
+    "delta": -0.004723789422157343,
+    "ci": [
+      -0.009494929713908586,
+      -0.00014285820536322056
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_median_ratio_10_20",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.9694693739692204,
+    "masked": 0.9690174241585751,
+    "delta": -0.0004519498106453357,
+    "ci": [
+      -0.02157811418079516,
+      0.01726601462729842
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_abs_rel_20_30",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.15803446887555037,
+    "masked": 0.1939067966307687,
+    "delta": 0.03587232775521834,
+    "ci": [
+      0.004505515891034957,
+      0.07513455538015422
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_delta1_20_30",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.742549828646347,
+    "masked": 0.7156754874039,
+    "delta": -0.02687434124244703,
+    "ci": [
+      -0.1547135384382692,
+      0.09105138090155947
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_median_ratio_20_30",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.8617681294920159,
+    "masked": 0.8616960357931414,
+    "delta": -7.209369887450912e-05,
+    "ci": [
+      -0.02653910256766953,
+      0.027744823138599703
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_abs_rel_30_50",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.20326008060733267,
+    "masked": 0.22111142302983072,
+    "delta": 0.017851342422498057,
+    "ci": [
+      -0.0076753573092240195,
+      0.04665730576946503
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_delta1_30_50",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.6124630916851151,
+    "masked": 0.5845038940884024,
+    "delta": -0.027959197596712726,
+    "ci": [
+      -0.12608326110160337,
+      0.05703968917076831
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  },
+  {
+    "split": "dynamic/>10%/ego/moving",
+    "metric": "depth_median_ratio_30_50",
+    "unit": "clip",
+    "n": 18,
+    "scenes": 150,
+    "scenes_with_data": 18,
+    "baseline": 0.8446198152946256,
+    "masked": 0.8658180247315789,
+    "delta": 0.021198209436953275,
+    "ci": [
+      -0.013899220416415723,
+      0.0575446868650918
+    ],
+    "scale_tier": "LiDAR",
+    "scale_reference": "annotation/LiDAR evaluation reference"
+  }
+]

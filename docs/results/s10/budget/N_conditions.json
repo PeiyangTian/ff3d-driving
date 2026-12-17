@@ -1,0 +1,2154 @@
+{
+  "counts": [
+    {
+      "condition": "day_clear",
+      "scenes": 111,
+      "counts": {
+        "car": 4056,
+        "pedestrian": 2046
+      },
+      "clips": 2136
+    },
+    {
+      "condition": "rain",
+      "scenes": 24,
+      "counts": {
+        "car": 1213,
+        "pedestrian": 87
+      },
+      "clips": 464
+    },
+    {
+      "condition": "night",
+      "scenes": 15,
+      "counts": {
+        "car": 498,
+        "pedestrian": 10
+      },
+      "clips": 287
+    }
+  ],
+  "night_and_rain_scenes": 3,
+  "localization": [
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "UniDepth head150",
+      "tier": "LiDAR-free",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.7679980276134122,
+        "low": 0.7431658331438007,
+        "high": 0.7950916868226632,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.8340612192871478,
+        "low": 0.7231919189708849,
+        "high": 0.9350521971158295,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "Metric3D head150 primary",
+      "tier": "LiDAR-free",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.8148422090729783,
+        "low": 0.789774886380264,
+        "high": 0.8382182216482014,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.7145827471406117,
+        "low": 0.636976374909666,
+        "high": 0.7894552720798421,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "Metric3D head700 curve",
+      "tier": "LiDAR-free",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.8251972386587771,
+        "low": 0.8007298527885384,
+        "high": 0.8479563770076787,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.6870596116566547,
+        "low": 0.6255126329390797,
+        "high": 0.7491882527986838,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "PGD R1",
+      "tier": "LiDAR-free",
+      "n": 4056,
+      "available": true,
+      "finite": 3768,
+      "R2": {
+        "value": 0.717948717948718,
+        "low": 0.6813015014181774,
+        "high": 0.7549874070941845,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.6973574018534847,
+        "low": 0.6216293009894106,
+        "high": 0.8024482173041033,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "FCOS3D R1",
+      "tier": "LiDAR-free",
+      "n": 4056,
+      "available": true,
+      "finite": 3797,
+      "R2": {
+        "value": 0.7199211045364892,
+        "low": 0.6871813622699715,
+        "high": 0.7560589178978748,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.7865980536713356,
+        "low": 0.7139546490329929,
+        "high": 0.8773246916293115,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "vggt/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.40088757396449703,
+        "low": 0.36621168632052536,
+        "high": 0.4374790457609689,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.8499490193704844,
+        "low": 2.4883049526402634,
+        "high": 3.1996014695045094,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "cut3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.33826429980276135,
+        "low": 0.3016181636105567,
+        "high": 0.3817215117619846,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 3.645246865200397,
+        "low": 3.163077233588589,
+        "high": 4.205182660185638,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "mast3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.5276134122287969,
+        "low": 0.4988485162792115,
+        "high": 0.5564308220336,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.7898278173331073,
+        "low": 1.6155633803524245,
+        "high": 2.0043425702609543,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "monst3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.4943293885601578,
+        "low": 0.4587676614573328,
+        "high": 0.5283458669982297,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.0205552724582008,
+        "low": 1.8191514264229076,
+        "high": 2.256565397036167,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "pi3/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.6481755424063116,
+        "low": 0.6150890132765799,
+        "high": 0.682805837122165,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.3000253085839435,
+        "low": 1.1679780736157461,
+        "high": 1.4309115566831052,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "unidepth_v2/native fixed offset",
+      "tier": "LiDAR-free",
+      "n": 4056,
+      "available": true,
+      "finite": 4056,
+      "R2": {
+        "value": 0.7445759368836292,
+        "low": 0.7096175154253932,
+        "high": 0.7790471209111531,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.080816151675502,
+        "low": 0.9961862654775914,
+        "high": 1.1777773995044731,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "lidar_oracle/native S2 geometric rule",
+      "tier": "LiDAR",
+      "n": 4056,
+      "available": true,
+      "finite": 3619,
+      "R2": {
+        "value": 0.6844181459566075,
+        "low": 0.6522604476404594,
+        "high": 0.7187364184301769,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.59025351294352,
+        "low": 0.5006073634656938,
+        "high": 0.7108428469419238,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "UniDepth head150",
+      "tier": "LiDAR-free",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.7531769305962854,
+        "low": 0.7139385665484773,
+        "high": 0.7922066851234082,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.9300783742229958,
+        "low": 0.8059015361453221,
+        "high": 1.10435086924404,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "Metric3D head150 primary",
+      "tier": "LiDAR-free",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.8054740957966764,
+        "low": 0.769971049670998,
+        "high": 0.8402261149615048,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.7824543602585406,
+        "low": 0.6867722422923377,
+        "high": 0.8917429913154873,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "Metric3D head700 curve",
+      "tier": "LiDAR-free",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.821603128054741,
+        "low": 0.7841451475185016,
+        "high": 0.8556974947608533,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.7430876608035646,
+        "low": 0.6508729915686567,
+        "high": 0.8627297582821845,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "PGD R1",
+      "tier": "LiDAR-free",
+      "n": 2046,
+      "available": true,
+      "finite": 1889,
+      "R2": {
+        "value": 0.695503421309873,
+        "low": 0.6543759697554912,
+        "high": 0.7309892870614861,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.9759270462132441,
+        "low": 0.8785793804992863,
+        "high": 1.0885065277643544,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "FCOS3D R1",
+      "tier": "LiDAR-free",
+      "n": 2046,
+      "available": true,
+      "finite": 1887,
+      "R2": {
+        "value": 0.6847507331378299,
+        "low": 0.6334646674273579,
+        "high": 0.7269354995601254,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.0106989428095554,
+        "low": 0.8674793875491111,
+        "high": 1.116613890598847,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "vggt/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.4863147605083089,
+        "low": 0.4373498131506112,
+        "high": 0.5284826288754032,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.1106766102249006,
+        "low": 1.7882544797255686,
+        "high": 2.515130434365497,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "cut3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.4496578690127077,
+        "low": 0.3890284907463497,
+        "high": 0.5112918979454447,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.4135416844261877,
+        "low": 1.9443205683883258,
+        "high": 2.951529269620156,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "mast3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.4002932551319648,
+        "low": 0.3443329878514763,
+        "high": 0.4520935193741298,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.815901855195357,
+        "low": 2.382817823571221,
+        "high": 3.491081329702884,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "monst3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.3919843597262952,
+        "low": 0.33562286439782757,
+        "high": 0.4416010060332083,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.8190961480625027,
+        "low": 2.3791025711289673,
+        "high": 3.3470010762906846,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "pi3/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.6524926686217009,
+        "low": 0.608005306237788,
+        "high": 0.6979636642386305,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.269778572083554,
+        "low": 1.0524327970876135,
+        "high": 1.4975178555954458,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "unidepth_v2/native fixed offset",
+      "tier": "LiDAR-free",
+      "n": 2046,
+      "available": true,
+      "finite": 2046,
+      "R2": {
+        "value": 0.6402737047898338,
+        "low": 0.5913821736139119,
+        "high": 0.6853455898126692,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.262933915953198,
+        "low": 1.0612151859125707,
+        "high": 1.4681849439755426,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "lidar_oracle/native S2 geometric rule",
+      "tier": "LiDAR",
+      "n": 2046,
+      "available": true,
+      "finite": 1868,
+      "R2": {
+        "value": 0.8020527859237536,
+        "low": 0.7655246299947748,
+        "high": 0.8326545348527437,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.31304473841708846,
+        "low": 0.2976748665269423,
+        "high": 0.3292575408836896,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "UniDepth head150",
+      "tier": "LiDAR-free",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.7699917559769167,
+        "low": 0.7279993392070484,
+        "high": 0.8046100032429231,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.9162249680531787,
+        "low": 0.7979585257042903,
+        "high": 1.0582784607932527,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "Metric3D head150 primary",
+      "tier": "LiDAR-free",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.8145094806265457,
+        "low": 0.775520085255097,
+        "high": 0.8520297993967658,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.8018232931955307,
+        "low": 0.6945014989430858,
+        "high": 0.8946327332801876,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "Metric3D head700 curve",
+      "tier": "LiDAR-free",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.8285243198680956,
+        "low": 0.7873917980882763,
+        "high": 0.8626337634434855,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.771752078861722,
+        "low": 0.682043814965545,
+        "high": 0.8938812984922917,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "PGD R1",
+      "tier": "LiDAR-free",
+      "n": 1213,
+      "available": true,
+      "finite": 1166,
+      "R2": {
+        "value": 0.6859027205276175,
+        "low": 0.6195305404517208,
+        "high": 0.7452215230582252,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.987838458208266,
+        "low": 0.8317782566047877,
+        "high": 1.2197286037154456,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "FCOS3D R1",
+      "tier": "LiDAR-free",
+      "n": 1213,
+      "available": true,
+      "finite": 1154,
+      "R2": {
+        "value": 0.6669414674361088,
+        "low": 0.6062369681971356,
+        "high": 0.7251827810929743,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.1064403250436659,
+        "low": 0.9125764392458838,
+        "high": 1.3521397816016183,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "vggt/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.31574608408903543,
+        "low": 0.2535202066054866,
+        "high": 0.3787297395721648,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 3.590378793370913,
+        "low": 2.9536363455316,
+        "high": 4.419772555118404,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "cut3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.2654575432811212,
+        "low": 0.20696763737074758,
+        "high": 0.33334514528703046,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 4.862553624604586,
+        "low": 3.664700566153904,
+        "high": 5.633087440028665,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "mast3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.44352844187963725,
+        "low": 0.3715759843565361,
+        "high": 0.5117750162795746,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.4218076734449476,
+        "low": 1.9160158291238731,
+        "high": 2.9495950178300983,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "monst3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.3577906018136851,
+        "low": 0.29988018531338195,
+        "high": 0.4197027657714628,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 3.0066910356706966,
+        "low": 2.4780234717468943,
+        "high": 3.49712634621683,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "pi3/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.6793075020610058,
+        "low": 0.6286549018635184,
+        "high": 0.7292820857200962,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.2001364249273665,
+        "low": 1.035837198156759,
+        "high": 1.3820559261448322,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "unidepth_v2/native fixed offset",
+      "tier": "LiDAR-free",
+      "n": 1213,
+      "available": true,
+      "finite": 1213,
+      "R2": {
+        "value": 0.6982687551525144,
+        "low": 0.6411292014893046,
+        "high": 0.7432713011013984,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.1606111132996293,
+        "low": 1.048861576609788,
+        "high": 1.3669779830921438,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "lidar_oracle/native S2 geometric rule",
+      "tier": "LiDAR",
+      "n": 1213,
+      "available": true,
+      "finite": 1042,
+      "R2": {
+        "value": 0.5853256389117889,
+        "low": 0.5466377148687441,
+        "high": 0.6230093654934262,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.6761684031042543,
+        "low": 0.5486569610351268,
+        "high": 0.9289493263109724,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "UniDepth head150",
+      "tier": "LiDAR-free",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.6436781609195402,
+        "low": 0.5384259259259259,
+        "high": 0.7475750839306778,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.334609367944391,
+        "low": 0.7552058178855007,
+        "high": 1.5277590388835758,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "Metric3D head150 primary",
+      "tier": "LiDAR-free",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.7241379310344828,
+        "low": 0.6588975566676478,
+        "high": 0.7969531249999999,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.2430475335130255,
+        "low": 0.8306917780368663,
+        "high": 1.5414681677635615,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "Metric3D head700 curve",
+      "tier": "LiDAR-free",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.7126436781609196,
+        "low": 0.6296146953405019,
+        "high": 0.8064958020326999,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.953078490093643,
+        "low": 0.6888656884866148,
+        "high": 1.206244844561393,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "PGD R1",
+      "tier": "LiDAR-free",
+      "n": 87,
+      "available": true,
+      "finite": 69,
+      "R2": {
+        "value": 0.45977011494252873,
+        "low": 0.36837719298245614,
+        "high": 0.5797696301103179,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.25695048121399,
+        "low": 0.8467523440399535,
+        "high": 2.397659063477568,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "FCOS3D R1",
+      "tier": "LiDAR-free",
+      "n": 87,
+      "available": true,
+      "finite": 69,
+      "R2": {
+        "value": 0.4482758620689655,
+        "low": 0.3436789772727273,
+        "high": 0.5922709344660193,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.6860840513480104,
+        "low": 0.8214821481394885,
+        "high": 2.521117111505436,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "vggt/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.4482758620689655,
+        "low": 0.2957078678970374,
+        "high": 0.5416792168674698,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.240370008926155,
+        "low": 1.6039433684507047,
+        "high": 4.353416460399967,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "cut3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.5172413793103449,
+        "low": 0.3207068635493574,
+        "high": 0.7319633652430043,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.9149784855323702,
+        "low": 1.0896523262510918,
+        "high": 3.9380265280110627,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "mast3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.3793103448275862,
+        "low": 0.22493055555555558,
+        "high": 0.5361132481920295,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 3.217748460733405,
+        "low": 1.7168544926719242,
+        "high": 5.0027727753360445,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "monst3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.40229885057471265,
+        "low": 0.2592063492063492,
+        "high": 0.5158794162826421,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 3.0917250748323717,
+        "low": 1.9212114305533787,
+        "high": 5.161210615411433,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "pi3/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.4827586206896552,
+        "low": 0.4102409638554217,
+        "high": 0.5432165861513687,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.164481525571299,
+        "low": 1.701004772271497,
+        "high": 3.2240826366541695,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "unidepth_v2/native fixed offset",
+      "tier": "LiDAR-free",
+      "n": 87,
+      "available": true,
+      "finite": 87,
+      "R2": {
+        "value": 0.42528735632183906,
+        "low": 0.3692105263157895,
+        "high": 0.4767486583184258,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.784678509860249,
+        "low": 2.4283295894548473,
+        "high": 4.547580079861955,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "lidar_oracle/native S2 geometric rule",
+      "tier": "LiDAR",
+      "n": 87,
+      "available": true,
+      "finite": 78,
+      "R2": {
+        "value": 0.7701149425287356,
+        "low": 0.6511337209302326,
+        "high": 0.8811923141466689,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.2645826485854015,
+        "low": 0.18439179764107808,
+        "high": 0.33941095173635116,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "UniDepth head150",
+      "tier": "LiDAR-free",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.6726907630522089,
+        "low": 0.5667075502802507,
+        "high": 0.7681215376867551,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.865703403634182,
+        "low": 0.6206529661982711,
+        "high": 1.6505118598205089,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "Metric3D head150 primary",
+      "tier": "LiDAR-free",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.7690763052208835,
+        "low": 0.6811250501806503,
+        "high": 0.8532816134375885,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.6479367896092327,
+        "low": 0.49054085501868694,
+        "high": 0.960026570718084,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "Metric3D head700 curve",
+      "tier": "LiDAR-free",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.7771084337349398,
+        "low": 0.665331583552056,
+        "high": 0.8599228249652264,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.6668760948572846,
+        "low": 0.522488607725604,
+        "high": 1.0592687722073224,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "PGD R1",
+      "tier": "LiDAR-free",
+      "n": 498,
+      "available": true,
+      "finite": 473,
+      "R2": {
+        "value": 0.6767068273092369,
+        "low": 0.5838287948363894,
+        "high": 0.7745510725847932,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.7538170357583563,
+        "low": 0.5242497636199922,
+        "high": 1.2317256301858008,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "FCOS3D R1",
+      "tier": "LiDAR-free",
+      "n": 498,
+      "available": true,
+      "finite": 478,
+      "R2": {
+        "value": 0.6666666666666666,
+        "low": 0.5656526660708967,
+        "high": 0.7838642388144003,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.9174099153768311,
+        "low": 0.7096538715841864,
+        "high": 1.2828656581064783,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "vggt/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.5803212851405622,
+        "low": 0.4924158776650092,
+        "high": 0.6741655408744933,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.358335857830438,
+        "low": 1.0177652057142967,
+        "high": 2.0605178693709623,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "cut3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.5301204819277109,
+        "low": 0.45476163921299473,
+        "high": 0.6102608306697357,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.706302620528501,
+        "low": 1.153003932750015,
+        "high": 2.9902191975460712,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "mast3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.40562248995983935,
+        "low": 0.259917492161443,
+        "high": 0.5540749581917247,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 3.1870949423645247,
+        "low": 1.609184694596856,
+        "high": 6.3500085149749586,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "monst3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.42168674698795183,
+        "low": 0.33479159067313896,
+        "high": 0.5096110951732052,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 2.879962715294564,
+        "low": 1.940599340747733,
+        "high": 4.358467194511511,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "pi3/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.6044176706827309,
+        "low": 0.4851212938005391,
+        "high": 0.7227742831009195,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.1767946175312547,
+        "low": 0.9318602227683777,
+        "high": 2.2729046179255783,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "unidepth_v2/native fixed offset",
+      "tier": "LiDAR-free",
+      "n": 498,
+      "available": true,
+      "finite": 498,
+      "R2": {
+        "value": 0.6325301204819277,
+        "low": 0.5082878114167525,
+        "high": 0.742575716314264,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 1.0125704818558605,
+        "low": 0.7021280604718233,
+        "high": 1.9019160334985146,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "lidar_oracle/native S2 geometric rule",
+      "tier": "LiDAR",
+      "n": 498,
+      "available": true,
+      "finite": 474,
+      "R2": {
+        "value": 0.7590361445783133,
+        "low": 0.6779150568398342,
+        "high": 0.8480349397590361,
+        "finite_boot": 1000
+      },
+      "median": {
+        "value": 0.5018741094748735,
+        "low": 0.4416032982814725,
+        "high": 0.6063950424261584,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "UniDepth head150",
+      "tier": "LiDAR-free",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.5,
+        "low": 0.2,
+        "high": 1.0,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 2.351245906048857,
+        "low": 0.47725461050594525,
+        "high": 3.688439895884853,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "Metric3D head150 primary",
+      "tier": "LiDAR-free",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.4,
+        "low": 0.0,
+        "high": 1.0,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 2.291089857285793,
+        "low": 0.7054699769006412,
+        "high": 2.8976108473117432,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "Metric3D head700 curve",
+      "tier": "LiDAR-free",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.7,
+        "low": 0.4,
+        "high": 1.0,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 1.861204257315297,
+        "low": 0.48543895956844735,
+        "high": 2.6750161413965503,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "PGD R1",
+      "tier": "LiDAR-free",
+      "n": 10,
+      "available": true,
+      "finite": 9,
+      "R2": {
+        "value": 0.4,
+        "low": 0.0,
+        "high": 0.6666666666666666,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 2.5307677150164016,
+        "low": 1.7132756337704,
+        "high": 5.781035718359756,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "FCOS3D R1",
+      "tier": "LiDAR-free",
+      "n": 10,
+      "available": true,
+      "finite": 9,
+      "R2": {
+        "value": 0.4,
+        "low": 0.0,
+        "high": 0.6666666666666666,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 2.3534871444826138,
+        "low": 1.5116224065043449,
+        "high": 4.544225142891396,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "vggt/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.3,
+        "low": 0.0,
+        "high": 0.4,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 2.3322142245538435,
+        "low": 2.1039385323510684,
+        "high": 5.384508569301874,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "cut3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.5,
+        "low": 0.0,
+        "high": 1.0,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 1.5368294963038067,
+        "low": 0.6414694568314083,
+        "high": 3.172188952867808,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "mast3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.3,
+        "low": 0.0,
+        "high": 0.4,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 4.268653941705445,
+        "low": 3.5728271685221245,
+        "high": 5.094522207734827,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "monst3r/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.1,
+        "low": 0.0,
+        "high": 0.2,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 4.222869410067602,
+        "low": 2.6527339186258914,
+        "high": 6.907288170372953,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "pi3/lidar fixed offset",
+      "tier": "LiDAR",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.5,
+        "low": 0.0,
+        "high": 1.0,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 2.1835973781859512,
+        "low": 0.4095130395350536,
+        "high": 6.756954840445042,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "unidepth_v2/native fixed offset",
+      "tier": "LiDAR-free",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.4,
+        "low": 0.0,
+        "high": 1.0,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 4.4885114375220665,
+        "low": 1.446795510641033,
+        "high": 8.131839170073818,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "lidar_oracle/native S2 geometric rule",
+      "tier": "LiDAR",
+      "n": 10,
+      "available": true,
+      "finite": 10,
+      "R2": {
+        "value": 0.8,
+        "low": 0.0,
+        "high": 1.0,
+        "finite_boot": 977
+      },
+      "median": {
+        "value": 0.43083218033508597,
+        "low": 0.39371658091057316,
+        "high": 8.611394969902157,
+        "finite_boot": 977
+      }
+    }
+  ],
+  "paired": [
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "Metric3D head150 primary",
+      "n": 4056,
+      "delta": {
+        "value": 0.09689349112426035,
+        "low": 0.0755695775680143,
+        "high": 0.11642361558422437,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "Metric3D head700 curve",
+      "n": 4056,
+      "delta": {
+        "value": 0.10724852071005918,
+        "low": 0.08203506455900064,
+        "high": 0.13094985490147223,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "Metric3D head150 primary",
+      "n": 2046,
+      "delta": {
+        "value": 0.10997067448680352,
+        "low": 0.085135079613971,
+        "high": 0.13903050652388138,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "Metric3D head700 curve",
+      "n": 2046,
+      "delta": {
+        "value": 0.12609970674486803,
+        "low": 0.10235807123336989,
+        "high": 0.15478118853414985,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "Metric3D head150 primary",
+      "n": 1213,
+      "delta": {
+        "value": 0.12860676009892827,
+        "low": 0.08413546211645176,
+        "high": 0.17395763823447008,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "Metric3D head700 curve",
+      "n": 1213,
+      "delta": {
+        "value": 0.14262159934047816,
+        "low": 0.09480133490787547,
+        "high": 0.19366456743832836,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "Metric3D head150 primary",
+      "n": 87,
+      "delta": {
+        "value": 0.26436781609195403,
+        "low": 0.17642390289449114,
+        "high": 0.3275932730356133,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "Metric3D head700 curve",
+      "n": 87,
+      "delta": {
+        "value": 0.25287356321839083,
+        "low": 0.17777777777777778,
+        "high": 0.32039146128951956,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "Metric3D head150 primary",
+      "n": 498,
+      "delta": {
+        "value": 0.09236947791164658,
+        "low": 0.04844112123391673,
+        "high": 0.1436034803622021,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "Metric3D head700 curve",
+      "n": 498,
+      "delta": {
+        "value": 0.10040160642570281,
+        "low": 0.01949470105547863,
+        "high": 0.16778657309829464,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "Metric3D head150 primary",
+      "n": 10,
+      "delta": {
+        "value": 0.0,
+        "low": -0.2,
+        "high": 0.3333333333333333,
+        "finite_boot": 977
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "Metric3D head700 curve",
+      "n": 10,
+      "delta": {
+        "value": 0.3,
+        "low": 0.0,
+        "high": 1.0,
+        "finite_boot": 977
+      }
+    }
+  ],
+  "detection": [
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "Metric3D pipeline150",
+      "n": 4056,
+      "AP2": {
+        "value": 0.7230241524927968,
+        "low": 0.6821245350138065,
+        "high": 0.7575250481704572,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.7677514792899408,
+      "predictions": 10297
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "UniDepth pipeline150",
+      "n": 4056,
+      "AP2": {
+        "value": 0.6682977222150052,
+        "low": 0.6284129840626824,
+        "high": 0.7076500516550918,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.7209072978303748,
+      "predictions": 12496
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "PGD",
+      "n": 4056,
+      "AP2": {
+        "value": 0.6957748954354541,
+        "low": 0.6566835342444544,
+        "high": 0.7311148521358465,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.7209072978303748,
+      "predictions": 36179
+    },
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "method": "FCOS3D",
+      "n": 4056,
+      "AP2": {
+        "value": 0.6534847662326743,
+        "low": 0.6135589052799469,
+        "high": 0.6934925147470554,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.6987179487179487,
+      "predictions": 38575
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "Metric3D pipeline150",
+      "n": 2046,
+      "AP2": {
+        "value": 0.6373387536342198,
+        "low": 0.5799094602819587,
+        "high": 0.6968089621212692,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.7331378299120235,
+      "predictions": 2659
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "UniDepth pipeline150",
+      "n": 2046,
+      "AP2": {
+        "value": 0.571209136008861,
+        "low": 0.5086627589757989,
+        "high": 0.6398709800537182,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.6471163245356794,
+      "predictions": 3063
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "PGD",
+      "n": 2046,
+      "AP2": {
+        "value": 0.49736118213107366,
+        "low": 0.4368769645874727,
+        "high": 0.5549190727840845,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.4921798631476051,
+      "predictions": 41296
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "method": "FCOS3D",
+      "n": 2046,
+      "AP2": {
+        "value": 0.4697298040474808,
+        "low": 0.40245617161457126,
+        "high": 0.5319454712709277,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.4389051808406647,
+      "predictions": 29220
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "Metric3D pipeline150",
+      "n": 1213,
+      "AP2": {
+        "value": 0.7192264982044532,
+        "low": 0.6507782804285209,
+        "high": 0.767855574754189,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.7790601813685079,
+      "predictions": 2573
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "UniDepth pipeline150",
+      "n": 1213,
+      "AP2": {
+        "value": 0.6364008370802874,
+        "low": 0.5572247836993974,
+        "high": 0.6957001606783405,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.6966199505358615,
+      "predictions": 3464
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "PGD",
+      "n": 1213,
+      "AP2": {
+        "value": 0.686779180254464,
+        "low": 0.5991232105228635,
+        "high": 0.7546467879962918,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.7122835943940643,
+      "predictions": 9402
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "method": "FCOS3D",
+      "n": 1213,
+      "AP2": {
+        "value": 0.6261792206416091,
+        "low": 0.5398699079089135,
+        "high": 0.6974165754877442,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.6562242374278648,
+      "predictions": 9924
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "Metric3D pipeline150",
+      "n": 87,
+      "AP2": {
+        "value": 0.424883954653839,
+        "low": 0.28190980689821793,
+        "high": 0.5906571017234051,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.5057471264367817,
+      "predictions": 108
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "UniDepth pipeline150",
+      "n": 87,
+      "AP2": {
+        "value": 0.3370381579933295,
+        "low": 0.21204314674820351,
+        "high": 0.48053570920677274,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.40229885057471265,
+      "predictions": 128
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "PGD",
+      "n": 87,
+      "AP2": {
+        "value": 0.18525318444915137,
+        "low": 0.1170485435188413,
+        "high": 0.3046641696466988,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.14942528735632185,
+      "predictions": 3162
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "method": "FCOS3D",
+      "n": 87,
+      "AP2": {
+        "value": 0.16527557733025228,
+        "low": 0.09274461622650286,
+        "high": 0.3294891728717147,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.12643678160919541,
+      "predictions": 2013
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "Metric3D pipeline150",
+      "n": 498,
+      "AP2": {
+        "value": 0.6233815592692783,
+        "low": 0.4869770674844707,
+        "high": 0.7417288859528284,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.6646586345381527,
+      "predictions": 993
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "UniDepth pipeline150",
+      "n": 498,
+      "AP2": {
+        "value": 0.5371959369319051,
+        "low": 0.3986925684341203,
+        "high": 0.6611467864332851,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.5983935742971888,
+      "predictions": 1026
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "PGD",
+      "n": 498,
+      "AP2": {
+        "value": 0.6361482818540489,
+        "low": 0.498648497277939,
+        "high": 0.7608380321292169,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.6686746987951807,
+      "predictions": 4614
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "method": "FCOS3D",
+      "n": 498,
+      "AP2": {
+        "value": 0.5985548122596918,
+        "low": 0.4711438200108823,
+        "high": 0.7308525554831184,
+        "finite_boot": 1000
+      },
+      "R_P07": 0.6526104417670683,
+      "predictions": 4149
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "Metric3D pipeline150",
+      "n": 10,
+      "AP2": {
+        "value": 0.29413580246913584,
+        "low": 0.0,
+        "high": 0.920047673390344,
+        "finite_boot": 977
+      },
+      "R_P07": 0.4,
+      "predictions": 54
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "UniDepth pipeline150",
+      "n": 10,
+      "AP2": {
+        "value": 0.25761316872427986,
+        "low": 0.0,
+        "high": 0.8146687307300335,
+        "finite_boot": 977
+      },
+      "R_P07": 0.4,
+      "predictions": 61
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "PGD",
+      "n": 10,
+      "AP2": {
+        "value": 0.21131687242798353,
+        "low": 0.0,
+        "high": 0.4559012345679014,
+        "finite_boot": 977
+      },
+      "R_P07": 0.4,
+      "predictions": 1506
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "method": "FCOS3D",
+      "n": 10,
+      "AP2": {
+        "value": 0.08393556157783799,
+        "low": 0.0,
+        "high": 0.4588624338624339,
+        "finite_boot": 977
+      },
+      "R_P07": 0.1,
+      "predictions": 745
+    }
+  ],
+  "missing_masks": [
+    {
+      "condition": "day_clear",
+      "label": "car",
+      "n": 4056,
+      "count": 138,
+      "share": {
+        "value": 0.034023668639053255,
+        "low": 0.022220052083333334,
+        "high": 0.047970229453409875,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "label": "pedestrian",
+      "n": 2046,
+      "count": 262,
+      "share": {
+        "value": 0.12805474095796676,
+        "low": 0.09946150316285883,
+        "high": 0.16472588928447648,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "car",
+      "n": 1213,
+      "count": 40,
+      "share": {
+        "value": 0.03297609233305853,
+        "low": 0.017417717394029027,
+        "high": 0.0542576702626944,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "label": "pedestrian",
+      "n": 87,
+      "count": 26,
+      "share": {
+        "value": 0.2988505747126437,
+        "low": 0.17472508420844066,
+        "high": 0.405956914372756,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "car",
+      "n": 498,
+      "count": 60,
+      "share": {
+        "value": 0.12048192771084337,
+        "low": 0.05166100690566812,
+        "high": 0.20768619970588942,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "label": "pedestrian",
+      "n": 10,
+      "count": 2,
+      "share": {
+        "value": 0.2,
+        "low": 0.0,
+        "high": 1.0,
+        "finite_boot": 977
+      }
+    }
+  ],
+  "availability": [
+    {
+      "method": "vggt/lidar fixed offset",
+      "cached_clips": 2887,
+      "total_clips": 2887,
+      "status": "complete cached clip support; missing object estimates count as misses"
+    },
+    {
+      "method": "cut3r/lidar fixed offset",
+      "cached_clips": 2887,
+      "total_clips": 2887,
+      "status": "complete cached clip support; missing object estimates count as misses"
+    },
+    {
+      "method": "mast3r/lidar fixed offset",
+      "cached_clips": 2887,
+      "total_clips": 2887,
+      "status": "complete cached clip support; missing object estimates count as misses"
+    },
+    {
+      "method": "monst3r/lidar fixed offset",
+      "cached_clips": 2887,
+      "total_clips": 2887,
+      "status": "complete cached clip support; missing object estimates count as misses"
+    },
+    {
+      "method": "pi3/lidar fixed offset",
+      "cached_clips": 2887,
+      "total_clips": 2887,
+      "status": "complete cached clip support; missing object estimates count as misses"
+    },
+    {
+      "method": "unidepth_v2/native fixed offset",
+      "cached_clips": 2887,
+      "total_clips": 2887,
+      "status": "complete cached clip support; missing object estimates count as misses"
+    },
+    {
+      "method": "lidar_oracle/native S2 geometric rule",
+      "cached_clips": 2887,
+      "total_clips": 2887,
+      "status": "complete cached clip support; missing object estimates count as misses"
+    }
+  ],
+  "choice": {
+    "threshold": "015",
+    "M_radius": 0,
+    "H_radius": 0
+  },
+  "_release_context": "Historical experiment record. Current front-camera detector headlines use Q_front_reference nms_front; raw/native comparisons remain historical."
+}

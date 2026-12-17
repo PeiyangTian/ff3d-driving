@@ -1,0 +1,125 @@
+
+
+\section{Implementation details}\label{app:implementation}
+
+\paragraph{Geometry and surface point.}
+The camera frame has its $x$ axis to the right, its $y$ axis downwards and its $z$ axis forward, and all depth maps are $z$-depth in metres.
+Every depth model receives the image at its own input resolution, and its output is mapped back to the original image, so that the calibrated intrinsics can be used for unprojection.
+Unprojected points are transformed to the vehicle frame at the time stamp of the camera image.
+Before the surface point is computed, the mask is eroded by 5 pixels; when fewer than 30 pixels would remain, the mask is used as it is.
+The outlier rule keeps the pixels whose depth differs from the median depth $d_{\mathrm{med}}$ of the mask by at most $3\sigma$, with $\sigma = \max(1.4826\,\mathrm{MAD},\; 0.01\,d_{\mathrm{med}})$.
+An object without a mask, or without valid depth inside its mask, receives no estimate and counts as a miss in R@2, and the median centre error is taken over the objects that do receive an estimate.
+
+\paragraph{Multi-frame models.}
+The multi-frame models receive eight consecutive frames of the 12\,Hz stream of the front camera, which end at the reference frame and span 0.58\,s; the experiment of \cref{fig:temporal} spreads the eight frames over longer spans.
+MASt3R and MonST3R are pairwise models.
+We pair the reference frame with each of the seven context frames and take, at every pixel, the median of the seven depth predictions for the reference view, so that all context frames contribute without the global alignment of these methods, which is an optimization.
+The other models take the eight frames as one input sequence, and we read their depth for the reference frame.
+
+\paragraph{Lifting head.}
+The two regressors $f_r$ and $f_\theta$ are histogram-based gradient-boosted trees with an absolute-error loss, a learning rate of 0.05, at least 40 samples per leaf and an L2 penalty of 1.0, trained without early stopping.
+The number of boosting rounds (100 or 300) and the maximum number of leaves (7 or 15) are chosen by cross-validation with folds grouped by scene.
+One pair of regressors serves both classes, with the class as an input feature.
+The feature vector has about seventy entries.
+They describe the anchor (range, bearing and median depth), the mask in angular units (the position of its edges, its width and height, the area, fill ratio and aspect ratio of its bounding box, contact with each image border, and the number of neighbouring masks), and the metric width and height implied by the mask and its depth.
+The depth enters in two ways: as quantiles relative to the median, for the whole mask and for its inner core, and through a ring of 3 to 15 pixels around the mask, which is described by its depth quantiles and by the shares of its pixels that lie clearly behind or in front of the object and thus indicate background and occluders.
+The remaining features are the range at which the viewing ray through the lowest row of the mask meets the ground plane, given the calibrated height of the camera, the speed of the vehicle, and the centres proposed by several training-free geometric rules, for example an L-shape fit to the surface points, each expressed relative to the anchor.
+Two variants use reduced feature sets.
+The camera-only head of the transfer experiments keeps only the class, the anchor, the angular and metric extent of the mask and the depth quantiles inside the mask, which do not depend on the vehicle or on the mounting of the camera, and the head fitted on 700 scenes omits the group of training-free centre estimates.
+At 150 scenes a head with this reduced set reaches the same car recall as the full head (81.1\%), so the comparison between the two training budgets in the main text is not affected by the difference.
+
+\paragraph{Confidence head.}
+The confidence head is a gradient-boosted classifier with the same tree settings.
+Its inputs are the features of the lifting head, the score of the 2D detector, the corrected position together with the correction that the lifting head applied, the geometry of the proposal box and its mask, and the number of masks in the image.
+Its training labels are obtained by cross-fitting.
+The training scenes are split into five folds, a lifting head fitted on four folds predicts the centres in the fifth, and each prediction is labelled as a true or a false positive under the greedy 2\,m matching rule of the evaluation; predictions that match an object outside the evaluated set are left out.
+On held-out training folds, ranking by the predicted probability gave a higher AP than ranking by the 2D score or by the product of the two, and suppressing estimates that lie close to a higher-ranked estimate gave no gain.
+The pipeline therefore ranks by the probability alone and suppresses nothing.
+
+\paragraph{2D stage.}
+Grounding DINO is prompted with ten class names of nuScenes (car, truck, bus, trailer, construction vehicle, pedestrian, motorcycle, bicycle, traffic cone and barrier), which gives trucks, buses and other objects a label of their own.
+It is applied to the full image and to two overlapping zoomed views, in which distant objects appear larger.
+Each box takes the class with the highest mean token score.
+A box is kept when this text score is at least 0.10 for cars or 0.25 for pedestrians, duplicates are removed by non-maximum suppression per class at an overlap of 0.5, and the remaining boxes are thresholded at a box score of 0.15.
+This last threshold was selected on out-of-fold predictions for the 700 training scenes and is used unchanged for all heads and depth models.
+SAM~2.1 converts each remaining box into a mask.
+
+\input{v6/tables/ap}
+
+\paragraph{Detector references.}
+PGD and FCOS3D are run on the same 2,887 frames with the public ResNet-101 checkpoints of the MMDetection3D model zoo \cite{mmdet3d}, which were trained on the nuScenes training set.
+For the comparison with one estimate per object, each oracle mask selects the highest-scoring output of its class whose 3D centre projects into the mask.
+The rule does not use the true position of the object, and one output may be selected by two masks.
+This comparison uses the raw outputs of the detectors for the front camera. For the end-to-end comparison we add the duplicate suppression of the standard nuScenes evaluation of MMDetection3D, a rotated non-maximum suppression in bird's-eye view within each class (overlap threshold 0.05, score threshold 0.01, at most 500 boxes). That evaluation applies it to the boxes of the six cameras of a frame, and we apply it to the boxes of the front camera. The remaining boxes are scored like the estimates of our pipeline, with the same matching rule, class ranges and set of evaluated objects. Sparse4Dv3 is evaluated with its public ResNet-50 checkpoint. On the six-camera benchmark the three checkpoints reproduce their published scores, and our pipeline is submitted with a fixed box size per class, so that only the average precision, which depends on the centres alone, is meaningful. For the second six-camera run the two heads are fitted with the unchanged recipe on the 36,192 images that the six cameras record at the keyframes of the 150 training scenes. The radius of the cross-camera merging is chosen among 0, 0.5, 1 and 2\,m by the mean AP@2m of the two classes on out-of-fold estimates for these scenes. The choice, 2\,m, raises the car AP there from 55.2 to 59.0 and the pedestrian AP from 50.1 to 53.2, so on the training scenes the merging accounts for a gain of three to four points.
+
+\paragraph{Evaluation.}
+The evaluated objects are the annotated cars within 50\,m and pedestrians within 40\,m whose box centre projects into the image and which have at least one LiDAR or radar return; no threshold on the visibility level of the annotation is applied.
+Bootstrap intervals resample whole scenes with replacement 1,000 times and report the 2.5th and 97.5th percentiles, and for a difference between two methods the same resampled scenes are used for both.
+For the weather groups the scenes are resampled within each group.
+On KITTI we use the object benchmark with 3,712 training and 3,769 validation images, measure the centre error in the horizontal plane of the camera, include all occlusion and truncation levels, and resample raw drives.
+These numbers are therefore not comparable with the official KITTI detection AP.
+
+\section{Additional results}\label{app:results}
+
+\paragraph{Other matching distances.}
+\Cref{tab:additional-ap} gives the end-to-end AP at the four matching distances of the nuScenes benchmark.
+For cars PGD is ahead of the pipeline with heads fitted on 150 scenes at every distance, clearly at 0.5\,m and 4\,m (paired differences of 3.4 and 2.2 points) and not clearly at 1\,m and 2\,m. For pedestrians the pipeline is clearly ahead at 0.5, 1 and 2\,m and level at 4\,m. Taking the detector boxes from the official six-camera result files instead, and keeping those whose centre projects into the front image, gives a similar picture, with an AP@2m of 71.9 for cars and 57.2 for pedestrians for PGD.
+
+
+
+\paragraph{Error distribution.}
+\Cref{fig:cdf} extends the recall of \cref{tab:main} to every tolerance between 0 and 5\,m.
+The lead of the Metric3D~v2 head over PGD is not tied to the tolerance of 2\,m. For pedestrians it is 11.1 points at 0.5\,m (paired interval [8.2, 13.8]) and 8.6 points at 5\,m ([6.6, 10.8]). For cars it grows from 2.5 points at 0.5\,m ([0.3, 4.8]) to 10.3 points at 2\,m and stays near ten points up to 5\,m; only below 0.3\,m does PGD locate slightly more cars.
+Further down, the order does depend on the tolerance. Pi3, for example, locates fewer cars than the two detectors at 2\,m but more from about 3.6\,m on, where the curves of the detectors flatten because some objects have no detector output inside their mask.
+The LiDAR reference has a different profile. For pedestrians its curve rises steeply and reaches 67.8\% at 0.5\,m, and the Metric3D~v2 head catches up with it only at about 2\,m. For cars its curve rises late, because the figure shows the reference with the class offset, which is a crude rule for cars. With the lifting head, LiDAR locates 44.1\% of the cars within 0.5\,m and 60.5\% within 1\,m, against 37.7\% and 61.2\% for the camera. The camera thus matches LiDAR from a tolerance of about 1\,m for cars and 2\,m for pedestrians, and at smaller tolerances LiDAR locates more objects of both classes.
+
+\input{v6/floats/cdf}
+
+\paragraph{Scale without LiDAR.}
+\Cref{tab:scale-controls} compares the LiDAR-fitted scale of the multi-frame models with a scale that needs no LiDAR.
+The LiDAR-free scale is computed separately for each reference frame by fusing four cues in log space: the distance travelled according to wheel odometry, the height of the camera above the ground plane, the depth predicted by the single-image model UniDepth~V2, and the typical size of the object classes. The weights of the cues were fitted on training scenes.
+Recall changes by less than two points for every model and class, so the low recall of these models is not a consequence of the way in which the scale is obtained.
+
+\input{v6/tables/scale_controls}
+
+\paragraph{Transfer.}
+\Cref{tab:transfer} lists the transfer experiments of \cref{sec:conditions}.
+Within nuScenes, a head fitted on the front camera loses little on the rear and front-left cameras in comparison with a head fitted on these cameras.
+On KITTI the nuScenes head is far better than the uncorrected surface point (73.7\% against 38.0\% for cars), but for cars it stays below both the fitted offset carried over from nuScenes and the head fitted on KITTI.
+
+\input{v6/tables/transfer}
+
+\paragraph{Fine-tuning variants.}
+\Cref{tab:adaptation} summarizes the fine-tuning experiments of \cref{sec:finetune}.
+The first recipe trains low-rank adapters and the decoder with the loss of Eq.~3.
+The other rows are corrected recipes. \emph{Adapters only} freezes the decoder. \emph{Structure term} trains the adapters and the decoder as in the first recipe and adds a loss that keeps the multi-scale gradients of the log depth close to those of the frozen model. \emph{Structure term + box-rendered depth} adds to this, as a second source of supervision, the depth of the nearest surfaces of the annotated 3D boxes, together with a consistency filter between LiDAR returns and boxes. \emph{Structure term + augmentation} adds random scaling, cropping and flipping instead, which moves the scan rows of the LiDAR across the image during training. \emph{Augmentation only} applies this augmentation without the structure term.
+All corrected recipes have nearly the same error on the original and on the shifted crop, unlike the first recipe, and none of them improves car recall clearly over the frozen model.
+For the first recipe the two heads were compared with a slightly different matching procedure, in which each estimate may be matched to any annotated centre that is still unmatched, as in the end-to-end evaluation, and not only to the object whose box prompted its mask. Under this procedure the head on the fine-tuned depth locates 65.7\% of the cars and the head on the frozen depth 76.5\%. The table follows the procedure of \cref{tab:main} and therefore gives no recall for the first recipe.
+
+\input{v6/tables/adaptation}
+
+\paragraph{Training data of the released models.}
+\Cref{tab:training-data} lists the training data that the authors of the fourteen checkpoints declare.
+None of them declares nuScenes as training data, with the reservations noted in the table, so we treat the results on nuScenes as zero-shot.
+Several multi-frame models were trained with driving data such as Waymo, which is why exposure to driving scenes cannot by itself explain the difference between the multi-frame and the single-image models.
+The single-image models that do best, Metric3D~v2, UniK3D and UniDepth~V2, each list several large driving datasets, a plausible reason for their accuracy on the road that we cannot separate from the other differences between the models.
+
+\input{v6/tables/training_data}
+
+\paragraph{Objects with enough LiDAR returns.}
+The LiDAR reference of \cref{tab:main} fails mainly on objects with few returns.
+When the comparison is restricted to the objects with at least five returns inside the mask (4,538 cars and 1,461 pedestrians), LiDAR with the lifting head locates 78.2\% of the cars and 87.3\% of the pedestrians, against 79.8\% and 81.5\% for the UniDepth~V2 head on the same objects.
+The difference is clear for pedestrians (5.8 points, interval [3.3, 8.3]) and not for cars ($-1.7$ points, [$-4.0$, 0.6]). This comparison was run with the UniDepth~V2 head only.
+
+\FloatBarrier
+
+\section{External code, models and data}\label{app:assets}
+
+\Cref{tab:assets} lists the external code, model weights and datasets that we used, with their sources.
+All models were used with their released weights; the only weights trained in this project are those of the two heads and of the fine-tuning experiments of \cref{sec:finetune}.
+Our code is available at \mbox{\url{https://github.com/PeiyangTian/ff3d-driving}}.
+It contains the scripts for every experiment of this report and the result tables from which the numbers above are taken.
+Depth inference with UniDepth~V2 takes 0.062\,s per image; we did not measure the running time of the complete pipeline.
+
+
+\input{v6/tables/assets}

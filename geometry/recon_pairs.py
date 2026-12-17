@@ -25,7 +25,7 @@ import numpy as np
 import torch
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "datasets"))
-from nuscenes_io import OUT, ROOT, frame, load_clips  # noqa: E402
+from nuscenes_io import OUT, ROOT, clip_image_paths, load_clips  # noqa: E402
 
 MODEL = sys.argv[1] if len(sys.argv) > 1 else ""
 assert MODEL in ("mast3r", "monst3r"), __doc__
@@ -72,8 +72,7 @@ if __name__ == "__main__":
         if os.path.exists(path):
             continue
         tokens, ref = clip["sample_data_tokens"], clip["ref_index"]
-        frames = [frame(t) for t in tokens]
-        views = load_images([f["path"] for f in frames], size=512, verbose=False)
+        views = load_images(clip_image_paths(clip), size=512, verbose=False)
         others = [i for i in range(len(tokens)) if i != ref]
         pairs = [(views[ref], views[i]) for i in others]
         torch.cuda.reset_peak_memory_stats()

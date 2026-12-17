@@ -1,0 +1,38 @@
+\begin{table}[tbp]\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Localization with oracle masks on the nuScenes validation set (5,767 cars and 2,143 pedestrians). R@2 is
+the share of objects whose estimated centre lies within 2\,m of the annotated centre, with 95\% scene-bootstrap
+intervals in brackets; the median centre error is taken over the objects that receive an estimate. Every method
+gives at most one estimate per object. The lifting heads are fitted on 150 training scenes unless stated otherwise, and
+the configuration used for the headline results is in bold. In group~(d) each detector contributes its
+highest-scoring output whose projected centre falls inside the mask.}
+\label{tab:main}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Method & Car R@2 (\%) & Pedestrian R@2 (\%) & Median error, cars / ped. (m) \\
+\midrule
+\midrule\multicolumn{4}{l}{\textit{(a) Multi-frame depth, LiDAR-fitted scale and class offset}} \\
+VGGT~\cite{vggt} & \csname value2861\endcsname & \csname value2862\endcsname & \csname value2863\endcsname{} / \csname value2864\endcsname \\
+CUT3R~\cite{cut3r} & \csname value2865\endcsname & \csname value2866\endcsname & \csname value2867\endcsname{} / \csname value2868\endcsname \\
+MASt3R (pairs)~\cite{mast3r} & \csname value2869\endcsname & \csname value2870\endcsname & \csname value2871\endcsname{} / \csname value2872\endcsname \\
+MonST3R (pairs)~\cite{monst3r} & \csname value2873\endcsname & \csname value2874\endcsname & \csname value2875\endcsname{} / \csname value2876\endcsname \\
+Pi3~\cite{pi3} & \csname value2877\endcsname & \csname value2878\endcsname & \csname value2879\endcsname{} / \csname value2880\endcsname \\
+VGGT-$\Omega$~\cite{vggt_omega} & \csname value2881\endcsname & \csname value2882\endcsname & \csname value2883\endcsname{} / \csname value2884\endcsname \\
+MapAnything~\cite{mapanything} & \csname value2885\endcsname & \csname value2886\endcsname & \csname value2887\endcsname{} / \csname value2888\endcsname \\
+\midrule\multicolumn{4}{l}{\textit{(b) Single-image metric depth, native scale and class offset}} \\
+UniDepth V2~\cite{unidepthv2} & \csname value2889\endcsname & \csname value2890\endcsname & \csname value2891\endcsname{} / \csname value2892\endcsname \\
+Metric3D v2~\cite{metric3dv2} & \csname value2893\endcsname & \csname value2894\endcsname & \csname value2895\endcsname{} / \csname value2896\endcsname \\
+\midrule\multicolumn{4}{l}{\textit{(c) Frozen metric depth and lifting head}} \\
+\textbf{Metric3D v2~\cite{metric3dv2}} & \textbf{\csname value2897\endcsname} & \textbf{\csname value2898\endcsname} & \textbf{\csname value2899\endcsname{} / \csname value2900\endcsname} \\
+Metric3D v2, \curveScenesHigh{} scenes & \csname ntOracleLargeCar\endcsname & \csname ntOracleLargePed\endcsname & \csname value2620\endcsname{} / \csname value2621\endcsname \\
+UniK3D~\cite{unik3d} & \csname value2901\endcsname & \csname value2902\endcsname & \csname value2903\endcsname{} / \csname value2904\endcsname \\
+UniDepth V2~\cite{unidepthv2} & \csname value2905\endcsname & \csname value2906\endcsname & \csname value2907\endcsname{} / \csname value2908\endcsname \\
+Depth Anything 3 Metric~\cite{depthanything3} & \csname value2909\endcsname & \csname value2910\endcsname & \csname value2911\endcsname{} / \csname value2912\endcsname \\
+MoGe-2~\cite{moge2} & \csname value2913\endcsname & \csname value2914\endcsname & \csname value2915\endcsname{} / \csname value2916\endcsname \\
+Depth Anything V2 Metric~\cite{depthanything2} & \csname value2917\endcsname & \csname value2918\endcsname & \csname value2919\endcsname{} / \csname value2920\endcsname \\
+Depth Pro~\cite{depthpro} & \csname value2921\endcsname & \csname value2922\endcsname & \csname value2923\endcsname{} / \csname value2924\endcsname \\
+\midrule\multicolumn{4}{l}{\textit{(d) Sensor and trained-detector references}} \\
+LiDAR in mask, class offset & \csname value2925\endcsname & \csname value2926\endcsname & \csname value2927\endcsname{} / \csname value2928\endcsname \\
+LiDAR in mask, lifting head & \csname value1675\endcsname & \csname value1676\endcsname & \csname value1677\endcsname{} / \csname value1678\endcsname \\
+PGD~\cite{pgd} & \csname value2929\endcsname & \csname value2930\endcsname & \csname value2931\endcsname{} / \csname value2932\endcsname \\
+FCOS3D~\cite{fcos3d} & \csname value2933\endcsname & \csname value2934\endcsname & \csname value2935\endcsname{} / \csname value2936\endcsname \\
+\bottomrule\end{tabular}
+\end{table}

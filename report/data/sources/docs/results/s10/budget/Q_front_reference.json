@@ -1,0 +1,2432 @@
+{
+  "cause": "Native CAM_FRONT outputs already received the released model's per-image post-NMS test path (PGD score floor0.01,FCOS3D0.05,max200/image), and geometry/det3d.py only converted their gravity centres without invoking the nuScenes camera formatter. The official six-camera files additionally received the formatter's class-range filtering and stricter class-wise rotated BEV NMS; nms_front applies that exact installed second NMS to CAM_FRONT alone, retaining original coordinates and testing its effect separately from six-camera inputs/serialization.",
+  "installed_postprocessing": {
+    "formatter": "NuScenesMetric._format_camera_bbox",
+    "function": "mmdet3d.models.layers.box3d_multiclass_nms",
+    "nms_bev": "installed nms_bev -> mmcv.ops.nms_rotated, CPU tensors",
+    "config": {
+      "use_rotate_nms": true,
+      "nms_across_levels": false,
+      "nms_pre": 4096,
+      "nms_thr": 0.05,
+      "score_thr": 0.01,
+      "min_bbox_size": 0,
+      "max_per_frame": 500
+    },
+    "native_test_cfg": {
+      "pgd": {
+        "use_rotate_nms": true,
+        "nms_across_levels": false,
+        "nms_pre": 1000,
+        "nms_thr": 0.8,
+        "score_thr": 0.01,
+        "min_bbox_size": 0,
+        "max_per_img": 200
+      },
+      "fcos3d": {
+        "use_rotate_nms": true,
+        "nms_across_levels": false,
+        "nms_pre": 1000,
+        "nms_thr": 0.8,
+        "score_thr": 0.05,
+        "min_bbox_size": 0,
+        "max_per_img": 200
+      }
+    },
+    "versions": {
+      "mmdet3d": "1.4.0",
+      "mmcv": "2.2.0",
+      "torch": "2.5.1+cu124"
+    },
+    "CPU_control": "same-class duplicate removed, other-class overlap retained",
+    "range_filter": "standard class ranges before NMS, camera-time ego gravity centres",
+    "coordinates": "retain exact original native objects by selected index; no pose/box conversion changes"
+  },
+  "metrics": {
+    "pgd/raw": {
+      "car": {
+        "method": "pgd/raw",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.18757352006120942,
+            "low": 0.1590399579227585,
+            "high": 0.21779358061788712,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.4552206637791853,
+            "low": 0.41543120981742204,
+            "high": 0.49192720012591434,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.6875128317651612,
+            "low": 0.6551231416465464,
+            "high": 0.7194146588895908,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7157967747529045,
+            "low": 0.6783934206649067,
+            "high": 0.7497634027468946,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.8089483905428956,
+            "low": 0.786796645139193,
+            "high": 0.8310252750397874,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "pgd/raw",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.05874520482756011,
+            "low": 0.036322287366922675,
+            "high": 0.08429583172012647,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.24383214163209724,
+            "low": 0.19555123359154722,
+            "high": 0.2938915890274431,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.48276414730943984,
+            "low": 0.4245912889942452,
+            "high": 0.5340602583109739,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.4769015398973402,
+            "low": 0.4022373293520921,
+            "high": 0.5355726441158475,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.6155126716598616,
+            "low": 0.5701321025731374,
+            "high": 0.655593474006109,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "pgd/nms_front": {
+      "car": {
+        "method": "pgd/nms_front",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.169220752545139,
+            "low": 0.14282311171580842,
+            "high": 0.1982709910812265,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.449749342090771,
+            "low": 0.4103578795420946,
+            "high": 0.48541534660571745,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.7267984413753467,
+            "low": 0.6950617071195119,
+            "high": 0.756444456468828,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7913993410785504,
+            "low": 0.761915072757651,
+            "high": 0.8172816147838992,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.870538675313545,
+            "low": 0.848707938304163,
+            "high": 0.8912439217865457,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "pgd/nms_front",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.07919694184299833,
+            "low": 0.051624284317119684,
+            "high": 0.11063101993249101,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.31000660511858585,
+            "low": 0.2577889412993903,
+            "high": 0.3640932543794531,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.5770941582488144,
+            "low": 0.5191544250462679,
+            "high": 0.6259910850679392,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.6285580961269249,
+            "low": 0.5595720699897142,
+            "high": 0.6781213265705951,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7484548270577812,
+            "low": 0.7013505092226641,
+            "high": 0.7885609034131642,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "pgd/official": {
+      "car": {
+        "method": "pgd/official",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.14400034159571146,
+            "low": 0.11714028960335543,
+            "high": 0.1696817899075159,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.4229831910539635,
+            "low": 0.38550005370681917,
+            "high": 0.461245717251504,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.7188452378460606,
+            "low": 0.6858152820703524,
+            "high": 0.7491052669019044,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7842899254378359,
+            "low": 0.7528611355464646,
+            "high": 0.8116234639417724,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.8683103240612515,
+            "low": 0.847563533878854,
+            "high": 0.8885980467922158,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "pgd/official",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.09066236660507564,
+            "low": 0.06191607364976902,
+            "high": 0.12457961340023171,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.3116754143687434,
+            "low": 0.2562556756237569,
+            "high": 0.3655761401000633,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.5717119460369179,
+            "low": 0.5185113123246599,
+            "high": 0.6208012103203194,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.6094260382641157,
+            "low": 0.5284121701410658,
+            "high": 0.6683532658693653,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7373385560719016,
+            "low": 0.695113199145641,
+            "high": 0.7740980348323739,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "fcos3d/raw": {
+      "car": {
+        "method": "fcos3d/raw",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.12582032845407076,
+            "low": 0.10596105967899588,
+            "high": 0.14791410861119497,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.3616122056232125,
+            "low": 0.3283545198838524,
+            "high": 0.39522024271924183,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.6422890950060953,
+            "low": 0.6061869032779185,
+            "high": 0.6766484380524053,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.6863187099011617,
+            "low": 0.6488357737818348,
+            "high": 0.7184998856791059,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7813521093590667,
+            "low": 0.7558277993047884,
+            "high": 0.806009923969354,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "fcos3d/raw",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.06111434945512066,
+            "low": 0.042278533954120776,
+            "high": 0.08515707368949509,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.22770823826086536,
+            "low": 0.17960277312709627,
+            "high": 0.2792883310038297,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.45429347107842294,
+            "low": 0.3916866531729529,
+            "high": 0.5148642598783725,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.4251049930004666,
+            "low": 0.3540298279277323,
+            "high": 0.4889652211749219,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.6121841439561501,
+            "low": 0.5631844245961544,
+            "high": 0.6609726260143559,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "fcos3d/nms_front": {
+      "car": {
+        "method": "fcos3d/nms_front",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.10397138598249553,
+            "low": 0.08605496999735661,
+            "high": 0.12372413293920312,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.3466456101673622,
+            "low": 0.3145797382310555,
+            "high": 0.3792071287945211,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.6816209397133307,
+            "low": 0.6459889485944115,
+            "high": 0.7131949141728116,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7598404716490377,
+            "low": 0.7267143041427097,
+            "high": 0.7894415520699181,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.8532325899632648,
+            "low": 0.8313463152342998,
+            "high": 0.8754079761255177,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "fcos3d/nms_front",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.08910015927103981,
+            "low": 0.06690105700133726,
+            "high": 0.11649229121740494,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.28099544774743085,
+            "low": 0.2292830061997002,
+            "high": 0.3376447311214725,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.5424169426105109,
+            "low": 0.47588823067225755,
+            "high": 0.601060646883265,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.5832944470368642,
+            "low": 0.48324160778264114,
+            "high": 0.6380594464761566,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7354836008258819,
+            "low": 0.6868125417437584,
+            "high": 0.7788443233369765,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "fcos3d/official": {
+      "car": {
+        "method": "fcos3d/official",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.08639906509289023,
+            "low": 0.06898874532352607,
+            "high": 0.10734848432540703,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.3319751617630043,
+            "low": 0.2993909604069022,
+            "high": 0.3666073295768949,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.6619532015998683,
+            "low": 0.6278399529551033,
+            "high": 0.6947606637837017,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.746488642275013,
+            "low": 0.7154946675071253,
+            "high": 0.7768753109068499,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.8525450807078551,
+            "low": 0.8313523220148521,
+            "high": 0.8754378871068261,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "fcos3d/official",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.08527053712489606,
+            "low": 0.062103250588377,
+            "high": 0.11294872222588778,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.2892055732676947,
+            "low": 0.2402916202370911,
+            "high": 0.3413859985756373,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.5401521301454061,
+            "low": 0.4779180456546543,
+            "high": 0.5957317889693421,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.5730284647690154,
+            "low": 0.4445560737214021,
+            "high": 0.6379643021120294,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7219021866952918,
+            "low": 0.6759043352505985,
+            "high": 0.7642906041232044,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "sparse4dv3/official": {
+      "car": {
+        "method": "sparse4dv3/official",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.2190774809314525,
+            "low": 0.17786780958320345,
+            "high": 0.2635341698911245,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.5233537506941403,
+            "low": 0.48185132120775465,
+            "high": 0.5636443438706686,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.762718404185372,
+            "low": 0.7309948432921304,
+            "high": 0.7902112818310986,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7726720998786197,
+            "low": 0.7408924794359577,
+            "high": 0.8002859249803718,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.8547081773786527,
+            "low": 0.8318096206125001,
+            "high": 0.874908656616058,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "sparse4dv3/official",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.13354211653100992,
+            "low": 0.08674879780707344,
+            "high": 0.20134920174805335,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.3677341004756379,
+            "low": 0.29956441816901214,
+            "high": 0.43825923693399943,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.6090792208195309,
+            "low": 0.5511664985272468,
+            "high": 0.6698759502287518,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.6070928604759682,
+            "low": 0.5499847027972028,
+            "high": 0.6680552790609385,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7415766700282209,
+            "low": 0.6908029656963887,
+            "high": 0.7873528316808811,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "Metric3D/150": {
+      "car": {
+        "method": "Metric3D/150",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.13538353742626796,
+            "low": 0.10742549857023367,
+            "high": 0.16706187688934485,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.4167163878855065,
+            "low": 0.3752896634903257,
+            "high": 0.4571008134993067,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.7129347283162384,
+            "low": 0.6818645125149823,
+            "high": 0.7419123122105709,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7614010750823652,
+            "low": 0.7305667171254756,
+            "high": 0.7902009016246139,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.8486165746688691,
+            "low": 0.8247951599092139,
+            "high": 0.8728330828761399,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "Metric3D/150",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.12236386320403932,
+            "low": 0.08125313762247928,
+            "high": 0.16213632791051574,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.3652180255462013,
+            "low": 0.30560800900998597,
+            "high": 0.4287116689148897,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.6318700871923171,
+            "low": 0.5702111341969219,
+            "high": 0.6856843279741186,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7204853009799347,
+            "low": 0.6570262141583737,
+            "high": 0.767598960787136,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7435800687927709,
+            "low": 0.692795564711721,
+            "high": 0.7894886407940575,
+            "finite_boot": 1000
+          }
+        }
+      }
+    },
+    "Metric3D/700": {
+      "car": {
+        "method": "Metric3D/700",
+        "label": "car",
+        "n": 5767,
+        "AP": {
+          "0.5": {
+            "value": 0.14858670103112118,
+            "low": 0.11706299835166016,
+            "high": 0.18332085932246556,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.44682398001664825,
+            "low": 0.4036816297698933,
+            "high": 0.48873424711725355,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.728746464567782,
+            "low": 0.6972156096508063,
+            "high": 0.7592102781105738,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7773539101786024,
+            "low": 0.7461428931731003,
+            "high": 0.8058044917868911,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.859440883385885,
+            "low": 0.8349089770493793,
+            "high": 0.8844960681733137,
+            "finite_boot": 1000
+          }
+        }
+      },
+      "pedestrian": {
+        "method": "Metric3D/700",
+        "label": "pedestrian",
+        "n": 2143,
+        "AP": {
+          "0.5": {
+            "value": 0.12897326392025293,
+            "low": 0.08718520812847878,
+            "high": 0.17398744457766016,
+            "finite_boot": 1000
+          },
+          "1.0": {
+            "value": 0.38436932662980877,
+            "low": 0.3284536775646697,
+            "high": 0.4448551174196374,
+            "finite_boot": 1000
+          },
+          "2.0": {
+            "value": 0.63504742657728,
+            "low": 0.5766773091512212,
+            "high": 0.6936858402538616,
+            "finite_boot": 1000
+          },
+          "R_P07": {
+            "value": 0.7195520298646757,
+            "low": 0.6634196346870864,
+            "high": 0.7668524157950386,
+            "finite_boot": 1000
+          },
+          "4.0": {
+            "value": 0.7517274753165468,
+            "low": 0.7010004076247378,
+            "high": 0.7974440539616372,
+            "finite_boot": 1000
+          }
+        }
+      }
+    }
+  },
+  "paired": [
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.052189982634941456,
+        "low": -0.0785101265045115,
+        "high": -0.025074432028400852,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.038504275893678774,
+        "low": -0.07401540709345765,
+        "high": -0.00551565626206313,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.025421896551077183,
+        "low": 0.002210032313622096,
+        "high": 0.04954318897143331,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.039668184125973505,
+        "low": 0.026097226297324548,
+        "high": 0.05604184410158703,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.0636186583764792,
+        "low": 0.03351098662737034,
+        "high": 0.09150747686495098,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.12138588391410407,
+        "low": 0.07778996995700982,
+        "high": 0.162958682938267,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.14910593988287724,
+        "low": 0.10245372693997924,
+        "high": 0.19377081503842603,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.12806739713290938,
+        "low": 0.09018960442989338,
+        "high": 0.16432862268169265,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.03383721511887103,
+        "low": -0.059492790935257375,
+        "high": -0.005921076038490006,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.033032954205264475,
+        "low": -0.07085865568831996,
+        "high": 0.0015360224754757915,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": -0.013863713059108274,
+        "low": -0.04169164593712313,
+        "high": 0.012814056052917562,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.021922100644675924,
+        "low": -0.03810714543407625,
+        "high": -0.005300318834307586,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.043166921361040986,
+        "low": 0.014956364437176827,
+        "high": 0.06938469011013744,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.055211420427615454,
+        "low": 0.009219626029006918,
+        "high": 0.10282791339498198,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.054775928943502694,
+        "low": 0.01054743540548146,
+        "high": 0.09838221998972987,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.0048747582650102705,
+        "low": -0.03187279872275723,
+        "high": 0.022008773277309393,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.008616804169443493,
+        "low": -0.03331288159328685,
+        "high": 0.017980195535764132,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.006266803168456958,
+        "low": -0.0483471416801027,
+        "high": 0.030898780133366027,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": -0.005910509529822194,
+        "low": -0.034710265104383055,
+        "high": 0.024863682109195342,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.019693749392382442,
+        "low": -0.036146087064391985,
+        "high": -0.003507353127049158,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.03170149659896368,
+        "low": -0.0016611195740080709,
+        "high": 0.05978871769150814,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.0535426111774579,
+        "low": 0.004283229013259532,
+        "high": 0.10295414118302647,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.06015814115539919,
+        "low": 0.01423388006890743,
+        "high": 0.10572697632162897,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.006241512720869369,
+        "low": -0.022164260314145777,
+        "high": 0.0354273547388203,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.009563208972197201,
+        "low": -0.01528776870604868,
+        "high": 0.036527108214097416,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.05510418226229402,
+        "low": 0.014939942242493651,
+        "high": 0.08997522885232681,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.07064563331014306,
+        "low": 0.04461198718253637,
+        "high": 0.09678171800757158,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.06726446530980235,
+        "low": 0.050294540698936366,
+        "high": 0.08663524955020431,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.061249513748918655,
+        "low": 0.028797000067928763,
+        "high": 0.09005490450462861,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.13750978728533594,
+        "low": 0.09359470600901465,
+        "high": 0.18118968169514074,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.17757661611389414,
+        "low": 0.13092898314806578,
+        "high": 0.22092850665918135,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.13139592483662088,
+        "low": 0.09783775186660452,
+        "high": 0.1624762362150484,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.031412151443772435,
+        "low": 0.006614836089995738,
+        "high": 0.05698945975888503,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.07007077771814435,
+        "low": 0.027230889716611348,
+        "high": 0.10712030839877343,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.03131378860290768,
+        "low": 0.0009202022567089964,
+        "high": 0.06133138886400083,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.004616015294395703,
+        "low": -0.02520354213721506,
+        "high": 0.016454549504088596,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.0332637039329995,
+        "low": 0.001005790626835823,
+        "high": 0.06313157498225186,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.08422257779877046,
+        "low": 0.03910602338082407,
+        "high": 0.13368953290173388,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.0894531445818062,
+        "low": 0.04583142487417555,
+        "high": 0.13636665581805393,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.00809646796688901,
+        "low": -0.01607145542890498,
+        "high": 0.030998110402169706,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.04898447233337773,
+        "low": 0.02475350883097016,
+        "high": 0.07511914386405458,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.08474122612250223,
+        "low": 0.04043609533329835,
+        "high": 0.12311353094617393,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.05098152671637013,
+        "low": 0.016555249023615087,
+        "high": 0.08225460983468817,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.003928506038985979,
+        "low": -0.02429222189226373,
+        "high": 0.015034677078091918,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.03709332607914326,
+        "low": -0.0008676335398624495,
+        "high": 0.06973482223636293,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.07601245227850661,
+        "low": 0.03050918770713266,
+        "high": 0.12138940585899866,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.09171795704691099,
+        "low": 0.047723630627119006,
+        "high": 0.13620165129679368,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.021677882097479118,
+        "low": -0.004203080725628635,
+        "high": 0.04812096679446004,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.08369394350518453,
+        "low": -0.11790555693263907,
+        "high": -0.046088994421244145,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.10663736280863373,
+        "low": -0.14682284084943048,
+        "high": -0.06724523037674655,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": -0.04978367586913357,
+        "low": -0.07656699999189132,
+        "high": -0.021468348936665806,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.0060916027097835945,
+        "low": -0.02246737979849386,
+        "high": 0.01363570270781865,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.011178253326970602,
+        "low": -0.05906846186296937,
+        "high": 0.01992889780242814,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.002516074929436618,
+        "low": -0.05653116596724075,
+        "high": 0.04513868329958781,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.022790866372786156,
+        "low": -0.02481908269609318,
+        "high": 0.06343247991886278,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 150,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.002003398764550024,
+        "low": -0.026407972268631934,
+        "high": 0.03182791137062476,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.03898681903008824,
+        "low": -0.0676471982888794,
+        "high": -0.01011647215963794,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.00839668376253705,
+        "low": -0.04152811425017648,
+        "high": 0.022977958152382218,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.04123363280262082,
+        "low": 0.021102754114628194,
+        "high": 0.06311598674540743,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.0504924928429894,
+        "low": 0.03676851415329798,
+        "high": 0.06690884365925648,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.07022805909269282,
+        "low": 0.04052147635359616,
+        "high": 0.10059754810895685,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.14053718499771153,
+        "low": 0.10194478368640014,
+        "high": 0.17952105642125862,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.15228327926784013,
+        "low": 0.11025381914267157,
+        "high": 0.19985446692416603,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/raw",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.13621480365668526,
+        "low": 0.10115577755621549,
+        "high": 0.1692665928539884,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.020634051514017815,
+        "low": -0.048029816076089415,
+        "high": 0.008204474402866478,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.0029253620741227504,
+        "low": -0.03719984604400733,
+        "high": 0.030460539958874638,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.0019480231924353664,
+        "low": -0.02270006154718315,
+        "high": 0.027672432052063014,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.011097791927660028,
+        "low": -0.026994380699513897,
+        "high": 0.005059561073656737,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.0497763220772546,
+        "low": 0.02369213584336024,
+        "high": 0.07705130628307,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.07436272151122292,
+        "low": 0.034611207753193075,
+        "high": 0.11571586675109717,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.05795326832846559,
+        "low": 0.01776874495205227,
+        "high": 0.10587429253819064,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/nms_front",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.003272648258765609,
+        "low": -0.024110792306938165,
+        "high": 0.029024482876479674,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.00458635943540972,
+        "low": -0.023177463478990402,
+        "high": 0.032654675839874275,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.023840788962684767,
+        "low": -0.015886869101044886,
+        "high": 0.060508701791626554,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.009901226721721446,
+        "low": -0.015972645916747852,
+        "high": 0.0381956872440375,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": -0.008869440675366547,
+        "low": -0.02488461474377721,
+        "high": 0.007410475001873686,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.0383108973151773,
+        "low": 0.006466887025551462,
+        "high": 0.06807349614127164,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.07269391226106536,
+        "low": 0.031131017740750187,
+        "high": 0.11680890781458755,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.06333548054036209,
+        "low": 0.021748016625751203,
+        "high": 0.11115193990694315,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "pgd/official",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.014388919244645249,
+        "low": -0.011700971254266933,
+        "high": 0.041236722614882794,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.022766372577050414,
+        "low": -0.004165569027065908,
+        "high": 0.04964874417099491,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.08521177439343575,
+        "low": 0.045258230192352734,
+        "high": 0.12269323243491947,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.0864573695616867,
+        "low": 0.06252470242458329,
+        "high": 0.1099865861602146,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.07808877402681824,
+        "low": 0.06114647924006618,
+        "high": 0.0973648933805094,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.06785891446513227,
+        "low": 0.03503607025077767,
+        "high": 0.09886562068595574,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.1566610883689434,
+        "low": 0.11838957058950635,
+        "high": 0.1945413590365163,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.18075395549885703,
+        "low": 0.13888584178528238,
+        "high": 0.22754023294812775,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/raw",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.13954333136039676,
+        "low": 0.10882366711974917,
+        "high": 0.1670648352497884,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.04461531504862565,
+        "low": 0.01763843507700947,
+        "high": 0.07173318356920508,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.10017836984928608,
+        "low": 0.057756191546145634,
+        "high": 0.13992449432736814,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.04712552485445132,
+        "low": 0.0188010895209293,
+        "high": 0.07439819584587276,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.0062082934226201925,
+        "low": -0.014684488038870533,
+        "high": 0.02770228603726286,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.03987310464921312,
+        "low": 0.007095303642885036,
+        "high": 0.07153109547652221,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.10337387888237792,
+        "low": 0.06440908794749714,
+        "high": 0.14260140523141884,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.0926304839667691,
+        "low": 0.050990875130797066,
+        "high": 0.14388956789153723,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.01624387449066489,
+        "low": -0.010001728895450429,
+        "high": 0.04010883346201358,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.06218763593823094,
+        "low": 0.03273380610913617,
+        "high": 0.09118348052753356,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.11484881825364396,
+        "low": 0.06965008893862222,
+        "high": 0.15579568862782076,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.06679326296791377,
+        "low": 0.035839611754758104,
+        "high": 0.09760205914584173,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.006895802678029916,
+        "low": -0.012761438143301017,
+        "high": 0.025032308688187333,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": 0.043702726795356875,
+        "low": 0.007635804787269638,
+        "high": 0.07794981708869991,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.09516375336211408,
+        "low": 0.057196640267364894,
+        "high": 0.13290354167628698,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.09489529643187389,
+        "low": 0.05399603406495032,
+        "high": 0.14311159442028348,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "fcos3d/official",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.029825288621254997,
+        "low": 0.0038336007506142994,
+        "high": 0.05402458553693763,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.07049077990033131,
+        "low": -0.10669610621459705,
+        "high": -0.03194863384639038,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 1.0,
+      "delta": {
+        "value": -0.076529770677492,
+        "low": -0.11412510392502109,
+        "high": -0.03756592214093186,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 2.0,
+      "delta": {
+        "value": -0.03397193961758993,
+        "low": -0.058530685115662645,
+        "high": -0.007305342636835821,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "car",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.004732706007232301,
+        "low": -0.011943374968802167,
+        "high": 0.02467706318568759,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 0.5,
+      "delta": {
+        "value": -0.004568852610756985,
+        "low": -0.05071580646167743,
+        "high": 0.030441011364193936,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 1.0,
+      "delta": {
+        "value": 0.016635226154170846,
+        "low": -0.03425812548469492,
+        "high": 0.059932279002321724,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 2.0,
+      "delta": {
+        "value": 0.025968205757749052,
+        "low": -0.01769986021227186,
+        "high": 0.07042112917182108,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "head": 700,
+      "reference": "sparse4dv3/official",
+      "label": "pedestrian",
+      "threshold": 4.0,
+      "delta": {
+        "value": 0.010150805288325904,
+        "low": -0.01891807794277659,
+        "high": 0.03943158224870792,
+        "finite_boot": 1000
+      }
+    }
+  ],
+  "weather": [
+    {
+      "condition": "day_clear",
+      "reference": "pgd/nms_front",
+      "n": 4056,
+      "AP2": {
+        "value": 0.7395911087911633,
+        "low": 0.7045734598317116,
+        "high": 0.7745624621587616,
+        "finite_boot": 1000
+      },
+      "delta": {
+        "value": -0.016566956298366464,
+        "low": -0.04753623931823578,
+        "high": 0.012623494819217923,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "reference": "pgd/nms_front",
+      "n": 1213,
+      "AP2": {
+        "value": 0.7153609395609847,
+        "low": 0.6313937066605525,
+        "high": 0.7847900150538877,
+        "finite_boot": 1000
+      },
+      "delta": {
+        "value": 0.003865558643468492,
+        "low": -0.06837987469224348,
+        "high": 0.07203931412606708,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "reference": "pgd/nms_front",
+      "n": 498,
+      "AP2": {
+        "value": 0.6463013334086078,
+        "low": 0.5141415927926863,
+        "high": 0.7606232561550261,
+        "finite_boot": 1000
+      },
+      "delta": {
+        "value": -0.022919774139329552,
+        "low": -0.07223131305519118,
+        "high": 0.026286516169744527,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "day_clear",
+      "reference": "pgd/official",
+      "n": 4056,
+      "AP2": {
+        "value": 0.735788498780858,
+        "low": 0.7007284610660113,
+        "high": 0.7701569280164541,
+        "finite_boot": 1000
+      },
+      "delta": {
+        "value": -0.012764346288061112,
+        "low": -0.04474996651155948,
+        "high": 0.018134953567529824,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "rain",
+      "reference": "pgd/official",
+      "n": 1213,
+      "AP2": {
+        "value": 0.6977999496254063,
+        "low": 0.6098740376329675,
+        "high": 0.7665724087418689,
+        "finite_boot": 1000
+      },
+      "delta": {
+        "value": 0.02142654857904691,
+        "low": -0.05358866159097003,
+        "high": 0.09588482448596974,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "condition": "night",
+      "reference": "pgd/official",
+      "n": 498,
+      "AP2": {
+        "value": 0.6350160211320425,
+        "low": 0.4995643910999229,
+        "high": 0.7454372508622328,
+        "finite_boot": 1000
+      },
+      "delta": {
+        "value": -0.011634461862764178,
+        "low": -0.04465089327331611,
+        "high": 0.026894485861311615,
+        "finite_boot": 1000
+      }
+    }
+  ],
+  "R1": [
+    {
+      "method": "pgd/nms_front",
+      "label": "car",
+      "n": 5767,
+      "R2": {
+        "value": 0.697936535460378,
+        "low": 0.6686100784548478,
+        "high": 0.7284545894318964,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.1104560430032946,
+        "low": 0.09321771043339477,
+        "high": 0.12897343249968496,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.11288364834402635,
+        "low": 0.0947715903488978,
+        "high": 0.1308805242716002,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "pgd/nms_front",
+      "label": "pedestrian",
+      "n": 2143,
+      "R2": {
+        "value": 0.6621558562762483,
+        "low": 0.6217192107279139,
+        "high": 0.7007449860080385,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.13392440503966402,
+        "low": 0.10877418465583782,
+        "high": 0.16007059215679395,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.13812412505832944,
+        "low": 0.11131664051437101,
+        "high": 0.16817919086942146,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "fcos3d/nms_front",
+      "label": "car",
+      "n": 5767,
+      "R2": {
+        "value": 0.6910005202011444,
+        "low": 0.6632340909652946,
+        "high": 0.7210600838227204,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.10282642621813767,
+        "low": 0.08714967979233702,
+        "high": 0.11999558367994528,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.11981966360325992,
+        "low": 0.1002768297355473,
+        "high": 0.13892710344045564,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "fcos3d/nms_front",
+      "label": "pedestrian",
+      "n": 2143,
+      "R2": {
+        "value": 0.6430237984134392,
+        "low": 0.6016108895365683,
+        "high": 0.6810489426462452,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.1399906672888474,
+        "low": 0.11643241172507628,
+        "high": 0.16377726327497824,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.1572561829211386,
+        "low": 0.13489018110575055,
+        "high": 0.18470080806889227,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "pgd/official",
+      "label": "car",
+      "n": 5767,
+      "R2": {
+        "value": 0.6986301369863014,
+        "low": 0.6694507174078878,
+        "high": 0.7294674958118372,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.10178602392925265,
+        "low": 0.0845153118442855,
+        "high": 0.12061672774954395,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.112190046818103,
+        "low": 0.09390808634249029,
+        "high": 0.13088669386143165,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "pgd/official",
+      "label": "pedestrian",
+      "n": 2143,
+      "R2": {
+        "value": 0.6635557629491368,
+        "low": 0.6239301839612639,
+        "high": 0.7018440801839874,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.13345776948203453,
+        "low": 0.10896802960280927,
+        "high": 0.16008767293174833,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.13672421838544097,
+        "low": 0.11047707127682953,
+        "high": 0.16691644507789533,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "fcos3d/official",
+      "label": "car",
+      "n": 5767,
+      "R2": {
+        "value": 0.6901335182937403,
+        "low": 0.6641109822121641,
+        "high": 0.7186288607921536,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.09502340905149992,
+        "low": 0.0790258265767287,
+        "high": 0.11201480775002395,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.12068666551066412,
+        "low": 0.10197557200835611,
+        "high": 0.14043239952861505,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "fcos3d/official",
+      "label": "pedestrian",
+      "n": 2143,
+      "R2": {
+        "value": 0.6490900606626225,
+        "low": 0.6072821591797511,
+        "high": 0.6848895778689648,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.13812412505832944,
+        "low": 0.11751719621078219,
+        "high": 0.16158878355602108,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.1511899206719552,
+        "low": 0.12759243775693452,
+        "high": 0.1820476731957652,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "sparse4dv3/official",
+      "label": "car",
+      "n": 5767,
+      "R2": {
+        "value": 0.7161435755158662,
+        "low": 0.6870927445796827,
+        "high": 0.7443003894805551,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.06519854343679556,
+        "low": 0.05353798894986642,
+        "high": 0.07689494683597983,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.09467660828853823,
+        "low": 0.07580133998949028,
+        "high": 0.11579636002315566,
+        "finite_boot": 1000
+      }
+    },
+    {
+      "method": "sparse4dv3/official",
+      "label": "pedestrian",
+      "n": 2143,
+      "R2": {
+        "value": 0.6392907139524032,
+        "low": 0.5962959695331002,
+        "high": 0.6809787781103691,
+        "finite_boot": 1000
+      },
+      "missing": {
+        "value": 0.11619225384974335,
+        "low": 0.09501488137027489,
+        "high": 0.14159311493528226,
+        "finite_boot": 1000
+      },
+      "head_delta": {
+        "value": 0.16098926738217453,
+        "low": 0.1301788874452571,
+        "high": 0.1918720798992073,
+        "finite_boot": 1000
+      }
+    }
+  ],
+  "part1_complete": true,
+  "complete": true,
+  "extras_complete_variants": [
+    "nms_front",
+    "official"
+  ],
+  "primary_detector_reference": "nms_front",
+  "our_pipeline_changed": false,
+  "_release_export": {
+    "source_sha256": "58f3bca0497b51eb268634f037883c0371ffebd991278db77810955aeda4f043",
+    "source_bytes": 23829069,
+    "omitted_fields": [
+      "plot",
+      "per_frame_output_counts",
+      "frames"
+    ],
+    "frames": 2887,
+    "note": "All aggregate metrics and intervals are unchanged; dense curves/per-frame arrays remain in the external experiment cache."
+  }
+}

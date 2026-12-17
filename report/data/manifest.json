@@ -1,0 +1,4625 @@
+[
+  {
+    "path": "docs/results/s1/README.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "34a195ab0f9894033bf9181aca732753eb4a8844fdb50035873747c677222631"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/coordinate_control.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "a3a56d20c442ca6be89d5298ce704359fc10790faecaf8d0bc7c26d38d8e7d55"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/depth.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "4170e789bfbc2aa525d58695defaf0f1b30f35a5501a717086d03f00db4035e5"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/localization_gdino_sam2.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "f52512e37fb526bc2c6d197bef914bab7f040c0692cccf69b6f379f1f1625100"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/localization_oracle_gt.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "fbd00e8548b5c9eed34de535a54fcfbe5c2d078111d4b9cb72d927d7ebc43329"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/paired_scales.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "447b1a14295145df0c4f9408fca29162c001735c4f5a472e7addfc072cb751fa"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/planner_sync.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "04dd89f180929be32878e57bc1d57b857ec6154da002608540b28a80a9d5606d"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/pose.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "df9d875879b7b5026973dae6bc5258d87e7c6d59767b4e2018d652af5e462fb6"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_addendum.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "a9ea51d0050d1694227c1adf5396263535500fa9e155a30fe51e7c9878ec7559"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/pi3_depth.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "570819e99177f2c074c1b30094d388d09bae60a183a0b253afa135f3e4f2bcf1"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/pi3_localization.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "d9251134c8a48251cddf40ac8a947db8f2fbf049e481573c2d1d2d4115690050"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/pi3_paired.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "a4a4b97ad5f34a561e5f7f5c226a3158d3ab4baea769b3d3c569c0e6fc99d364"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/pi3_pose.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "c563822ef3db1d9c531c5f2860fe764f27baeddb4a9e5a11b5bcc23676131eaf"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/pi3_scale_runtime.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "7908d3527c7a0fcc0d2ce96d87c13b458cd9264b1b2ae5ad43e4b3a962b1065a"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/unidepth_v2_depth.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "fe33d7da80b6aa138abf1ba3b023fde250fb0d9bce5bd1c2991d37ff61408d48"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/unidepth_v2_localization.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "cdefb49749e9176e48ff3fecfda29187cc9c9c96f2f9c71329ceaf5ab4abecb9"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/unidepth_v2_paired.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "dc9141b4feb02d466c4be066bd5e3e1515488fb715705f30776aefac9a7cc071"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/unidepth_v2_pose.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "41e508a51211615111d333807bf7a7c39bc146eb05cea1ce9b7e3e1e83902461"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/s5_sources/unidepth_v2_scale_runtime.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "82f3fba3e5754280e377288b2c8b386a934ebdae44c40b2c88b65d72e969f29d"
+  },
+  {
+    "path": "docs/results/s1/labelled/val/scale.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "4b487b0c77370842a54594b7da30528d5c322ccadeecaf533ae35888ecd28585"
+  },
+  {
+    "path": "docs/results/val/planner_sync.md",
+    "ref": "yscdsw/s/s1",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "6298b8a78369a64007f4385dd67ee5a520abc9156293868ec3afe0c8a19b5f4a"
+  },
+  {
+    "path": "docs/results/s2/E1_mini_smoke.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "986da08450552076468964269b3ed31f398731ac040403934e76ee505ff29af7"
+  },
+  {
+    "path": "docs/results/s2/E1q_E3size_mini_smoke.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "9f07efb22ff31befc77e0acd04aa389c7f0ab6518d6862aceb4363908f6a9885"
+  },
+  {
+    "path": "docs/results/s2/E23_mini_smoke.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "3e5d41668d18073bbb47d18b885fb06182aed9847660fdf78c4fc1c342e5ead3"
+  },
+  {
+    "path": "docs/results/s2/FINAL_HANDBACK.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "3b3492db07cc19f58854b249375c4536152e391f1e6eeca047def4441179aaa2"
+  },
+  {
+    "path": "docs/results/s2/PROTOCOL.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "cad7ecde34902ac2d1ce108254974d47cb3f0c1646039b81f7c0e6cbb6bcda64"
+  },
+  {
+    "path": "docs/results/s2/README.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "6f4a3bc46a865b9b41b5cfa5a76cfeac53af70dcd9d0b69ab438da999d1b6a80"
+  },
+  {
+    "path": "docs/results/s2/batch_lift_regression.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0d8512739f810ed642645f886fdbbad72b7becd9c45b6ac3924e456cf0baeb97"
+  },
+  {
+    "path": "docs/results/s2/default_key_regression.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "6a04757940346badbced7b83f535b0bbbd734e6cc2ed13ee95a5e829602fa1e9"
+  },
+  {
+    "path": "docs/results/s2/early_ceiling/README.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "7937a7218a2fae402601ee62abd419130c53feec186b078a5e1ae54e1b333f53"
+  },
+  {
+    "path": "docs/results/s2/early_ceiling/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "9a91b32d74d40f418ea381d6b78df3e6a570afd12c9fa9a8e18b9c40110ddd0b"
+  },
+  {
+    "path": "docs/results/s2/early_ceiling/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "f933424fe919006f0a3ea00857275bd14a747a46138506ef0da72a5f1925e5e1"
+  },
+  {
+    "path": "docs/results/s2/mast3r_first_cohort_notes.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "fd347c3b065b50e234b3275d3eb373208eebf550777e4aa57f477b9fd9d397a4"
+  },
+  {
+    "path": "docs/results/s2/positive_control/README.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "6baf5c98eda069cd0349e2868302c78073b85cf3efced999a1a9e5a469b3da4f"
+  },
+  {
+    "path": "docs/results/s2/s5_lift_smoke.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0ad5b6c271dd5e2f21045ecb35cd510cd190db3d21973aebb5c9b2e0eedd3fd1"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "a9658361abf6c74610a61551ad0633a27b72f681c9af266c881d603e2febec28"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "6a5e6e73e3f09c15774d5465925a639878d7f92aaff7aaec6a4603c4a389104f"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "1b095c9c7f08e5c1c7b2722605b3541d1ba7d0b9d5d71beb8b21c64ec8b80e63"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "25ccc3608feb878dd24bb2b2ac2091be87159cce4cebd73014a3a38094dd6528"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "a01200922c5e81fa1c1a19a371c491e1f7f2b9f65e416a8e207a8283b31c493e"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "886a8b57bc838ca3c5fd87373a9f8138a1af9d1bb73df3f88a60ce41d2c0cd5b"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "b8521989e8f4876a566e5926124e614713ceb551fc058408ec90ed0d27f0e82c"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "7a53d18f58d66a1fade5aec9fb68c892ec167687d3e39e9abe451ffa8f64e1a0"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_0ba88389f7dd/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "eb00e1de145a22302b5c777261bcca5608a345b462bef84e7d4d92559ca5b189"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "7b45a9c2c1a386ca0da06f423e9593c3254b7876807c80501abf5beecc53e521"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "747776358aa9cd76569ceb4f2a14b6c40fb97f88852d3eb43e7b20508ec4a304"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "679b095f5bfce4cbaa10a762ed1417849154e71c457e506108bc2681cc17de9a"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "25b546bef8de231007f647349153df195e2783c5e199208729a05a46034a9db8"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "2747ba597923f0ca593f6b644ae8429f936faa8feb330eec7adf6892b190ef61"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "3315214b9c9d9a639a7a4344e3fe58c283d7b73b04f168623b320977b5187515"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "11c0b862bc5f600ebfd7c863403971bcf7dd30d09a269f8b589b37ccb57bae09"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "05a7c44d75f704a5acf8b1904628cf7f21b8d3e6484e2d62dcaae4d2ed44e056"
+  },
+  {
+    "path": "docs/results/s2/stages/cut3r_f63ee0fbaff4/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "5ff60a2b26f2f6556e5672fc3daf88dc70ace8570b1b20ba96e18748293080b0"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "d715677d30e01f69c962ecec4310c2a5114340b0c2a66511a94bc30a8ae67f36"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "cb79887575a9fe54acfc01d2bfc70827b637cda6617937171ba779cf51289b04"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "c8a1484e5f7f77baab9d842eef64f5603279283714da8f592a35c17197a970e7"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "16b2e9ef6082b795d922d6a9eb087bc2ccf56fe8052ac11f72f8ec96752a382a"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "2e20f2eacd4bf4349024838b58f1ebbe692f49a9e84c3ae47ab7d7b01744285f"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "9c3e5d224ecbac48fd8d16710e697ef8bc7cd34d535782ad673df8e0b776dd8e"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "84ebbc6698b9d7290d10a3cd80996ed5ea93bbdd48d5536e8e4e2bce2fc18b12"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "f042feea637236863d219dce61621c3879cae4b6d2ad260bca898e9b7c0852cc"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_4ba019c97cd6/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "1fd2a6600112724974ae74367df1ef807c60ee0531f434674c6268441478ae97"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "fdc2c63e01cb5d97f68ac35bd8967470efc0f20ff851689ebeb10bdd530b792d"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "d6b74f3358899276c7aaa8a61c60503a3f9cf8d2a951750d5370fece84fb3f3d"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "c438597e16f8ef88013c63ca694f080325b9c65e68fe446010e1b13c08ebafa5"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "97a50398dc0698703d2bad9581f9b6b9674f7dd66a2e6812b15d29d08d805c5b"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "c60193853470c5d9a96980f1ccc317d470939d688eb0030f30642da18081643e"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "e2a4ebb77bf2d603ec5c5e6018c6f32eec89db9ecbaf7f9331a617d59f535fca"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "d29d3dcd36c4ba21a044c27e1171edf6e9119b374605817c3b7bd76828924869"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "247c2432eaa3448767d924dd20d742f261314c9f9528f03c02b102250d46f534"
+  },
+  {
+    "path": "docs/results/s2/stages/dav2_metric_7e0e2e981cb1/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "fb7598977b52aa1dbab2883ca5c303999199fc672cf44b82bd59dd0df728d2d4"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "2fe9cbddbda38e991dace21eba299f11f70e95094405f2149526104ca7a74b59"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "8342aa6a24acc2739b9fb669a28c373df3b93bb076b9006ad9e6f7b9e7098ede"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "4a428b3047c215c377816cca2aa67504aeba3f129f0225deba9f60e068b82f7d"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0b1cff16a30e7c2b749e6335a069da78fb2b4d572e1c91e19c2cccaa65cca7fd"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "699f59e06b9ef99545990f5eccfd87f12bab1c9c50ded1a4c269cb17bd787070"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "4b68318fec3bf5648becf20537b1d82fb8203ee17a75e3222d3357b3905980e0"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "1db0b84be01b12f422e953f4069c660cb50e392de5eb84468d17f706b20d0397"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "3c4f6aaa608948550b01d02324af4117c1bb20c91f6920c416169bf1d2db17a5"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_86b948f61ff2/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0000a472fb15bc68e6cd78b3aca25464c47bacc6b9d806f5071995c71af2acf5"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0002bb0285841b351562f3927b89913deca0a57a57e0293763ee438d9e985c20"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "5e6b7bcc6317afb9d49ccadd7779e62002442a276a396f0d7b830ac14f0808e7"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "197c5522a4aa093a9336fca4c3b9859ae69a08e9bfcaa67acf5bc67243c183aa"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "a25f00e0d7e8dc6d65d0b70f459b367eec93fd37394469f13553cf9923500e69"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "b1b7f982868d203a8e96dd4aa0cb411e13bc47ff1c3d1102d9568d32b9aeaeb6"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "d6f85210f6f413415d04c5776a6f45ea1ac5d674d239fcedba21eb6132775440"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "73bca1c292bfcedd54a1740f566cfa11cd7bb60c3ba09d27d9c8646122b90af1"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "c3111e6cc81968ae73a15b9ac4dbc2a63cb2d9746ff4152286f9e6f7a645f7cf"
+  },
+  {
+    "path": "docs/results/s2/stages/mast3r_ce87a088f286/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "a2ac9dc21a15b46a2858efab0d9d914cc620b6255c96b201a4d0c6d6128c6529"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0c3fa4350e889fd51ec1ea00741e0665c1a7027dd1442c19c2822706c03a27fc"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "47d4dbe4086e88c0ab9e081710898c38c1f59404bdf83883c9a1ca4121cc0622"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "007864ecf7b42577b5310dee633dab8765af7fc518a72196350256f33be1f123"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "cf504b1ad513577faf9f279c5ce5ae7229c16df3f039b2c26656eb3ef077fc23"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "aad753e34efd1b1b7bde63c14026cbd8f643aa30f615469b601cd81eea377f65"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "fe6e10fdbba80f4326032b703eb74583913afa679f6e62235a5277d5cda5a47a"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "6ce9472a5cb86f65a5d669848d17df353f6962d86ad492af26fce721ac7f8bcc"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "257c7b2ddec911c29188ace5f5799edbbbf501bd56df8eaf868775d9d7b2e333"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_1b9195284d45/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "eb65274184deaf3e978de418b2e25e444a227c0a6ec7c593ff5d34666af54bfb"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "3c4770f17b516424f747afa6d09f55c99358370499c064066c233e9182257527"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "9a2be9b7f61f751a5f135ccdbf19750df5251f6587692418129f7fb988672bc8"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "f2365795d154add2f97f7c4c33257ec79f6012430c2dd36e7142554e8b2349df"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "2dbc49a428d61fb32d18f0810cc8514c95f08a1fbb0b33b745e60c7392909f68"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "eaa0e3ba3d1bf4a878071d2f4ed7fb67209c9f31e39a466fd2638549f80a76d8"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "e759756128cbd2d9bf59e8892aaf438e0d21a9072fd697d74e73558dc151766f"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "262dba97cceeddab2fe77c550803e56c3ed4c3eb5f4832da7c24e744d6703db4"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "f30f7566332e4fa41ff254a128b58aed595089a54c9e10f3cb87cbd705c6ab9e"
+  },
+  {
+    "path": "docs/results/s2/stages/monst3r_660a791ed526/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "00b1989503d7893de38ff699267b504262cc345078af3a6eeb358a2aa5648670"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "c0f3c0401c4a5cd80d4c526224a315614298c32d4d4a250f1a85486de0b03ab1"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "e740f5cfc0f316273d51c0ca7d7b3ae8eca38d6700220c307c47117d1bd302d9"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "13669acf920f63f3be6ed238466dfb25529c2aca56fed6a1300e0bd771a6879e"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "2524474fd952ccce9583fc34b6bc5def04645ca81c3e8d968b6f63746b2d28c3"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "62f7fedcda39c8248388d891eb9c5662f9c148e053dbef3aefa3debd329a9a0c"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "d626efd6ae614f291246b5689a103fbc963e98eb0723cb3d8c4bc18c87666b4b"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "5502db40797a90c254d601f738c40231379d7904d9d375e58de933cca41e8343"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0b0be5d904870ab956529931dafb3605082765bc5cc8be19a92943dcfaaca67e"
+  },
+  {
+    "path": "docs/results/s2/stages/pi3_8634915a7a4c/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "a3bae8c2747dae0a13766e4c22c9147935c2db29b92f8f342ba832d6b3f99663"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "82c5b2bf62bf40093a0bbbda8f9bdb5e7cab10eb6c13bc24ba4ef996519c7c6f"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "a65e34e7a01414f8bdefbc5dcf3d14150f93e89f7645a7dfef2ebb18634a1a88"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "9b6bb1c17c1afc7a5f89cb20c9ac5315eb40c840717e5efe14af6a22ed70b7e9"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "a08266d7c2f08a8b292bfdb96ac4501584d6cb44070626066ed376fffa2a2da3"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "2e3f868a9739b2bef8873c9cacaf368a35684a0347605b52e0a1775a59e549bc"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "e7610082f43b48a6346d626976dea9d03f6e3e00c1301fd8f278b3d29d6e9ce3"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "30954eef4c9eb30bbda9b05e0ade1ea2ca1e68aa5e5a838edc00f510fdc087f1"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "412d47d193000af059a26eb9429a0077d123d9329193273e03ea2f0832578173"
+  },
+  {
+    "path": "docs/results/s2/stages/unidepth_v2_89a8c4ebc92e/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0e194098d253e610826e0c8a91e956a0180f12ff1b7983484572af0a589e6af7"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "369717aa8143d202899335e908bcac0ef80636d4d8ba7721acb2fdde49770519"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "c30a0b0dc41c68f67e4b7e934d01eb0d91c09fd03d9f2ec164b6a9c79e1a74ff"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0b1330da71017564feeee41af796e4a5fd8f5b9c98dcb6786ceb4164d19b1f7b"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "d23b5c2541ee113aa8dbe6534ec8edd49d64a533ca72d022dee321bf74f752ea"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "8a4e12b64cfeff97e2fb8e8d650154cafdb56e91143d86f3ce0a3c28dcff3f39"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "d5e51aba88c6b0deae6cafa4904e2426c67fb1af473aecdc074c1515e0103e04"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "50783bd1afe1119c68ebbbbda2d6f8d0285fd90d1e99712dac345b7116aae517"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "3ecf72587235f8056202c887b17f3981132154ad5dbc17afa4b58097b74980ee"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_1a637e593aee/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "0d6f62c1b4b6c6ce381c8efb096d44e89077d993ab460b21d402e6cd7f2852bd"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/E1xE2.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "f88751a0e1f12bac686eb0f1ae9ec125df07297031f82274893f65b7127e97ae"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/centre_estimators.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "60f590b0ff34260db7057b6d1314d26c6fa08e5b34bace9788443ee3190cb97d"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/depth_correction.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "3138209d7dbf36c704e825d39bf213dbfc1e0cf8d30f1c060fbbb23180dfb184"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/development_exclusion.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "66c4cbc0b5e117ff01e5be4c21f2b8f4397b2093767ba3f8ef8ae5cdf91810c9"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/error_decomposition.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "6a5f8d976f74d2827abc7904247525f42475ab3b7d404cacad02e1c25d90f32c"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/headline.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "473cc4a1bcf402348df861ad0dfab042dfa6e337051469961c6eb7d647735812"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/scale_sources.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "f53403f9bf4e88b1b4adc26f2fbb5b65ac93f4f5684baa4a7a9d714f71014fb3"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/three_scale_comparison.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "05b3e60581553520d32eca540aa0278409cefb851dbaf543466479cf86335403"
+  },
+  {
+    "path": "docs/results/s2/stages/vggt_c0fe33e8fb06/traincal_range_stability.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "e720962885fc3ccfe1df6b396c3dc67a71ff311ab3fa0d9ecadb7b647b4c957d"
+  },
+  {
+    "path": "docs/results/s2/test_lidar_independence.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "33579b8639c954c5014aa7d5694103d2d074e7da9a5ec65ff6ab028d039388e5"
+  },
+  {
+    "path": "docs/results/s2/train_class_priors/README.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "57878eb7def8026049d7638eb8cfb214797d34651e425e30db65c8d733991b66"
+  },
+  {
+    "path": "docs/results/s2/vggt_first_cohort_notes.md",
+    "ref": "yscdsw/s/s2",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "c9652ee9eba4ed9c32902deb389df381de4bdfd602da353afcb6442c0a0cbfb5"
+  },
+  {
+    "path": "docs/results/s3/README.md",
+    "ref": "yscdsw/s/s3",
+    "commit": "6a46389163f959bb925a71bc34327c3a5f3483b9",
+    "sha256": "11b943fa122973cb671cc977c851ab6cce86d5657b70bf83982413310cbd60bc"
+  },
+  {
+    "path": "docs/results/s3/final_detector_recall.md",
+    "ref": "yscdsw/s/s3",
+    "commit": "6a46389163f959bb925a71bc34327c3a5f3483b9",
+    "sha256": "55b75cd65017968fa089ed744c8894f61b19a51f32666b59051d2ec303980f61"
+  },
+  {
+    "path": "docs/results/s3/p1_val.md",
+    "ref": "yscdsw/s/s3",
+    "commit": "6a46389163f959bb925a71bc34327c3a5f3483b9",
+    "sha256": "d18feb08b1e5306d6741dbd11b21bf8834ec64f9f3219f42ccb4f481877d5645"
+  },
+  {
+    "path": "docs/results/s3/partial_readiness.md",
+    "ref": "yscdsw/s/s3",
+    "commit": "6a46389163f959bb925a71bc34327c3a5f3483b9",
+    "sha256": "3ff982c2c2099791fb0b7c24bc56a7124140eff837926291c9bc9863a15b1731"
+  },
+  {
+    "path": "docs/results/s3/tables/calibration_traincal.md",
+    "ref": "yscdsw/s/s3",
+    "commit": "6a46389163f959bb925a71bc34327c3a5f3483b9",
+    "sha256": "de4c6e52c675ec7e4764cacdd2013384f5dbedd351891b2c382a526598d2c554"
+  },
+  {
+    "path": "docs/results/s4/COMMANDS.md",
+    "ref": "yscdsw/s/s4",
+    "commit": "38a5352b373d14c9d86d27580e5ae40e937d36ed",
+    "sha256": "55f3b8593e583cf3169cc9864e97f1e8b86a9cb4bbf14721c0dbe12f4e71fd5c"
+  },
+  {
+    "path": "docs/results/s4/README.md",
+    "ref": "yscdsw/s/s4",
+    "commit": "38a5352b373d14c9d86d27580e5ae40e937d36ed",
+    "sha256": "b77877810b4241afe66839fd7b763ddca4c8bba88e6d99d80423698c65de6b2f"
+  },
+  {
+    "path": "docs/results/s4/literature.md",
+    "ref": "yscdsw/s/s4",
+    "commit": "38a5352b373d14c9d86d27580e5ae40e937d36ed",
+    "sha256": "da91c3ac1b5ba79ed084ae8b7c94d9e16c4877f4d3ff6d514dd41d74a2c1fda9"
+  },
+  {
+    "path": "docs/results/s4/partial_20261211.md",
+    "ref": "yscdsw/s/s4",
+    "commit": "38a5352b373d14c9d86d27580e5ae40e937d36ed",
+    "sha256": "61189d455f03692a8b6cf5addd4c64076824fe51139fd8efa45809da4b454a39"
+  },
+  {
+    "path": "docs/results/s4/val.md",
+    "ref": "yscdsw/s/s4",
+    "commit": "38a5352b373d14c9d86d27580e5ae40e937d36ed",
+    "sha256": "3b5779110aafbdbb48df61af259838382a49179fc1c9b0602f9fbd6044163a50"
+  },
+  {
+    "path": "docs/results/s5/CACHES.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "c248529ecfb050275e79bd9bfeff828c583f3395482972f0c99beb269d3148db"
+  },
+  {
+    "path": "docs/results/s5/CORE_950.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "c3e2014c22ae35d5b122b3036f093ba63ba7c61682875cb105a0f54be3459cf9"
+  },
+  {
+    "path": "docs/results/s5/CORE_FULL.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "c54beb538c9980f5ca26b4a0bf3251a552edb8cbfc1ddc1fa69693dd1fe732c2"
+  },
+  {
+    "path": "docs/results/s5/CORE_MILESTONE.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "ede7a3c8f19ae00bda77cc3305adc11bd1dd8e6418b4b02604220ecfdd4258b9"
+  },
+  {
+    "path": "docs/results/s5/DATA_COVERAGE.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "fe9dda8ef13d55121e5f0312e7dff87cdb6cb5790757d8c084b1c9cda3b6d4eb"
+  },
+  {
+    "path": "docs/results/s5/FIGURES.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "fb860c4bfea6fb7bea403b8596baf3e5b8e54d3fde55dc56c876d170368fc9e2"
+  },
+  {
+    "path": "docs/results/s5/HAND_BACK.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "615b7fd5f8a2ef4ae0da42e86bdae8ecf7a58b69d6adffde0da842237a6b0f19"
+  },
+  {
+    "path": "docs/results/s5/MINI_SMOKE.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "6fcf5ae2d7b634b8beacaf4b5c6970b23e160a01699f6c5c514cfa896dbb1d40"
+  },
+  {
+    "path": "docs/results/s5/PREPROCESSING.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "413047bd9cf5f5ff950a3a645530082d480c0c1e9706c751f9cde8cf26ae33fc"
+  },
+  {
+    "path": "docs/results/s5/PROGRESSIVE.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "2375923957b25f6b8e8aab4fe137a73acc58c93c4ecfd4ea50b27c61aacc1166"
+  },
+  {
+    "path": "docs/results/s5/README.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "91d4fa17050619914f611818e953f12e93bbc08e62c572c325a30179bfd63d91"
+  },
+  {
+    "path": "docs/results/s5/TRAINING_DATA.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "29bdd8e3b344d009ffd65c7e9548e4396177b929ab4861bb8145796f58e553b4"
+  },
+  {
+    "path": "docs/results/s5/VAL.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "2cb4c8aa354c6a26175945eb6f9f509a5ad0a6fac5ff6934373f6c083f8da80b"
+  },
+  {
+    "path": "docs/results/s5/WEIGHTS.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "3bae83b7c59b3326a086c36c05cc8cce7b7d46130cbd654ede86a3d499cc7258"
+  },
+  {
+    "path": "docs/results/s5/da3_metric_mini_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "521d232aa105d58b1f11a8d18a20fe18420cff5e774984cefdb0996f478ad14c"
+  },
+  {
+    "path": "docs/results/s5/da3_metric_mini_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "cfcf263774b3a2e1558ba71be98e336a235a962e510ade5431ff2e384e17ba4c"
+  },
+  {
+    "path": "docs/results/s5/da3_metric_mini_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "1c1e6eeb866a12b01cdac892e9f890e9b97895f21c0d47b4620383d55232bd71"
+  },
+  {
+    "path": "docs/results/s5/da3_metric_mini_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "075c514a57cb249713a01e9ff12be349e3628b83bef2dcf2fd266b1d5d241105"
+  },
+  {
+    "path": "docs/results/s5/da3_metric_mini_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "44d88f7aefde0c7a531afb900d112eec21fa25756aec44cc1ab393ba2822eb84"
+  },
+  {
+    "path": "docs/results/s5/legacy_mini_reference.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "da2dafc45a834fc60072e2dd3904d85292265b62aa4e8392e1455f742a16c83e"
+  },
+  {
+    "path": "docs/results/s5/mapanything_k_mini_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "ce9d2ba206490116145711c7233331de25f6bb70f4cc97352f7e672cd7ed2b05"
+  },
+  {
+    "path": "docs/results/s5/mapanything_k_mini_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "7860ced3c15cfbdeeb95c4492f3d0044174f2055f52b8328c636754fe03aa107"
+  },
+  {
+    "path": "docs/results/s5/mapanything_k_mini_motion_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "c9ae3235828ff92c72802110c73a669bb069568bd5905e5f7a6f28d0c3774c7c"
+  },
+  {
+    "path": "docs/results/s5/mapanything_k_mini_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "944f6d13f8858de9174717ab37411b4d70e88d8f94fcc2bac49e11fc24b9fcad"
+  },
+  {
+    "path": "docs/results/s5/mapanything_k_mini_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "e22d8f41ac92bc24dbb87ecb8155ab2c21b3ab1b5260497512b4e18e09a4f85a"
+  },
+  {
+    "path": "docs/results/s5/mapanything_k_mini_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "46d7b300ed7d1b5f14752464955745edfcf9148cf752c1616e21df1cc63d9c28"
+  },
+  {
+    "path": "docs/results/s5/mapanything_k_mini_unidepth_scale.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "1c44a224900e2652a1056d87b10d8a84025eada2e60b7fe3bd64728dfc8bcce6"
+  },
+  {
+    "path": "docs/results/s5/mapanything_kp_mini_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "dd1b2e2cdb275144893723562dd864e7abd60ec0568145c4cb1e9a60d817e645"
+  },
+  {
+    "path": "docs/results/s5/mapanything_kp_mini_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "c7fd3fd41784c4de9bb0839c6bc29fc76df60a2f6496f0684be90cb3196a17f9"
+  },
+  {
+    "path": "docs/results/s5/mapanything_kp_mini_motion_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "13d532c769d7de7781737b69cb65ede2f0cb4775c0d1851795a0c7f350179df4"
+  },
+  {
+    "path": "docs/results/s5/mapanything_kp_mini_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "149c11647b72331c62f20d964adf163d0e2c0803d3c0bbda01ad379c069ba57e"
+  },
+  {
+    "path": "docs/results/s5/mapanything_kp_mini_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "d90b706936ec03849a919890ef9c6a052785aad7b697ce0ce5e826d4fbb50382"
+  },
+  {
+    "path": "docs/results/s5/mapanything_kp_mini_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "8d25ea40ef7c6a84f4597f03e6c24ce28fd1490848251c91e09e75277068bea9"
+  },
+  {
+    "path": "docs/results/s5/mapanything_kp_mini_unidepth_scale.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "9b5444029b5630f2df065ab308366316cbd4102e61dc055fc414f6ace188ba06"
+  },
+  {
+    "path": "docs/results/s5/mapanything_mini_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "2a3c8d6897e3a0b99875df2089a3cdd15324d837bccce2594a62cc04fd8bda63"
+  },
+  {
+    "path": "docs/results/s5/mapanything_mini_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "6c37f73014aae4b21453b77ec314b429bc9ed246b75712f77fb12790644fae5d"
+  },
+  {
+    "path": "docs/results/s5/mapanything_mini_motion_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "5665eae603f19eaf0e006318abeef1f65f863152240835e18f647557b5e9767b"
+  },
+  {
+    "path": "docs/results/s5/mapanything_mini_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "6a8e7921f268d6b607677793c7219dac95a5b5fc90d6fb82142ff4f73ed551af"
+  },
+  {
+    "path": "docs/results/s5/mapanything_mini_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "f148d867a351e6e9bd797ead9e59fe0bcaa0efef57aca936b9a959f59899f4d0"
+  },
+  {
+    "path": "docs/results/s5/mapanything_mini_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "6935d1264232ed480219500c39510451ab5d1a3b99212c17ee6ecb2688f57273"
+  },
+  {
+    "path": "docs/results/s5/mapanything_mini_unidepth_scale.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "9a89a546a37e187ef02c0fb134578767754adfacffa1523c283ab8f7f7ed52bf"
+  },
+  {
+    "path": "docs/results/s5/pi3_mini_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "edaa881d765b89f79f0e5817779fe2fa69b56816536593f803ffb0d1aba1a60b"
+  },
+  {
+    "path": "docs/results/s5/pi3_mini_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "74064fb507a21bd5e546eafce8603b571f24ff87cbf3913143e5eb8b8ba5d684"
+  },
+  {
+    "path": "docs/results/s5/pi3_mini_motion_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "ff13bdcaa06ecaf417b24910035c9cd4a2c12047396bcbce60995a55636fe6fd"
+  },
+  {
+    "path": "docs/results/s5/pi3_mini_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "b8cb48778f3aa0f81727297edb2b6cf02cca80d30d3aa2d1fbc878709f5cc276"
+  },
+  {
+    "path": "docs/results/s5/pi3_mini_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "7c45dd4de2de53edb086aa7187e2a9ce29c2402a9cc3d4f827c26b8b264ffff4"
+  },
+  {
+    "path": "docs/results/s5/pi3_mini_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "94fb36a1ed5f3284795b02b0edd80bde26aa2625af982341b26b0eb1bc5e7b68"
+  },
+  {
+    "path": "docs/results/s5/pi3_mini_unidepth_scale.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "b256562c2a7223827749076abdf34d1fbf1f89ff89f62b0756477049b3279723"
+  },
+  {
+    "path": "docs/results/s5/unidepth_v2_mini_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "8753acc84b6d7cacb2b4b2d60b6aeb093440f75ab745924e6bcc352574e2222e"
+  },
+  {
+    "path": "docs/results/s5/unidepth_v2_mini_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "c0710ad6f9bf6ffb86cc8a94c1d90c4fe4c5e72100389531d0bae22cab9029f8"
+  },
+  {
+    "path": "docs/results/s5/unidepth_v2_mini_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "4d485a309a70e61fcc681d37466e0aceefab7bd8130949bcea1907710271d76b"
+  },
+  {
+    "path": "docs/results/s5/unidepth_v2_mini_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "57fb1054836673fd10f8a53c6b804f579034a16e6f342bed9d9e23b0f0b63af2"
+  },
+  {
+    "path": "docs/results/s5/unidepth_v2_mini_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "84b07804fa214f98861d60ddb39c423fa83e3beb7c9ce16031159ec7c74aa083"
+  },
+  {
+    "path": "docs/results/s5/val/core_common_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "1808a5a6c088600ca24e025c91e879448abd7f4fb51d462bd1a48a8aea837e95"
+  },
+  {
+    "path": "docs/results/s5/val/core_common_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "e25e2b605b06a7c3f328fab4ef7df9d797624bf6c35d79b231be5211e722ca7e"
+  },
+  {
+    "path": "docs/results/s5/val/core_common_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "176c50eeec0a33eb0711f3718a231240a5046b05d90c7ee94fe7cd64ef910d18"
+  },
+  {
+    "path": "docs/results/s5/val/da3_metric_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "9e184e3a45a63524579064cc62e40a9404eee18a989956b85c946d5456b2456e"
+  },
+  {
+    "path": "docs/results/s5/val/da3_metric_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "39dabb17fa0a41d08bd9f72fb0c4eb2d1ebd388357e0ebfbc4d325fac790483a"
+  },
+  {
+    "path": "docs/results/s5/val/da3_metric_paired.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "46c566281d2a171f14f4a84b2f6878ebcf644c22dcc4a856001b0ba6999641d6"
+  },
+  {
+    "path": "docs/results/s5/val/da3_metric_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "d06f65d29f646247ecff77abe966110bc5513720424ee181cb38ba3d13315a1b"
+  },
+  {
+    "path": "docs/results/s5/val/da3_metric_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "a6999b3f4dfae91e56cde38402dec1ecf5742de346226b4bb00a8285db86c89b"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "0b75570bd91e327450c4507d240df9a6beaf784a0d29caf79b10b4dd9b1eedcb"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_k_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "28d4ef4626a93476050c35eb43c36f4f6698c38335657ac372270c419adc435c"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_k_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "279a9c022e58e943bf7190ba4799a731ae3602cbe6984c084f0c33f0547ab950"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_k_paired.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "8456c6aaa0be354e327a806b4b33c35e0f800aea7184b872a41d4a3840a6ab39"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_k_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "e5cc0be1b2b072dd730b5b498374dad5dba17ed1189b5024f0ab58c9a4706306"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_k_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "85ca51b08c205f2be3860ecb6c1eefca9a62297bf3e0db4506393c1a5834a05a"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_kp_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "d953470d5832d76352e6272f8889432a5ee172e8af451c0c61cc31df5010963f"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_kp_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "fbbfe8c79bc19319378280fefbbff7800a974a72cbe30f020bb4f9a51d24c813"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_kp_paired.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "78f896aa445c0d2f0e607e1e0184ed7f372143b5615e589560d19893924a9e59"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_kp_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "23279754588c877b93a4feb7327b4e435c3228adf2b0f31ba21e4978bca831bd"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_kp_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "76c0f64997a0f67d9e93a9c3bd9a3a5005bede2eb22da457b69c9f748c7f126a"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "9570c75cda46eb5203e405f0fceb88d985a9b2e808b0faee6f770471ec0c59f3"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_paired.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "48a8318b8b614c65d2477452d820b3c80fe4bd8279e593098500cae278bc9a37"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "0e971f16f55152c0a734204e2d81bc22db400cfa3d1986628d21575be2108817"
+  },
+  {
+    "path": "docs/results/s5/val/mapanything_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "6ad2d5fde5acc60b2b0123d5f4f5b4c303cf7beaf6a15784c1f0733f176201d6"
+  },
+  {
+    "path": "docs/results/s5/val/pi3_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "c1436671f48a882df3a4a30e9fe3541ed944e9d04f5cf0ffb555818e77a2e10b"
+  },
+  {
+    "path": "docs/results/s5/val/pi3_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "b4c8f07c9051cbbca78e28c52e5dc659a27a7f14fa6fcd156eb877d65575d875"
+  },
+  {
+    "path": "docs/results/s5/val/pi3_paired.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "fc2495c47fd01ffacb9026e7d7fe6dace80b36adb05fc487f0bad8120e591b65"
+  },
+  {
+    "path": "docs/results/s5/val/pi3_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "a3a098d4423f8787a77647db4a86b200909c81bd24c07d912839fc53e3f58f14"
+  },
+  {
+    "path": "docs/results/s5/val/pi3_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "6ca411ada7c952a8ae14cda6cec6bbb4c7159b5d540f9e8d2acadd1938bc3df0"
+  },
+  {
+    "path": "docs/results/s5/val/unidepth_v2_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "eadc6877bff3b6e5f7ecf0d13cb452f80e76a423b2d2c2a7b92c1b26521c0d4b"
+  },
+  {
+    "path": "docs/results/s5/val/unidepth_v2_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "3e0ad0da92e7cebb335723052807be961670f7889100fe794281b6946d15607d"
+  },
+  {
+    "path": "docs/results/s5/val/unidepth_v2_paired.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "0753d7571d7fe83d1f5630e5439d71304eee946c86bc05ea2255e65bb3c6305c"
+  },
+  {
+    "path": "docs/results/s5/val/unidepth_v2_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "2a1d37d05900a04e15169195255257ed001c0a8b0bf9ff54602f60dee7c30e42"
+  },
+  {
+    "path": "docs/results/s5/val/unidepth_v2_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "5d5b4255fc18cdb777ffce9090e7c4630e5a05362e3bb44817ee716cedf65f29"
+  },
+  {
+    "path": "docs/results/s5/val/vggt_omega_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "ba886a1b8f6007bcb5ec66b11608d6b1825980c4ec3406926fddc70aa7453a10"
+  },
+  {
+    "path": "docs/results/s5/val/vggt_omega_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "92c940d727f447e6960523fb5209b0c1235d8b78dfd15cf7bb50db436100cf4b"
+  },
+  {
+    "path": "docs/results/s5/val/vggt_omega_paired.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "336a59c11e5117e993a3c681d4447cc7438bef9931b02e98cc705c9e97e30b37"
+  },
+  {
+    "path": "docs/results/s5/val/vggt_omega_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "37bcf452ae1736af65f4bfbcb4c81e2487a0b8c0e121ed966aff88f2dac67cd2"
+  },
+  {
+    "path": "docs/results/s5/val/vggt_omega_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "db4dd47bdc5263dd935e85b42435cef9e69723aa727e7f3201276afff2dcd978"
+  },
+  {
+    "path": "docs/results/s5/vggt_omega_mini_depth.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "235d2bf801560329053db292a302c95c1bed1612408fc0419c6bb10a0a159c42"
+  },
+  {
+    "path": "docs/results/s5/vggt_omega_mini_localization.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "ee00518cf242045773c71bed73c5aeb0e73c9fbfcb0258d645769e74c7eb2044"
+  },
+  {
+    "path": "docs/results/s5/vggt_omega_mini_motion_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "86525fca98c085a0119628c2fc6484c06d28b0c088baf9833efe90d2ac270380"
+  },
+  {
+    "path": "docs/results/s5/vggt_omega_mini_pose.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "ccc64861b069b88a256d523beb8c0c57e2ce8e87f9c7b406947b9354939050b3"
+  },
+  {
+    "path": "docs/results/s5/vggt_omega_mini_scale_runtime.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "9953cc95e179890d84230035ad2e03cfd14c619a1cf41b2a1d07ebe6bb1757f6"
+  },
+  {
+    "path": "docs/results/s5/vggt_omega_mini_scales.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "db0170fbb1d0a910caac416758b90935a0c4209feb3e1d396ad0e921bbf9b96f"
+  },
+  {
+    "path": "docs/results/s5/vggt_omega_mini_unidepth_scale.md",
+    "ref": "yscdsw/s/s5",
+    "commit": "d172fa540377f7b5b7262a7334fbae4a2c0442c5",
+    "sha256": "0f61485acd7b1f24299c526a47640b8f2b19c67f928f71b59bd13b7e2e995bf2"
+  },
+  {
+    "path": "docs/results/s6/COMMANDS.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "f03a82b00d82133c56729122a4969495507e6b4a5208eceb039fb978ce9368fb"
+  },
+  {
+    "path": "docs/results/s6/README.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "cde9a7b11852df92727c95588c1221f8a4dd84bd6750a11fe0bb4b3adb117465"
+  },
+  {
+    "path": "docs/results/s6/summary_08.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "c5cbb36e930897a8ebd6fd9013de242fd6a9ef47f11cfce1b59336a8719f4112"
+  },
+  {
+    "path": "docs/results/s6/summary_all.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "187ad93a07d0bb75422b93f3c1139179c74f87fb206b07571613457b97286417"
+  },
+  {
+    "path": "docs/results/s6/summary_oracle.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "1ed7da948972373f8ad8840c55e2213424b646c88807c855e29f0d2722a29c9e"
+  },
+  {
+    "path": "docs/results/s6/transfer/306a8b6f9ff7ebd5e6a6d51d7f17d57240b7084421b62a78e9e154fca7975386/headline.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "a9df8b0aafa2857346e69f434fc760d6d7951914f2f117c32cdfdfe57acef932"
+  },
+  {
+    "path": "docs/results/s6/transfer/306a8b6f9ff7ebd5e6a6d51d7f17d57240b7084421b62a78e9e154fca7975386/summary.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "9e0fcebb2842c6d423e65e622691f1f136696259e812d8f7188c2e5a21b6c7f0"
+  },
+  {
+    "path": "docs/results/s6/transfer/4adde8d8f31f439664bc3a9c5e3a3e0bce2bd8f871485f792495abc4e26d455f/headline.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "e5b8022ba4ca18a4fa2761301d331053280e5d16f292211d0c99468550c32204"
+  },
+  {
+    "path": "docs/results/s6/transfer/4adde8d8f31f439664bc3a9c5e3a3e0bce2bd8f871485f792495abc4e26d455f/summary.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "e857940d17fdecfdf50bc9b85d00f382f7069ca44b88f588af67ed4e91649540"
+  },
+  {
+    "path": "docs/results/s6/transfer/7806f3547c50b9367f9ccd03fcf0a8084d2d4e89280e6f3ffa8cc26536b2262a/headline.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "816829c65386ad38ac735f1207fde011da065824df1f589d7180ecbb807b5cd1"
+  },
+  {
+    "path": "docs/results/s6/transfer/7806f3547c50b9367f9ccd03fcf0a8084d2d4e89280e6f3ffa8cc26536b2262a/summary.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "a74f44be315914b091a1cced17757d7a79134b6bb055d2acaaa59ead7e1b4e03"
+  },
+  {
+    "path": "docs/results/s6/transfer/c6144db630f09eb886195b817661df2739f8470b6b2c61ba966e6235e3e3b362/headline.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "628589062ca1d0e8da2a7fec12943670907ccac7631f37531c616ea777e82540"
+  },
+  {
+    "path": "docs/results/s6/transfer/c6144db630f09eb886195b817661df2739f8470b6b2c61ba966e6235e3e3b362/summary.md",
+    "ref": "yscdsw/s/s6",
+    "commit": "da4ff2f4206508dc48a70149afc7ac760049a4b8",
+    "sha256": "6fdd72d7f454f0c6bf6ec138a9c0f6fd911b4f616124c4abd110a108fc1a9f47"
+  },
+  {
+    "path": "docs/results/s7/COMMANDS.md",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "9596ac419aa88c2e8a2ba67d28891d356686f93418651378f380117c8ec8128e"
+  },
+  {
+    "path": "docs/results/s7/HANDBACK.md",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "c05d5fd7a77e8443fd0a90d827327f2f93387cd147666618af70b0805baaadef"
+  },
+  {
+    "path": "docs/results/s7/README.md",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "d8ef805befc31feb975b39a50e4cfa92234f96ee884afbacedc03eb882f9cd3b"
+  },
+  {
+    "path": "docs/results/s7/depth_1_vs_8frames.md",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "62227ec4308667e8bd89194e948225004921f15aa21a39555b418b32a605add8"
+  },
+  {
+    "path": "docs/results/s7/depth_by_range.md",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "5387dc1ab8be86ff83e1a317f6054cd38a6c2fc3ad51845828fbcf4087490fc0"
+  },
+  {
+    "path": "docs/results/s7/localization.md",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "c6d33c775a696ad0818667681b625f90ff4bde72574306194758987b957233ca"
+  },
+  {
+    "path": "docs/results/s7/localization_1_vs_8frames.md",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "c5da63b48bf469917c55ab78487a1c592f0da1fb3ce125e497b7aa67dce27d0e"
+  },
+  {
+    "path": "docs/results/s7/oneframe_provenance.json",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "99e45b7d2c2514e89440e66a7f8f5c14f9ef469a24a2f738bee4934031e08103"
+  },
+  {
+    "path": "docs/results/s7/provenance.json",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "60dfe87b73cb9352e53f779418ff045435649b6864e3012526838318166b47c7"
+  },
+  {
+    "path": "docs/results/s7/training_accounting.json",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "1ab4a1007bebb8d5c1e90814c231222cda939f26b74db946bed6efdb70bbb491"
+  },
+  {
+    "path": "docs/results/s8/FINAL2.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "ba803c25d7add4830cd7e5250810ab96ecef951da4b43f70dbb82613ac43f167"
+  },
+  {
+    "path": "docs/results/s8/OVERVIEW.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "5904509728dc1087a501a500e64fde2bb73c7104e6962b6d049108aa0000923d"
+  },
+  {
+    "path": "docs/results/s8/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "e00a9ebe76583f37aa4d437fde905656ad0c98a363c7e6bc14c0a80b2523d139"
+  },
+  {
+    "path": "docs/results/s8/val/04ceae2b162b4b15/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "8eec39c693d958cdec497275e9fce10ef91b75fc3d73c6bf8f6b3f9f5b6f2d0e"
+  },
+  {
+    "path": "docs/results/s8/val/04ceae2b162b4b15/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "72fc3c6513dc7448e90273aac307b91353b514a896342000d692f0faedebb3b5"
+  },
+  {
+    "path": "docs/results/s8/val/0944b1abc513ee94/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "6c1e6bcbc64119b96e2ceeacc6febbcc0be00d21d14f77077677ba6707840f22"
+  },
+  {
+    "path": "docs/results/s8/val/0944b1abc513ee94/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "c9cb426820cda2c2fc54aaea758ba20929b7086a27f3430ce815901e8f3788b8"
+  },
+  {
+    "path": "docs/results/s8/val/0bc4d8fa89b886c0/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "49072620b3b3844fefb1d2fa312b0ece68a2032b971e8c7d4b6a66082ba74160"
+  },
+  {
+    "path": "docs/results/s8/val/0bc4d8fa89b886c0/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "b150cfc96291e6f27cd503dab632d14c10772dc82a26792aa864f7ce3ad264b0"
+  },
+  {
+    "path": "docs/results/s8/val/0e170daad27278c3/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "b6ea5a4f62179be4b78c6c78d0d94bef0394ef686836d45b9641fdb4d4f44776"
+  },
+  {
+    "path": "docs/results/s8/val/0e170daad27278c3/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "ed9ec2ee66e548af3ad2a6f0b8c839d05fbd457fce39d11deec738d145cd16d3"
+  },
+  {
+    "path": "docs/results/s8/val/11134c5cb3f27756/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "c572705a47b01232b1ec8c1f2371bf9dd1efdbe4c9d6f7ff1a43d30dbfe96d1b"
+  },
+  {
+    "path": "docs/results/s8/val/11134c5cb3f27756/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "ee85cf5a2e1c3321ec3f69870a3c9c4ea0f9ccabba7ad873f8f30fc3d27773bf"
+  },
+  {
+    "path": "docs/results/s8/val/1cc4c07eae13242f/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "7b062d14f5a58cbfd0f95e50a779992feb51fea8506ca70bf8c0b0be0641c796"
+  },
+  {
+    "path": "docs/results/s8/val/1cc4c07eae13242f/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "4b4ea9392a7e04ddd2b6d2fa0f27854aaef0270d11186ccf3139c4bf5c720471"
+  },
+  {
+    "path": "docs/results/s8/val/20ca8813c24f5af2/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "b5ed42ec866e21c793dd9b310da3752cb5538e625131ca8488b69ceac9d3c0bf"
+  },
+  {
+    "path": "docs/results/s8/val/20ca8813c24f5af2/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "dcf5c70e6955c911a1b3e6caa2c9874f55a470bf22d12ead85232612eed95643"
+  },
+  {
+    "path": "docs/results/s8/val/2c8d59f9ffc4505e/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "062e319d62803bd4ca02c7599c12aa665b2df2cee03527ad984dc636fbc412dc"
+  },
+  {
+    "path": "docs/results/s8/val/2c8d59f9ffc4505e/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "2c953d07426ae4a8ddcfd69980c7d6df6f867c790304c3553c4082a29b7ce637"
+  },
+  {
+    "path": "docs/results/s8/val/30d343a02fba99d8/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "90ad3ef619fa7cb37c09197e9b237049386b5bc1417f80e4d1d7f902801ef058"
+  },
+  {
+    "path": "docs/results/s8/val/30d343a02fba99d8/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "6938743d4d17dd52ca8651b7d9f6d950c7b5fbef2e2d66e01a1f0639a3570368"
+  },
+  {
+    "path": "docs/results/s8/val/34cb21d026fee5d7/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "d0382a49d0602715ede76484f417cf502a61da5873a0eb514ce0344fdce6b074"
+  },
+  {
+    "path": "docs/results/s8/val/34cb21d026fee5d7/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "bf5f6f3b2453a6b15d31012786197ed08368f149adba9b55c3e0992c8b31e46f"
+  },
+  {
+    "path": "docs/results/s8/val/35e9cfac7ab5dbd3/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "39715a4c72433ec54c7abb8e0dedda4a6994cb6b5fca76320f12e92219946264"
+  },
+  {
+    "path": "docs/results/s8/val/35e9cfac7ab5dbd3/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "88d33538499017361ac72d8ce743ae741c3ecba00962a605edf588588d4ea463"
+  },
+  {
+    "path": "docs/results/s8/val/413f72f1c74425ff/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "7031b5885d4d172667dc834a63d9f4a3b68260ba3353829a0b127cd566789632"
+  },
+  {
+    "path": "docs/results/s8/val/413f72f1c74425ff/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "23564bb93dcffb4a1105182100eba79e5fa156b77133ed2bf53e3f1fb232eed2"
+  },
+  {
+    "path": "docs/results/s8/val/41c8329f63f878f4/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "d357359c3486af29b51ac981d59aca0900f88be99247ff2112e5d6e4daf2c1a7"
+  },
+  {
+    "path": "docs/results/s8/val/41c8329f63f878f4/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "272a49fca17320aa5dd3e56fda006988846e1a20ea8e8e35a61a12087946c546"
+  },
+  {
+    "path": "docs/results/s8/val/41ff3c03ae8c32d4/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "7796508d4170e62c0b40a11e921e5622e6d43f1a1a3ee92a13f04112a1a3bf50"
+  },
+  {
+    "path": "docs/results/s8/val/41ff3c03ae8c32d4/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "a0932e3c75d6faa16d542071e1e32c8aace7998de588dd7b478360947145b139"
+  },
+  {
+    "path": "docs/results/s8/val/468cd98eb3a9cacd/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "20318b0f1a4b9f920c8a20defd4e0833978b633934edd21f625b8b78e488fb99"
+  },
+  {
+    "path": "docs/results/s8/val/468cd98eb3a9cacd/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "39b6aba41f98b8ba1d0cf59a7fc4883522ae26f54763d3f12c73e7f42cbcce11"
+  },
+  {
+    "path": "docs/results/s8/val/4c008e4a72106622/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "af0cd678b98db7529adddde77fb6d5cefa70e4dda3c6f35282d8c9fdaaa52bbb"
+  },
+  {
+    "path": "docs/results/s8/val/4c008e4a72106622/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "15685fb1379afb217f8653d0b82adb31495dc4dc3cab592830f00432e84b6984"
+  },
+  {
+    "path": "docs/results/s8/val/5dc3893bc7bd0965/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "98417db41de791aa72e277aad132073de8b259574f97ae454bfdf8026a99d0f8"
+  },
+  {
+    "path": "docs/results/s8/val/5dc3893bc7bd0965/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "17d5d50002a10ebe8d8fb5c77d88474c0713853d8ae7a9b2541a4023c051f1d4"
+  },
+  {
+    "path": "docs/results/s8/val/63c7650c55c4782a/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "82dea3dfc661b944208ebf07352180379052b34e28103f80f81db51a5c3d8e95"
+  },
+  {
+    "path": "docs/results/s8/val/63c7650c55c4782a/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "18fcf674913fc714cbe6ef9c97e6b7818146b11ea8367eb0b70d6794e2e25873"
+  },
+  {
+    "path": "docs/results/s8/val/663fd949b51daeeb/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "9865ad0cc6399ec09594f5f7ee0115a43ee4262cdf5c6968bd408b034b1f0ffb"
+  },
+  {
+    "path": "docs/results/s8/val/663fd949b51daeeb/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "d5e65d2901976b38f1e0aa1a2156a498a5fda88ac809fb63b1b1239438cb585a"
+  },
+  {
+    "path": "docs/results/s8/val/6701c3afc5e2ddb0/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "a82fc51ff33dcab2175e47e9b7ea2c47a96509e7eda375ff4f52f7340ab02326"
+  },
+  {
+    "path": "docs/results/s8/val/6701c3afc5e2ddb0/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "3909e26c434e4a3fb3c76e2fd6f999852673726335b87fb0c77718d9f2c8a5e1"
+  },
+  {
+    "path": "docs/results/s8/val/6b466adf7d31c3d1/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "a31430136e2efb383cb52517acd19ceb08b3e403aa80c0a9083366e0ced10807"
+  },
+  {
+    "path": "docs/results/s8/val/6b466adf7d31c3d1/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "9207396ec8e78982732cc4eca478f06ef01a1d4eac297ee78235a6db9fe73746"
+  },
+  {
+    "path": "docs/results/s8/val/703fe238002910f7/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "200701e05e3b9673618e13443475c450b04d45791e841fea9b35bb53b8008b81"
+  },
+  {
+    "path": "docs/results/s8/val/703fe238002910f7/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "f9be216882986dce8d682d24a6650f3470ad6b67729729a5bd48db563e18abf9"
+  },
+  {
+    "path": "docs/results/s8/val/7a54505ff366b761/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "cc6de439a3c9cf6280f7b41419c432bf642c0e7fd423666262c011220bfedcec"
+  },
+  {
+    "path": "docs/results/s8/val/7a54505ff366b761/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "1ca0fd5327795922eadc8ea1cc2edcf238df3c5f0d501aa7f399cd96dfc170c5"
+  },
+  {
+    "path": "docs/results/s8/val/869148383cd1c489/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "24cb834f1517cb68088ec4c7185c60165d79aa807b27e63f29694cfa95c02bfa"
+  },
+  {
+    "path": "docs/results/s8/val/869148383cd1c489/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "fed70a4bd2537b498cf5cbfb89b64881071c571de1af85afa42eaddce4809de4"
+  },
+  {
+    "path": "docs/results/s8/val/87a2ca4ca7cfff01/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "41af0a5dbacd9ab0ac0ce6d1372c3ae257e7909f4618602e47014b63a79f089c"
+  },
+  {
+    "path": "docs/results/s8/val/87a2ca4ca7cfff01/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "fe6b074f3322f6993016096c061d8c5069be37f2ba4d87927a25a077c0b3ada7"
+  },
+  {
+    "path": "docs/results/s8/val/8e7b6168a0ea7ed1/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "71f4f2f477de3472c22cf0d504e5c6a33d4c514e49751e643183ca41998afcf1"
+  },
+  {
+    "path": "docs/results/s8/val/8e7b6168a0ea7ed1/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "897ddaa52cbcce08b39cc09973b65575ca3866e8777cd8f692f8ede41346ab8f"
+  },
+  {
+    "path": "docs/results/s8/val/904f4a84d7dc148d/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "17198f25a6500328abb962b2988052dfcb1ddba23bd3c3a78ef7ba8d3865909e"
+  },
+  {
+    "path": "docs/results/s8/val/904f4a84d7dc148d/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "884f50b7c8600e0b58d23d2eb5392bbe22053946545b1b766ebba8e0468280f4"
+  },
+  {
+    "path": "docs/results/s8/val/974a72b758e86177/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "f88ee409e11c3d3c2009c2e83cc195844c0fa1f50649cfb89a8e5d3ff0f436e5"
+  },
+  {
+    "path": "docs/results/s8/val/974a72b758e86177/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "b32f10415a0d2470a491961abd457c68df986836b228077b39a6b3f12be7a7ef"
+  },
+  {
+    "path": "docs/results/s8/val/9cb09aeac7469b6e/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "72d95d5f3b4348cc2137983e53de2664822e56f0d0068587044559fc8dae8cf8"
+  },
+  {
+    "path": "docs/results/s8/val/9cb09aeac7469b6e/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "b05d5094fe35aa97afd86c5f70bf24579d0d721b8c9ba7a39619bbf206499d4e"
+  },
+  {
+    "path": "docs/results/s8/val/9d26543e47d0a770/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "9052b861a81ea7d9eb027e037ad9a6775e9d5854599be1cec0752547c5fa6890"
+  },
+  {
+    "path": "docs/results/s8/val/9d26543e47d0a770/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "227803da8f54f96e194cbf4978012db93293165764ef2a7a85d7ded26fd07408"
+  },
+  {
+    "path": "docs/results/s8/val/a82ce31fe59f632b/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "ab661551c1fd8a174c49add8a5ed9274a6aa9c0dd027d87e02775eba34c5b03e"
+  },
+  {
+    "path": "docs/results/s8/val/a82ce31fe59f632b/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "8f3f6fb462312701bc81830c34eec0b0b626814f99228d71b4a9489cddccc2d3"
+  },
+  {
+    "path": "docs/results/s8/val/ac12ddf77910189e/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "85285580dcbc0013307e394471eb2d452faa055a5b39e4f3896f454d2903f365"
+  },
+  {
+    "path": "docs/results/s8/val/ac12ddf77910189e/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "19c8b8fcf7424b8bc7724bee2c1f35d8352ae464ac6c4d4dba88521c057763b9"
+  },
+  {
+    "path": "docs/results/s8/val/b6ece98be7d66711/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "b1fa6f851ff7d28a76e9c155ff7d37a3884040909605b3021b95429388e46474"
+  },
+  {
+    "path": "docs/results/s8/val/b6ece98be7d66711/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "777f2207dc93e5cd5114461dafd7d931c96a87c75f1588d0fe588b3bd4cf07ed"
+  },
+  {
+    "path": "docs/results/s8/val/c94767bb1d3b30fb/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "140ffda53ee6ce691d3a8295c7975506b671fd8edd78f7f2941c276a7a7b11b6"
+  },
+  {
+    "path": "docs/results/s8/val/c94767bb1d3b30fb/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "fb78fc0f8d011e686b96418d1a86d377bb5174e74ac29e2952ddbb176c1ee3b1"
+  },
+  {
+    "path": "docs/results/s8/val/cbe6a744f0aee7b4/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "2396b2c3016a28d9780a2abc65fca39860bf4025ba3f9a07f0a5eba2cd55aa3b"
+  },
+  {
+    "path": "docs/results/s8/val/cbe6a744f0aee7b4/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "8382029edfad754b2040884b49079b009f5d75ea06f3fc81f8e7b8ea00617955"
+  },
+  {
+    "path": "docs/results/s8/val/cd2b708cf1c93497/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "05528ad961386ab8a85fb4cd742288b290062133d378628649df2a2dd4c94927"
+  },
+  {
+    "path": "docs/results/s8/val/cd2b708cf1c93497/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "38f3e3d49e02d0f55ec73708b9b42e5bf07c4f1671225dbf43d71987d479a6e1"
+  },
+  {
+    "path": "docs/results/s8/val/d655d787165dcc0b/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "bbba035825490221017b682ee2f099657a8870da42310a4d07aeb87bb3f9dd18"
+  },
+  {
+    "path": "docs/results/s8/val/d655d787165dcc0b/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "7f81917720a67b87170b4c2b97265b4bcfc2492f908b8ac1de32a9df3c2c182c"
+  },
+  {
+    "path": "docs/results/s8/val/daba61214993b52d/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "64469704fe41104956baaa8ec5455b5bf2f1e9f4e91d5431ce7cc420e3c959d8"
+  },
+  {
+    "path": "docs/results/s8/val/daba61214993b52d/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "3249236418603bc86c717c0c8807e56e1d43322b4f31df804b562ac169a5d416"
+  },
+  {
+    "path": "docs/results/s8/val/e45d8a7b8bacd3ee/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "93c315b1a50e4a73f6ac19813833ceb543621333a25acf558a90a43f67f452f6"
+  },
+  {
+    "path": "docs/results/s8/val/e45d8a7b8bacd3ee/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "4f5a108c9671e859a2f0c1bc8a9cbda89aea6d2283239b0c89a99b100ebcaa1f"
+  },
+  {
+    "path": "docs/results/s8/val/e63816e743c51993/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "412df5698643158ff4a4ec8ba1aceb4c80877f335eddd0a90f6cb25e34f8472d"
+  },
+  {
+    "path": "docs/results/s8/val/e63816e743c51993/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "77df6af1a215b7534938a2b1009b0a28ca32d93a72197eaa9c619c8dd61567a2"
+  },
+  {
+    "path": "docs/results/s8/val/e98d17c5bd9a1028/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "30badd175fa6a157b7a88f3930596c83c00878068f444ddf94cc5afb8928d6f9"
+  },
+  {
+    "path": "docs/results/s8/val/e98d17c5bd9a1028/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "864c90852943e8ef61ded8738d0d596d81877438b71b8778278f9703ad6360cb"
+  },
+  {
+    "path": "docs/results/s8/val/ea266ea6fbb340b1/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "67e5f4269fbc707801c12da0e5be740310cd1a59338c1ba65ed61651b22a3b4b"
+  },
+  {
+    "path": "docs/results/s8/val/ea266ea6fbb340b1/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "8eb4f9a1a21721c42c5c69ec918167c847e3f5abc1752b56c0de968a8531bd4c"
+  },
+  {
+    "path": "docs/results/s8/val/ecd5962c3c07ef12/README.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "e6f2d993a79087a41a34691f06b322a97309f1dc58322a3cda768ad35bf36f7f"
+  },
+  {
+    "path": "docs/results/s8/val/ecd5962c3c07ef12/e5.md",
+    "ref": "yscdsw/s/s8",
+    "commit": "3210274e04290c6d4ee8184aaa6fc75d988ab67c",
+    "sha256": "cf0e0151c8b0338be2548fac9641d7968f2373cd2e43ac2142e06b08533e201a"
+  },
+  {
+    "path": "docs/results/s9/README.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "e356816630fd228ae1a3c2908c529658169659fb14f5126dba1d9ee92e3c595f"
+  },
+  {
+    "path": "docs/results/s9/val/final_budget_1/HANDBACK.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "e8933d57b8c7084d5e3c89143027c49bc68dc9078748ab534ce5fb98ad2359af"
+  },
+  {
+    "path": "docs/results/s9/val/final_budget_1/README.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "f70304a553621214605673cd3c3ea90d17dafa3f0e0db3fc8cffad889ba98855"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/README.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "59e2f68e5cbf66a83dab5dfe4d0facb56fe8d86543a8014b9ad9fc3538549a06"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/control_projection_followup.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "893892162ec27a27ce5f99f309c37ca7d705ea199d5d56b39f1acb388116ff19"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/exact_primary_tables.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "aed663b2149d032549a279e3bc1193a68efa887a26788e993f4608662e0330bf"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/README.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "de760d8bf09f80ce81e558eb6144b7e6693ab5f7e62931e589d2926242466275"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/exact_primary_tables.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "03837c7a7eb0459704c8353e9341f657e9bb289adb8bff67b8e3a7b38130f6c2"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/tables/vggt_blur_minus_mean/breakdowns.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "704b09ca87511d98727e078fadfbbe491c4dd5a1d5c9dd239cf49a472f32d1b4"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/tables/vggt_blur_minus_mean/table.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "2200daef553f47b5fae2d6d0857578d8ed1c70f2f9f6839302c1bc50a4327e24"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/tables/vggt_blur_minus_unmasked/breakdowns.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "9469ba5b5551cdd30232d3409e82b518d2521dc20f390b9c6a58545908e66185"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/tables/vggt_blur_minus_unmasked/table.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "2864ba1b21e68b4eb87929700104169e4f731bb9c173df63e57dbb0196277559"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/tables/vggt_mean_minus_unmasked/breakdowns.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "1bde8d89bf2f0d61c7a731db4afba188d24bbbfc2bbc2b7a3d2fe54e539db792"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/fill_sensitivity/tables/vggt_mean_minus_unmasked/table.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "d5c3ffae5f56b7c1f016c4312c318dd7126cf70f2852f5820609406c86fcfac1"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/ground_figures/README.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "f4d08dcb952b61120a17a4b83b0d60821a87af30a9b8a3536ee9f7472ca5aeba"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_det_all_blur/breakdowns.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "9469ba5b5551cdd30232d3409e82b518d2521dc20f390b9c6a58545908e66185"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_det_all_blur/table.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "2864ba1b21e68b4eb87929700104169e4f731bb9c173df63e57dbb0196277559"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_det_all_mean/breakdowns.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "4a2afe776be9828f93560b2eb199aaa7644893b4135643c668276c16f1f749f0"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_det_all_mean/table.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "74e4ce6ddba0dcd9ce9480fbf6f6900da4deadaa08d1ee1c2eb7ef0cef118078"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_det_ctx_mean/breakdowns.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "a6b31e7df46793d1b2e40d722af359ecfe5762f2ffa96478bc8689b6ffa9b941"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_det_ctx_mean/table.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "9df3e0036752f5efa1109ef1bca12a2500e89a3d9903b3cd7018084707dfe68e"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_oracle_ctx_mean/breakdowns.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "25fc5ff0e64d013da93118b63eae7a156da685a49cd983402cbbcfc6a4c00db6"
+  },
+  {
+    "path": "docs/results/s9/val/vggt_full_phase2/vggt_s9_oracle_ctx_mean/table.md",
+    "ref": "yscdsw/s/s9",
+    "commit": "4dbf37b61919ce8daa6d2ff1002382165539fb7f",
+    "sha256": "c73c0f2eac3f1f0b55228eb00768b3251f53ebadd611777bd80f44f1a715d9ec"
+  },
+  {
+    "path": "docs/results/s12/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "867e6296bc068a9807f191b508c44abc6079aa1c53025c0d58d6220636898ad3"
+  },
+  {
+    "path": "docs/results/s12/full_val_vggt_localization/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "85bc07cc9c8ea09573f6f541e09d4d206262a33d1d6871b1a25dab8c90e9f43d"
+  },
+  {
+    "path": "docs/results/s12/full_val_vggt_localization/full_s12_val_5b5a92f3e178_vggt_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "802ea26d08f181f9707bda7fd9206b049a86e8ae1f573a4699e459b7155e3316"
+  },
+  {
+    "path": "docs/results/s12/full_val_vggt_localization/full_s12_val_5b5a92f3e178_vggt_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "3e7264b03e1ed88e1eea0b973063de46e1c9dc1b82dad85cd0cefe694d2a8764"
+  },
+  {
+    "path": "docs/results/s12/full_val_vggt_localization/full_s12_val_5b5a92f3e178_vggt_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9d0fe8d579db94ff5494378931fbd9d3dba609bf12d6d405b5b7658fe3e02ceb"
+  },
+  {
+    "path": "docs/results/s12/full_val_vggt_localization/localization_s12_val_5b5a92f3e178_vggt_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c7273aa7b4c0e8972fc5880234bb3d41b9d797e001767d471aa705435ef5d32f"
+  },
+  {
+    "path": "docs/results/s12/full_val_vggt_localization/localization_s12_val_5b5a92f3e178_vggt_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "67c48ca325771b09f6eb3c66cdb8d6aa57fc75b705a9cbe215ea12eb260c0734"
+  },
+  {
+    "path": "docs/results/s12/full_val_vggt_localization/localization_s12_val_5b5a92f3e178_vggt_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1891ba5c21dd35895c146c8b9bf50de7870a9933fd5e198b67a45f5feb1777d8"
+  },
+  {
+    "path": "docs/results/s12/full_vggt_observations.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1123ab76f103f45a4ade44d6645d85e6a8344e191ebd8448df2b5a0774b405ce"
+  },
+  {
+    "path": "docs/results/s12/order/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "109276fabb7879c75c542567d054a0360ee2b72ad4e13dea8a58b6e14aa6ebb4"
+  },
+  {
+    "path": "docs/results/s12/order/cut3r/depth_order.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "7b20ea736aafab335e0bc58582bd522bed65cb11cae3ac8680b2f5c1525f60c2"
+  },
+  {
+    "path": "docs/results/s12/order/cut3r/localization_s12_val_a034d83617a3_cut3r_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "334125c4f7e5771c5d6b43b4b34c46e89763ecc2e16e1394393b4515910c696a"
+  },
+  {
+    "path": "docs/results/s12/order/cut3r/localization_s12_val_a034d83617a3_cut3r_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "96c0fb62db0767131a557301f85d0096dfc9c2fa261dda97bc1a8f323fbe1a85"
+  },
+  {
+    "path": "docs/results/s12/order/cut3r/localization_s12_val_a034d83617a3_cut3r_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "e645b141c02a3b6dbdbf3c42613d8e4fc072df8101dd4445f2a49efad6bab6fb"
+  },
+  {
+    "path": "docs/results/s12/order/cut3r/moving_order.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "0c5dcb411bd823a3e0ac511b1ed0604b8bfef1670e52f6408047b76e696cca09"
+  },
+  {
+    "path": "docs/results/s12/order/pi3/depth_order.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1ffe34a0ebf056d48107f1abbd845b238d70ee5b1b82659097643e21f07fb73e"
+  },
+  {
+    "path": "docs/results/s12/order/pi3/localization_s12_val_a034d83617a3_pi3_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "d75beb97ebf2edde4b6461b889f90460c9d64208ff432b94ef1e36bfcba161d4"
+  },
+  {
+    "path": "docs/results/s12/order/pi3/localization_s12_val_a034d83617a3_pi3_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "8a6151cab2770bf814e39799d6197366e317f39a539d1b145ceba95a4e38f59b"
+  },
+  {
+    "path": "docs/results/s12/order/pi3/localization_s12_val_a034d83617a3_pi3_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "999d681f3a5f4a15cb698d1db9e033864819123d68fc93ba48dfb1a32d259465"
+  },
+  {
+    "path": "docs/results/s12/order/pi3/moving_order.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "dfde788daa460e05c7a5a9aad8667b12ab4665fedc33ab9116a2e2b64a8e519c"
+  },
+  {
+    "path": "docs/results/s12/order/vggt/depth_order.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "576010e16e8cffa2293cee19bf00e95f81a2239ee3315fdef47dce5c7f7108df"
+  },
+  {
+    "path": "docs/results/s12/order/vggt/localization_s12_val_a034d83617a3_vggt_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "fe4973291f08f8df9e6ca04d71f078b1df09911eb8602413c813b4aefc269eaf"
+  },
+  {
+    "path": "docs/results/s12/order/vggt/localization_s12_val_a034d83617a3_vggt_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "a9ca5ad754e9ff6b5be0b43dc44316efd97f5f41c449169246d2b320d5e42a2d"
+  },
+  {
+    "path": "docs/results/s12/order/vggt/localization_s12_val_a034d83617a3_vggt_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1f8391e03d4a9cd918cccc8b7a318a50efffb292f334b1e73a363482dfa2cee1"
+  },
+  {
+    "path": "docs/results/s12/order/vggt/moving_order.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "79eada647951d6cf31b6e61c4186f61c7c62f35bf3d6a76abf861111ae991d70"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "056989a2cc9e2445cdaa03c6847b1e93006bcfeff939641a632e965d639fa5ce"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c352c09ff47b062927e721e8fe2496687e4511f34c97d70fcc1ff24ed7115b66"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/localization_s12_s2_cut3r_20e07268461b_lidar_center_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "cf2545cceccc29a3381e4f1646a2ad1acc44d49c04c2cf27624bc6b88103d465"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/localization_s12_s2_cut3r_20e07268461b_lidar_center_extent.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c1ccc1893f92882054988c9beecffffb5411dd994a979e3ff3b88c582f1b6998"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/localization_s12_s2_cut3r_20e07268461b_mono_depth.unidepth_v2_center_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "e0d11de6138ce780714be4ae3f08c77f881e921e876546f972a175c4531cd297"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/localization_s12_s2_cut3r_20e07268461b_mono_depth.unidepth_v2_center_extent.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "6c745af407cd427e5748e278de35c2bab378c8c1f07074564f445247befaf763"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/localization_s12_s2_cut3r_20e07268461b_mono_depth_focal_center_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "a071b4f3a30406a3af98d4e0c2842514347ec9702deec726f267e388cd865b84"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/localization_s12_s2_cut3r_20e07268461b_mono_depth_focal_center_extent.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c3b6f10041abb0a497ff722a10d8a4e607559df6c34f67fcfc66d19b778083eb"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/s12_s2_cut3r_20e07268461b_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "21a46c90d80efdf2c04c67f864e64cf5acb991d8429f6981de5ff025019d9a5f"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/s12_s2_cut3r_20e07268461b_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "fd15afdb5fad0eb17f9dec1e4366cf0c833e247e6273d17c10187a4a381eab72"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/cut3r/s12_s2_cut3r_20e07268461b_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "a66966cb43fc28bcff4a8a77cdcedede31132356f15041f8f96fdf1fd1c3b458"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "3a58679683004b4775dcd6d7e038d5900df61b1f1e9042a69285d35c8164c592"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/localization_s12_s2_pi3_42bb1e225997_lidar_center_q.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "6a564f8be3347eb1ded1cb9ec8c796e80ac59a9b3a5385d67a64680dbf072982"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/localization_s12_s2_pi3_42bb1e225997_lidar_surface_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "7a767b3aec55c0299106a8ce53fb0b1cb0007c07146f7669010c9eac0de7e0e8"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/localization_s12_s2_pi3_42bb1e225997_mono_depth.unidepth_v2_center_q.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "88cd46c7e554f0f85efdaf566175414ed3f16612b9f537fab84dc52266b7a29b"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/localization_s12_s2_pi3_42bb1e225997_mono_depth.unidepth_v2_surface_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "fd7539dd269376bb21b8e7ff9ace6ee791ff90ea26f426403abd5e4a81995d84"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/localization_s12_s2_pi3_42bb1e225997_mono_depth_focal_center_q.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "ae6b430636055455c4792685f69c9553fba026914029960939a8c5743a700599"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/localization_s12_s2_pi3_42bb1e225997_mono_depth_focal_surface_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "08d1efd8d3e97f180c50710ae9cc2a3bfc56e3fa5008f19c4b9fc2b5157f0fee"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/s12_s2_pi3_42bb1e225997_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "0bd4bbc9f7699b222402d287932445829c2dc696961c7b29502091dda35ee93b"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/s12_s2_pi3_42bb1e225997_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "dc4e038c8be3ac6c4952069c5d72f1160ec8bca242ca0a711d332cedae4b08cc"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/pi3/s12_s2_pi3_42bb1e225997_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "6e41c964f3dbd99d0b4563d1438a128aad07811b8427958d186a0c9ff2946189"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "e314b78bb2a13c18e2c3a02266ead20dc0f0d24f29c52e2a5d54326f33a62fca"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/localization_s12_s2_vggt_58870586a67a_lidar_center_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "208159cd4c88804897b1bcc2fdce4c66092b9dfeefb177404aa6ae26565619ac"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/localization_s12_s2_vggt_58870586a67a_lidar_surface_q.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c1d3fadc560688884e6eb0f8763b6bec6c248fcb5f60a62f16ad7f4fc497248c"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/localization_s12_s2_vggt_58870586a67a_mono_depth.unidepth_v2_center_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f5a6ba61769e092cb636de3489928e5a4ce197f7e0cc9ab228e58c440ceedbfe"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/localization_s12_s2_vggt_58870586a67a_mono_depth.unidepth_v2_surface_q.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "17b8acd33602fd0053acd24d5b17fa55f06c7807b456f4b3c4ba04d11eca7b53"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/localization_s12_s2_vggt_58870586a67a_mono_depth_focal_center_core.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "7000bb8f45b612683fe4c7b5465bc6791860eb085f5ae6934b06bcc0087f334d"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/localization_s12_s2_vggt_58870586a67a_mono_depth_focal_surface_q.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "a11d92edf1fff6ba864f086dc04cb0264e283ab08959ab25184346192ece01c2"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/s12_s2_vggt_58870586a67a_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c2f19fdf35dbbbe6cf7cbdb01109e754ccb533f8eaa69754aa712a24e807d5a2"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/s12_s2_vggt_58870586a67a_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "fb1e6162618cb1c7a87a19bca9100bdf070704c5888241346c85b740486b2058"
+  },
+  {
+    "path": "docs/results/s12/s2_selected/vggt/s12_s2_vggt_58870586a67a_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "e96e7fc7f50cec8ccf8593e82c45122c517587f87f9fa7713dd27566f6d31ee6"
+  },
+  {
+    "path": "docs/results/s12/val/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "4710ef77a4b9eab4131b4cab03e0b790c9267b92af6fa2109c2030d3f66e16ab"
+  },
+  {
+    "path": "docs/results/s12/val/SUMMARY.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "b7c691e8b3ee89f2eea96d2c07040a31e9f3915614beb44bbaaa587ddf10d3de"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "8f05989df74077d4414a4d451a0fb597749cc83738ddcb0d520dc523f503efb6"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/depth_val_57e87aa4f1ab_cut3r.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "23e3eacde67a8515b895fdea85a8d836130573fdb309262a5d8b12bad5eec99e"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/depth_val_a034d83617a3_cut3r.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c164c3d19f695103b132f68814963b65bd32cfb77d92e767c01deae9ac0fab4f"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/depth_val_e5b8b9bceec0_cut3r.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "54092b02d37730760bcade0d831b30597ceed48b178e36d1e00b190691a01b7f"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_57e87aa4f1ab_cut3r_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f816c847894b12df153ff59f9c083667ce8b58f9d77c0d6a541bd3f5da64d6cf"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_57e87aa4f1ab_cut3r_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "8d8e47fc551e91a0d9f883991c064ab28a21c4512b0c16d2efef215da8482f55"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_57e87aa4f1ab_cut3r_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "97eb44791b01caa279a02bd657db2d53c29cf01309e48eaa6abdd4d85f68a733"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_a034d83617a3_cut3r_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "39c799710934430e6ea334eefa21f4b9fc96ee885af4c97de62b92137ebc5cdc"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_a034d83617a3_cut3r_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "5cb86361597cda1cc86f0aff818e45325c8478846888a926a161f9faa4aca960"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_a034d83617a3_cut3r_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "388f35934f84cc9fe33b937f7afe13c67c19343ad97a903508c9d2d889e87937"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_e5b8b9bceec0_cut3r_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "a9b383c97b881c5898792a9f4f6ae398d9388e540b1678e868de3d9018b56ccb"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_e5b8b9bceec0_cut3r_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f0219b32010aaff025660bfaf60dda78a9d82a98a360df30291898efc9a34560"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/full_s12_val_e5b8b9bceec0_cut3r_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "4c72037b5a5ba9c42022e932a9319b1d1843698a19200b0f37bd276d571731e6"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_57e87aa4f1ab_cut3r_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1094fd368e0ea19258556012f8edbd29343f971c270fc9f5d548ba8e2da7562f"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_57e87aa4f1ab_cut3r_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "cb6d2ba20f26c99d1d25b04e5132c68496f7e39461cc0999be07b664af95db8a"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_57e87aa4f1ab_cut3r_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "6e308604280c01c3895c3144bf39c05b28056dd16784fc8f26cebb82e0a1b590"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_a034d83617a3_cut3r_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "7e92721de9fe341710467566aacf1aefe838a8fc400ac34458f67236800e8e0d"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_a034d83617a3_cut3r_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "0a75e556daedcdbbb52f2b7e0aef178482a7a9f72af2dcb77582426844f8dca6"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_a034d83617a3_cut3r_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "d6fa4e7c71695530f257c61212683c7cb484277293bb7af6d860b2df47dfebbc"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_e5b8b9bceec0_cut3r_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "5209c0237844ad165f4afba0e34420f75a8eca24482ac8b03234d8fe1b6ddfea"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_e5b8b9bceec0_cut3r_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "7a5d744a22bbfd63ae9fce0075057f941fcb80c5a399d1056ee760b2fdc5d8e6"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/localization_s12_val_e5b8b9bceec0_cut3r_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "919a65529cdedef11bde539b5548f897bf6c872d07449acd8dd83aa82dc65fdd"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/moving_cut3r_n1_cut3r_n8.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "30a01ddb62d27be052986e10458ef4bc9379fb3bba79ba48f6385107e50292ad"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/moving_cut3r_n1_cut3r_s2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "43b9e269a737b9db337ae520b6a74946360e7414d1fb5018f670ee1e20015c87"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/moving_cut3r_n1_cut3r_s4.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "12a1be8e2fe14f61fba4fbf881ad972db085f53948a60aed23c5181fefda215e"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/parallax_cut3r_n8_vs_cut3r_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "b44aed01c566c808409fef8678ca8e8dad7291606e38ee03827d57df38ee18a8"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/parallax_cut3r_s2_vs_cut3r_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "8118fe6370bfaf9ce968638a917d07e3380413b51127f8b3e58b96b93cb05797"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/parallax_cut3r_s4_vs_cut3r_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9e9aca065778c8f6f20f9b8296f53405e4623157f071c81577d20185259f6c13"
+  },
+  {
+    "path": "docs/results/s12/val/cut3r/pose.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f94bf3eee534c7b33e486687d4244567ad13747c37489be2c21e522be904abc7"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "0e577a23363cf641ef8a2ce6ced707efa02d9f34d4ec7628cd2caab23cf8b0b2"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/depth_val_a034d83617a3_pi3.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "3069f0a7818438e77cd59da3ecb2c8b2eacf8eeddd821cab28005917f722877f"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/depth_val_e5b8b9bceec0_pi3.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9af9305e4d539f5fe4ddb9a9ce28648a91155dd961ea243edbc318fb8420d19b"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/full_s12_val_a034d83617a3_pi3_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "cbb13c1b422fab8fd34cbe75ef746a0bd1f871f0265f475eb0afeabf905d237f"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/full_s12_val_a034d83617a3_pi3_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "4b3dd5e9e34ff655e9b6dc96d5273f44ad995df46114e0330709979fdfcff10e"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/full_s12_val_a034d83617a3_pi3_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "60412b874e7840aee91c63829b6fa6c661d7e9d7ba1bc4ee4bc06bc74ce99029"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/full_s12_val_e5b8b9bceec0_pi3_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "68e2032eae9d0c33d58f3a7b7666b5dba1b479d79d5a05dad0d85ed3f1a62225"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/full_s12_val_e5b8b9bceec0_pi3_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "46fec220cfad23f7b9fa825df8ec48df4343eb6db85faa90d72830052f7b484d"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/full_s12_val_e5b8b9bceec0_pi3_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "cd06751a9d3a4f06abec410766bc8ae9f78fd60efebf13270699d00a011b0ec7"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/localization_s12_val_a034d83617a3_pi3_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f57bfbb22c4cbbe70908a8061fad32dcf2f5565b52b2f440ef612d982e39a505"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/localization_s12_val_a034d83617a3_pi3_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9bf300ce93a8998329cc9bff114f429a5c2688da15dea02d3ba7a89acbbac876"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/localization_s12_val_a034d83617a3_pi3_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f955c069a3b4f68fb459c0e298a344054adb056c53e2462d05000272113c2d60"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/localization_s12_val_e5b8b9bceec0_pi3_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9d31f7175c62b19a06cd40ea57c87713d770ecd324d079bc6f12cd2ac2546c5b"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/localization_s12_val_e5b8b9bceec0_pi3_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c226ad142717330e7ef89f3c7c49c4858f33ec3a7045c89ba6a70ac74a1363de"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/localization_s12_val_e5b8b9bceec0_pi3_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c5cd1e0c918e92c6c57e4ce706035f3beebc441c4747742a8905f9afa197f536"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/moving_pi3_n1_pi3_n8.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "730248256101d8a95d87644ec0fc552c97e9c8f315496d9cf68fb4ad15d57bc0"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/moving_pi3_n1_pi3_s2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "ae4e484cfb61e2a5031724c896f5fe896582d72def107984dcf0e65752e25d3b"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/moving_pi3_n1_pi3_s4.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "6ed1973cf93001e9b0ad7035a0551874e061aec060cd8022348b24d1679d8de6"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/parallax_pi3_n8_vs_pi3_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f9954f3a3ea875fe5db0bfa1d35a42f1ffa9c806afb33787c71e4524acb89730"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/parallax_pi3_s2_vs_pi3_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "ee23b7b30881f54e61c6d58fb9b580b41ed81d5681a1a1a3aac86a6034710269"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/parallax_pi3_s4_vs_pi3_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "dbea9343c6307aa5e9179230a5539b76cb76dc25cbb407314abd7e3f85aaad45"
+  },
+  {
+    "path": "docs/results/s12/val/pi3/pose.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1b51364cef5fbca3b0f60882a1baf985f0fbfe8e85aeff043ee8c50c7970c95c"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/README.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "3d6db39a21c4f6352516f2eed7407e03687947480d6e351b42e5b9a56cc9d8ac"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/depth_val_57e87aa4f1ab_vggt.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "ac4a234cf3d75b6ff384f29ffcf5606401f8cac51b131cc10238ee2005bae6ae"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/depth_val_5b5a92f3e178_vggt.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "87f4dc0a4d5c1089c42cdd5d24088c1ce031c04bb7d06927b4bb03bdbf3c960f"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/depth_val_a034d83617a3_vggt.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "87f4dc0a4d5c1089c42cdd5d24088c1ce031c04bb7d06927b4bb03bdbf3c960f"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/depth_val_e5b8b9bceec0_vggt.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f44a58d27e69863b6ee70130c96f4b9d7b158396728a8fabae6a5c826b58b739"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_57e87aa4f1ab_vggt_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "0694e31416c19928a4cdde8eb9028fae7621e0231141431dff0594f52d48379d"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_57e87aa4f1ab_vggt_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "65abbc3573fb2a7f9f59ef782ff179c0db3dab88dcd72c9281b4e60ca94d2057"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_57e87aa4f1ab_vggt_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "ee416d17710d247ab0228dc498e47dcbe2db063f647afa76e7c5071b3d0115e0"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_5b5a92f3e178_vggt_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "bff4daf4abb70db01f2228520b7dc9156af1422932f7882ca0e51b7d9552f206"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_5b5a92f3e178_vggt_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "2e4cdba48f5c5c7f7f421def92bbdc4b30c648d630be755a668a43c178b4f222"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_5b5a92f3e178_vggt_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "def83bb3de6502a12d398d9db5399908266169a2f0370e51b4a7f93e9a7e4d79"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_a034d83617a3_vggt_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "5feebd84d0d18392f89acbda840c44f81dbe1dc3273337ab70aade3adc62c377"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_a034d83617a3_vggt_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9b4c78d94c01cc7dac977d5cdf843363935a31364715282bdfcf2bd5e3053985"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_a034d83617a3_vggt_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "52d9eb5ca646a97272a7f7e41e1fa21ab5c08b392751928a982c9890f7e0bc47"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_e5b8b9bceec0_vggt_lidar.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "e5ec5fbfd472acaa430b72dc6a45a5664f16b7a56e33ef9d23a9c356f3d70e66"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_e5b8b9bceec0_vggt_mono_depth.unidepth_v2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "443e60f989d39050fcc5398c0ef946905d5e5e94a5e8126435001ad68917dcf9"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/full_s12_val_e5b8b9bceec0_vggt_mono_depth_focal.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f42c95caf1ff0427e2af7b4b61e4a418cf922c0a0c878e5af3b030554e88507d"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_57e87aa4f1ab_vggt_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "5f56806ebdd849e62eb849aa461c8167e4ba95bc1a789a85102df211c5bddd20"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_57e87aa4f1ab_vggt_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "767ca498e03319a606ab907363777851d18bb3600a3bbe19f1f37edbef960124"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_57e87aa4f1ab_vggt_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "a0831e0233fd984edc1209832fa25780dfe41fb38db33558454ce50010aaacdd"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_5b5a92f3e178_vggt_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c7273aa7b4c0e8972fc5880234bb3d41b9d797e001767d471aa705435ef5d32f"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_5b5a92f3e178_vggt_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "67c48ca325771b09f6eb3c66cdb8d6aa57fc75b705a9cbe215ea12eb260c0734"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_5b5a92f3e178_vggt_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1891ba5c21dd35895c146c8b9bf50de7870a9933fd5e198b67a45f5feb1777d8"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_a034d83617a3_vggt_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "cbeedac001ffe026bbab91c5d075bea2e36cd32c0912c2835c87ec8403528c6b"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_a034d83617a3_vggt_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "d9a715c46fe7e788126294f48c79461995a47a0533f3d426d28efcdfe79b141a"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_a034d83617a3_vggt_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9234a9be041163d64fac1639d58b2859bc60ad3c02fe0fffed596deec69abe61"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_e5b8b9bceec0_vggt_lidar_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "240100ceb38f62fc61f50cd98b3afac32d32270da59bd08cf60069398cfa3d41"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_e5b8b9bceec0_vggt_mono_depth.unidepth_v2_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f75bca473da59aa3d002fb5e8a89a25a549b3e1fc66a79c43579cc5cabfe4f60"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/localization_s12_val_e5b8b9bceec0_vggt_mono_depth_focal_center_prior.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "2a7f0afe6306b4639d5c7c7934f5a29ecf9966b78b22321c9843f5c7d39dbbcf"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/moving_vggt_n1_vggt_n8.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "9cec9ddd86bd6f111707da59b79dbfaffea408ecfcfddca57b20a25fad36d202"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/moving_vggt_n1_vggt_s2.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "1d0218befd5e29a6290384f2a0707f441ab36bd092430b35edce4de70e10bd76"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/moving_vggt_n1_vggt_s4.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "d88497b3aea84ff34c19674963407c528e036ea50eef0696bc0c6ce5cd82f623"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/parallax_vggt_n8_vs_vggt_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "815fb2777d47a1fc750d00c99c6f0c7054217e10b564fc7af761abb9934de31a"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/parallax_vggt_s2_vs_vggt_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "133f7595454ad98152d3166b089d549b485b7ba2b67a50c0d3fc50042dc65537"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/parallax_vggt_s4_vs_vggt_n1.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "f2f86f939e07e502e8953a5a9aab5b068d31f759e057f898818d2bfa9ce28f7d"
+  },
+  {
+    "path": "docs/results/s12/val/vggt/pose.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "c3a97109e60ed57c291b88156c1be4e59ad7aa7897b520f90172d6e68a6228aa"
+  },
+  {
+    "path": "docs/results/s12/verification/cut_transfer_control.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "eda42b352ccdd3d4b39cfac7e81208d86ded0adc0dc4e15bdb74a6b906d5450b"
+  },
+  {
+    "path": "docs/results/s12/verification/full_input_readiness.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "53baf7eb1961ed10e282d9b2a98334f407d91a0d8d34720cf37bf6d7bded009a"
+  },
+  {
+    "path": "docs/results/s12/verification/gpu_pid_accounting_note.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "cc5786b74a7575b3eaeb52b526ee62af99e284401a3a178111e12999bd433455"
+  },
+  {
+    "path": "docs/results/s12/verification/s2_controls.md",
+    "ref": "yscdsw/s/s12",
+    "commit": "17280b678c652986ae91f5637c6200a0d43fe470",
+    "sha256": "01a2f42127ece3d58ee1e790f9692469a4cb077480d5bd7eb93ca34b4b0d5e58"
+  },
+  {
+    "path": "docs/results/s13/README.md",
+    "ref": "yscdsw/s/s13",
+    "commit": "0eaa4b2fc957042707971b2572284a36ce9dc9f5",
+    "sha256": "37a99e0b83530789dbb3c4ec025f092a3d1f0301682e29920181633c78dbf9ad"
+  },
+  {
+    "path": "docs/results/s14/README.md",
+    "ref": "yscdsw/s/s14",
+    "commit": "1c7aea0dddeed6519a547e38e1fa7e9ce3dd2bc1",
+    "sha256": "29f851278ff9d9a7895568ccf457496ded40e0664a1a16b0eac611b9341cc7c3"
+  },
+  {
+    "path": "docs/results/s15/README.md",
+    "ref": "yscdsw/s/s15",
+    "commit": "ade49e5f903b2e649781af7be3bee8781fabda01",
+    "sha256": "685ed5df6f3768746eb89bfb54831d2667547733e4d6854818a69ca8b46f18ad"
+  },
+  {
+    "path": "docs/results/s15/depth.md",
+    "ref": "yscdsw/s/s15",
+    "commit": "ade49e5f903b2e649781af7be3bee8781fabda01",
+    "sha256": "8d09a96c82c6012cd31f08a1966743f53cb335aa62b685d9d36a7abad1b0f858"
+  },
+  {
+    "path": "docs/results/s15/localization_identity.md",
+    "ref": "yscdsw/s/s15",
+    "commit": "ade49e5f903b2e649781af7be3bee8781fabda01",
+    "sha256": "65e5a9954829c3aa26d4e99275d94457990a9f59b4fac1b14d1f096f20f52166"
+  },
+  {
+    "path": "docs/results/s15/localization_s4.md",
+    "ref": "yscdsw/s/s15",
+    "commit": "ade49e5f903b2e649781af7be3bee8781fabda01",
+    "sha256": "9cec0200122a14f4720c6d8e57f31bbd18354e1eba3d10b1b9de8b84f2beb0a4"
+  },
+  {
+    "path": "docs/results/s12/s8/README.md",
+    "ref": "yscdsw/s/s12-s8",
+    "commit": "1e7efc9be95e6d3a05f27fd396b5b1a90e0e6ba9",
+    "sha256": "3b2b16e14871de1512a3d47a3fd8c5b114220c668f682dcbc859d284b6d72241"
+  },
+  {
+    "path": "docs/results/s12/s8/pi3/README.md",
+    "ref": "yscdsw/s/s12-s8",
+    "commit": "1e7efc9be95e6d3a05f27fd396b5b1a90e0e6ba9",
+    "sha256": "bf32ed757ca9611ab1fc8987225efc77dd7c294d032acc05b8ae928e0e9d5557"
+  },
+  {
+    "path": "docs/results/s12/s8/vggt/README.md",
+    "ref": "yscdsw/s/s12-s8",
+    "commit": "1e7efc9be95e6d3a05f27fd396b5b1a90e0e6ba9",
+    "sha256": "9be46c450730014e5259f0d452bcc316a4436587c235abf27cc3904d515403aa"
+  },
+  {
+    "path": "remote/runs/s14/config.json",
+    "ref": "yscdsw/s/s14 plus named NAS file",
+    "commit": "1c7aea0dddeed6519a547e38e1fa7e9ce3dd2bc1",
+    "remote_path": "$ROOT/cs543/runs/s14/config.json",
+    "dirty": "M docs/interfaces.md\n M geometry/recon_unidepth_v2.py",
+    "sha256": "5cc71f280072ec1827209e94b2a497fde14beb10a2dd22c141abb935f0ec9f1a"
+  },
+  {
+    "path": "remote/runs/s14/splits.json",
+    "ref": "yscdsw/s/s14 plus named NAS file",
+    "commit": "1c7aea0dddeed6519a547e38e1fa7e9ce3dd2bc1",
+    "remote_path": "$ROOT/cs543/runs/s14/splits.json",
+    "dirty": "M docs/interfaces.md\n M geometry/recon_unidepth_v2.py",
+    "sha256": "5596cb7571c222dab8667b7b2e4b92700eb377481a7c462ab2f8889e98e04cd5"
+  },
+  {
+    "path": "remote/runs/s14/report_inputs.json",
+    "ref": "yscdsw/s/s14 plus named NAS file",
+    "commit": "1c7aea0dddeed6519a547e38e1fa7e9ce3dd2bc1",
+    "remote_path": "$ROOT/cs543/runs/s14/report_inputs.json",
+    "dirty": "M docs/interfaces.md\n M geometry/recon_unidepth_v2.py",
+    "sha256": "5a3fd7f218bad6636c10139665a612df31742c11590e9fc13883d015805c0065"
+  },
+  {
+    "path": "remote/wt/s14/docs/results/s14/diagnosis.md",
+    "ref": "yscdsw/s/s14 plus named NAS file",
+    "commit": "1c7aea0dddeed6519a547e38e1fa7e9ce3dd2bc1",
+    "remote_path": "$ROOT/cs543/wt/s14/docs/results/s14/diagnosis.md",
+    "dirty": "M docs/interfaces.md\n M geometry/recon_unidepth_v2.py",
+    "sha256": "95298b400c55faecb9dfbd8fa5191ef328f237f56c4483d956d4835b57b6dba8"
+  },
+  {
+    "path": "remote/runs/g1/manifest.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/manifest.json",
+    "dirty": "",
+    "sha256": "bacb37888deb977dc20d9fe72a7e282b1fdc83371327ce7d19f86b5b8ac79774"
+  },
+  {
+    "path": "remote/runs/g1/kitti_data.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/kitti_data.json",
+    "dirty": "",
+    "sha256": "08e2e3da83a124e1d8b31f3af50fa2905164e517bfc4234aec2f53ad10e58ed9"
+  },
+  {
+    "path": "remote/runs/g1/final_2.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/final_2.json",
+    "dirty": "",
+    "sha256": "2c0337e391208bc87fc37b721c06f8de503e7aadc4d4ef7128114b74c5f76e85"
+  },
+  {
+    "path": "remote/runs/g1/source_traincal.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/source_traincal.json",
+    "dirty": "",
+    "sha256": "97598878047fc9e30c5238758ac9b7ff4f10b92d750e45120adb78bed7247202"
+  },
+  {
+    "path": "remote/runs/g1/source_700.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/source_700.json",
+    "dirty": "",
+    "sha256": "c99a463eba42381b563622f8bf94d435dc433a4733e3286bd34d15af1ce9dba8"
+  },
+  {
+    "path": "remote/runs/g1/heads/M3_CAM_BACK.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/heads/M3_CAM_BACK.json",
+    "dirty": "",
+    "sha256": "7de8a821e456877d6963baa08f02e72fe0a9e6f299542bf2e2a31ef4579ea1af"
+  },
+  {
+    "path": "remote/runs/g1/heads/M3_CAM_FRONT_LEFT.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/heads/M3_CAM_FRONT_LEFT.json",
+    "dirty": "",
+    "sha256": "4961518745cfebe7adaf6735831a8b925ea7a24b1022694709641a88b189f6e9"
+  },
+  {
+    "path": "remote/runs/g1/heads/M3_KITTI.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/heads/M3_KITTI.json",
+    "dirty": "",
+    "sha256": "267e2e42e0cb99f43143ad1bd71da05c6a3e9cfe3fde055f70183239faf04c46"
+  },
+  {
+    "path": "remote/runs/g1/cohorts/CAM_BACK_traincal.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/cohorts/CAM_BACK_traincal.json",
+    "dirty": "",
+    "sha256": "8db7ce057eab26613e6a1cca1c66a3b257eb82252e36f286d6d7bde1c13c7798"
+  },
+  {
+    "path": "remote/runs/g1/cohorts/CAM_BACK_val.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/cohorts/CAM_BACK_val.json",
+    "dirty": "",
+    "sha256": "b3fa95dc173614877aab24012a5a91ec7750367446f66d01dc147b54909196f4"
+  },
+  {
+    "path": "remote/runs/g1/cohorts/CAM_FRONT_LEFT_traincal.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/cohorts/CAM_FRONT_LEFT_traincal.json",
+    "dirty": "",
+    "sha256": "f75b6bd8ed9b0647efdf2dad4bb23d0af9cff7c07d10f0ceb9d6be11a9d8720b"
+  },
+  {
+    "path": "remote/runs/g1/cohorts/CAM_FRONT_LEFT_val.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/cohorts/CAM_FRONT_LEFT_val.json",
+    "dirty": "",
+    "sha256": "c8477b60b5fc8c512a24d04e232ca4e3e7302eb1531d9cc25441fbbb0a62bcd4"
+  },
+  {
+    "path": "remote/runs/g1/cohorts/KITTI_train.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/cohorts/KITTI_train.json",
+    "dirty": "",
+    "sha256": "9d17b961b9ff0d054c45a2590127912a3a644d99524a4559f3c97db2f5934e14"
+  },
+  {
+    "path": "remote/runs/g1/cohorts/KITTI_val.json",
+    "ref": "yscdsw/s/g1 plus named NAS file",
+    "commit": "403c1640ee3d7284f2d52213b91684b4b851f918",
+    "remote_path": "$ROOT/cs543/runs/g1/cohorts/KITTI_val.json",
+    "dirty": "",
+    "sha256": "699d9b27aaef809c2b8da2c9df8f3b66526a1c50166d8fa613d14fc654fb059b"
+  },
+  {
+    "path": "code/s10/geometry/lift.py",
+    "ref": "yscdsw/s/s10",
+    "commit": "c08bcbe52d29db5b87f0c4d2b934e7901a98df00",
+    "sha256": "cb68dd7ec1cb8e06604eae8f1e5db41c17e212aba8c714f964fe9130aa7c38d3"
+  },
+  {
+    "path": "code/s10/geometry/lift_head.py",
+    "ref": "yscdsw/s/s10",
+    "commit": "c08bcbe52d29db5b87f0c4d2b934e7901a98df00",
+    "sha256": "8de7155c98cb1b6fb8d818fd5475cab461ef432de9c2279b833a6a6e3aa3a730"
+  },
+  {
+    "path": "code/s7/training/common.py",
+    "ref": "yscdsw/s/s7",
+    "commit": "0d0994f7c08f2380be0caa22e6cca434aa16cd8a",
+    "sha256": "5dde6f993a12f3196c691385bdfe40758ed60b97a679b1fe4c99dfeda43f4c7b"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/AUDIT.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "78b4cf0570220d2a148983d126a61f7c0d88d03549d325e4903c7272e80563ad",
+    "repository_path": "docs/results/s16/AUDIT.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/PROTOCOL.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "43fca3b0ae9e94879f3ad79f0015d369c4d7087cf06d606732a7fff4a1b845fa",
+    "repository_path": "docs/results/s16/PROTOCOL.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/README.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "ab0c69777bb8849123c702ed6e1384c6dc86e47df2df48e2517ba508d151f2d5",
+    "repository_path": "docs/results/s16/README.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/checkpoints.json",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "d6af9d3d044312134dfdf2b8471d76b1ffcd80db136e84d2d0de89909e7aff24",
+    "repository_path": "docs/results/s16/checkpoints.json"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/depth_traincal.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "987c085d27015f575c16c88ef68301ce4df7585ae4de25eb176cce8a5bdd1e0d",
+    "repository_path": "docs/results/s16/depth_traincal.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/depth_val.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "e9c9c2e15e699852800ffec5e41e51f5af99f8287f59c1886f5320b16b9ab5a4",
+    "repository_path": "docs/results/s16/depth_val.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/final_tables.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "a1ec4465aabbf8f02705033768bb96f94e75590788738b6c33d1e555b6a74dd7",
+    "repository_path": "docs/results/s16/final_tables.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/kitti_table.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "dec1fe86dd7d11c39457d3800ea35628540d262e4038c71b67029a56d06ce3b6",
+    "repository_path": "docs/results/s16/kitti_table.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/selection.json",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "76821cca1a65d9f9517afd72f36eb2f9c475488a16d6b3bbc48dd995a777c3b3",
+    "repository_path": "docs/results/s16/selection.json"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/traincal_table.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "aa9ece767a75beb41dfd1ff9c65018dd2ce57ad3346920f6fe7db16a8580f99f",
+    "repository_path": "docs/results/s16/traincal_table.md"
+  },
+  {
+    "path": "history/pass4/docs/results/s16/val_table.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "5fa797c48ce0f5f36a8129d7a805083b76f77ffd",
+    "sha256": "3a35f40e1e04e68720d42b42ecca31cd1486d2bb2990af839b274b277928efe4",
+    "repository_path": "docs/results/s16/val_table.md"
+  },
+  {
+    "path": "remote/runs/s10/producer_replay/detector_config.json",
+    "ref": "frozen S3 calibration replay",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "992e773721769e6dc6602cf6f91ec5c1648ab9e262ae598055e09c37c39ff002",
+    "remote_path": "$ROOT/cs543/runs/s10/producer_replay/detector_config.json",
+    "configuration_sha_verified_against": "docs/results/s3/tables/calibration_traincal.md"
+  },
+  {
+    "path": "rows/v6/vggt.csv.gz",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/vggt_lidar__center_prior.csv",
+    "sha256": "06b761f789df822c246c1ddf427df52fc8b588e25066af0d740cd83b93581a91",
+    "raw_sha256": "844cf4f771b0c9cfe2ecbc75bfa5e0152de1da4edbd2cf9dc0a1cbb8c1f8bf3e"
+  },
+  {
+    "path": "rows/v6/cut3r.csv.gz",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/cut3r_lidar__center_prior.csv",
+    "sha256": "6a7e648fef05abfc3f48e107ec4dd901e48416016a4f0974443d25e469466e52",
+    "raw_sha256": "c5c350da86e40852302294a5fcb16e96e0e73965f61fe17ccb0509082b74f8f9"
+  },
+  {
+    "path": "rows/v6/mast3r.csv.gz",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/mast3r_lidar__center_prior.csv",
+    "sha256": "20f25a2fe6185f5f173c4445ee1e23f971fc212cac5afb0c54bf1052d2d6d48e",
+    "raw_sha256": "15cd0c45a6db07074af02976aba2b203a80a5f06ac1ed570b80d3f4d144a44b1"
+  },
+  {
+    "path": "rows/v6/monst3r.csv.gz",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/monst3r_lidar__center_prior.csv",
+    "sha256": "cc1df6f7443db9b79f3265a91e1f6a18efe7a6b78908ed1854e4171cce51c2cc",
+    "raw_sha256": "fa93434a4da02e979b24508f0402054f71b3910f6fe2e26e4814227ae05a8ed4"
+  },
+  {
+    "path": "rows/v6/pi3.csv.gz",
+    "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_pi3_2887_20261211T211802_cpu/pi3_lidar__center_prior.csv",
+    "sha256": "8341cf21ff40bbeefb089faf3e29a09f01fae1deda54113f93a4655c322f68a1",
+    "raw_sha256": "153fae97b674e3055a0252c02534f0f5f1e05e1a73cc5a308e9d560f520fcd0a"
+  },
+  {
+    "path": "rows/v6/vggt_omega.csv.gz",
+    "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_vggt_omega_2887_20261211T214507_cpu/vggt_omega_lidar__center_prior.csv",
+    "sha256": "9900b9e12166364d2e7dc80b3879b83c0611a60f2a82e2aa76abf38b5421ada3",
+    "raw_sha256": "e5ad523565c9d2b1b9526340a0b94dc4c28d51cf978db5615b7ce65946edd440"
+  },
+  {
+    "path": "rows/v6/mapanything.csv.gz",
+    "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_mapanything_2887_20261211T221314_cpu/mapanything_lidar__center_prior.csv",
+    "sha256": "b53f0612791fb5681009d7e0e6d5ac3e4723430e2774787ab8c41694a51568de",
+    "raw_sha256": "4e8564a2d1620beded20b18792156907a6ddbd8f112553bb4cbee94e1aa55a24"
+  },
+  {
+    "path": "rows/v6/unidepth_v2.csv.gz",
+    "commit": "3bcc7caa8c17454dbb6f008763ee72ffe094022e",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/runs/s5/val_root/outputs/eval/oracle_gt/rows/val_unidepth_v2_2887_20261211T204909_cpu/unidepth_v2_native__center_prior.csv",
+    "sha256": "b16453b01b5a3ec978e711bf982a870dd84191ca6e617b67515189c788970d2e",
+    "raw_sha256": "679f41e747b3df71124aba9af6accce708ddb8ce40d0f9dc31b101f82a701d43"
+  },
+  {
+    "path": "rows/v6/lidar_oracle.csv.gz",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "ref": "immutable full-val reporting CSV",
+    "remote_path": "$ROOT/cs543/root/outputs/val/eval/oracle_gt/rows/localization_scales_val_2887_20261211T202426/lidar_oracle_native__center_prior.csv",
+    "sha256": "8ecb173a9a8db0e14e41463b5c98120ddb8bc6ba1ac10ab5c6aab5ab3b8b59e8",
+    "raw_sha256": "7a208f03e3cd8ca4d75bc21907b5325b7504c88000a1e0672ebbb7bf7cdfbb0f"
+  },
+  {
+    "path": "rows/v6/val_cohort.json",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "ref": "S1 fixed full-val list projection",
+    "repository_path": "datasets/lists/val.json",
+    "original_sha256": "c7f3f1f37193aa0aac2efdf1740bea0d95eb929efc0c5c18b67800f616faf163",
+    "sha256": "2e57a62c561dd1421907190497aea695c4291c41ac765ffd428d9e7b5aac21a0"
+  },
+  {
+    "path": "derived/v6/kitti_train_counts.json",
+    "commit": "7086039",
+    "sha256": "29c8b80d5303530242c7b124891351dc4ffa4914a1be3a5709afde44ba5acd6b",
+    "ref": "read-only count of existing KITTI training feature-cache class labels"
+  },
+  {
+    "path": "rows/v6/teammate_errors_per_object.csv.gz",
+    "commit": "ac5b0ac4f0afd22e0ef5881d187f489b7887b685",
+    "ref": "user-supplied full-val export; source revision declared in export README",
+    "sha256": "ff3cbddc19b527238e3b6694d30b0929a58e64cd8dde25d5f284cf11724efc0f",
+    "raw_sha256": "1824c26ffee9c9ce854b83c86fc9d32a0a8ffc25d15ee9f4a6e75d1579acac00",
+    "origin": "D:\\Research\\shared\\runs\\cs543-ff3d\\teammate\\errors_per_object.csv"
+  },
+  {
+    "path": "rows/v6/README_teammate_data.txt",
+    "commit": "ac5b0ac4f0afd22e0ef5881d187f489b7887b685",
+    "ref": "user-supplied full-val export; source revision declared in export README",
+    "sha256": "925ef1f15c9f09efc0bca083deaa8ed0fae74b2b4d285b37e65a884d2afa32ff",
+    "raw_sha256": "925ef1f15c9f09efc0bca083deaa8ed0fae74b2b4d285b37e65a884d2afa32ff",
+    "origin": "D:\\Research\\shared\\runs\\cs543-ff3d\\teammate\\README_data.txt"
+  },
+  {
+    "path": "docs/results/s10/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "f738567e60d6c5e7974dfb739e7a77c6b607d42be83252036d4e9f04e6c87ce6"
+  },
+  {
+    "path": "docs/results/s10/budget/A_lidar.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "8959f1cdccc848cb2df7e1829de31cbdd8993c7c61dc063ed862b4e539b6a21f"
+  },
+  {
+    "path": "docs/results/s10/budget/A_lidar5.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "827cd3ff0064671e304695f1ec9eaa07efe50fcfcf0bb77053a96ec48063cabb"
+  },
+  {
+    "path": "docs/results/s10/budget/A_pairs.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "3248504d54912689fb058feeb2f4c538d0d088d1c241d471caf965255db13d9e"
+  },
+  {
+    "path": "docs/results/s10/budget/A_split.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "89c4a14d6bba3973a4feab0ed7281d98acc6a9d7126c6917de13b78e109fd222"
+  },
+  {
+    "path": "docs/results/s10/budget/A_tail.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "a09dfa166b7f2d6643ee69525fa0903cb31097f62486d24f5aaf065d911f826d"
+  },
+  {
+    "path": "docs/results/s10/budget/A_truth.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "6f920cd1fb411ecc76cf41a40c241f13cfee828aae17b9d067d2435fc9fadea3"
+  },
+  {
+    "path": "docs/results/s10/budget/B_appearance.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "9a0d728d05dc1404cf8ae48f2f029cb9225f83218021c3aea503385f91c59f47"
+  },
+  {
+    "path": "docs/results/s10/budget/B_multisource.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "e252660737d4357698a284b763f7303dd2b9015b427f4c4fa1528803b31b273b"
+  },
+  {
+    "path": "docs/results/s10/budget/C_end_to_end.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "0b191a04e83256bc30045f67458d5160cb5e5c8ee9403c1a36a607d022efa7ad"
+  },
+  {
+    "path": "docs/results/s10/budget/C_metric/s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "aeab04be97bc97291796468ff1e86d852e8fce63879098f5f60e2b30f7cde606"
+  },
+  {
+    "path": "docs/results/s10/budget/C_shape/s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "fcda02266ca7e4bc0104a3d50c7669f834b3e7f2124a3f4fe076b2a452262ebf"
+  },
+  {
+    "path": "docs/results/s10/budget/C_unidepth_ft.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "e2b6eecf0b991a558013031cd0dddf5cd9814da650878f8cef4767e2192ffbd1"
+  },
+  {
+    "path": "docs/results/s10/budget/D_zs_plus_ft.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "0c2442ee94b5c40993fbc0f81cc20e07c5a73cbe71f407639c1e2ffb7f617cf6"
+  },
+  {
+    "path": "docs/results/s10/budget/D_zs_plus_ft.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "4d09445fce983487146f82da50f3c6755bffce70c5da284984609e5361d63de5"
+  },
+  {
+    "path": "docs/results/s10/budget/E_mini_exclusion.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "093576d5a88d52d9e9145166de8b0d700c2186c023508d47e884393cf1ecfc2e"
+  },
+  {
+    "path": "docs/results/s10/budget/E_mini_exclusion.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "975f3a22f35c073dc5b3c4c98133f48140a70fefe4bc01d5781943271b778e0e"
+  },
+  {
+    "path": "docs/results/s10/budget/F_fair_detector.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "d4f7d436146f1187d2f4e84c26b6b7d5554d0b2ebda20e1ea575b7145b2cba78"
+  },
+  {
+    "path": "docs/results/s10/budget/F_fair_detector.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "f37a328955953f73bebfdb1bca2b8ea080bae98ce605ba8fc75e3c26844b7aaa"
+  },
+  {
+    "path": "docs/results/s10/budget/F_precision_recall.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "0f92ac5e1607cf0afe0cd2ebc06376e357e4cfc10a8e225049a3feab068af93e"
+  },
+  {
+    "path": "docs/results/s10/budget/F_precision_recall.pdf",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "ebc8bc5411edb75be3e4de5aad85d5ac8e2758fa16fa6a7832bb0ea4b18fdaa2"
+  },
+  {
+    "path": "docs/results/s10/budget/G_confidence_head.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "322992a852586b257f9e95ea53f4e228501e70584697c06a7c7e850fdcd7e383"
+  },
+  {
+    "path": "docs/results/s10/budget/G_confidence_head.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "9854fbbe17612270cb6206422de20c4599d1eb244525d986b385029aaf30ea7f"
+  },
+  {
+    "path": "docs/results/s10/budget/G_precision_recall.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "76acba548dd9c44d964dd98efdd0cb0d8d3c76b4da6ec6981afc2c1006af744f"
+  },
+  {
+    "path": "docs/results/s10/budget/G_precision_recall.pdf",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "0b98f5018533cb2ac1f5bd93739a05834b09012ca7c5dd8935f60c643c7183be"
+  },
+  {
+    "path": "docs/results/s10/budget/H_end_to_end_scaled.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "72e49257ba8ef8a99dc802d236f06f54d46bdf36a5897b9a67422d29cec66d08"
+  },
+  {
+    "path": "docs/results/s10/budget/H_end_to_end_scaled.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "31af072c784fa897a7ab34296b7bc3b9e36dca95fe6a7d025903973ae82c2cd7"
+  },
+  {
+    "path": "docs/results/s10/budget/H_precision_recall.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "d5b9f7f01bdb556f40a2d600e42de0b2af9904bb9175dbcacb92051f3ab9a4ae"
+  },
+  {
+    "path": "docs/results/s10/budget/H_precision_recall.pdf",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "edd9b9f83bf26e759648c0187089888de003234131f7589d7e3a299bfd41dfc9"
+  },
+  {
+    "path": "docs/results/s10/budget/M_H_threshold_precision_recall.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "98e883bf122cfece127500b6a00ed9f438a6de3ce02b22cb5418cfe5266be3d8"
+  },
+  {
+    "path": "docs/results/s10/budget/M_H_threshold_precision_recall.pdf",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "e0fa68a05a6c45094f8a7d93c47bdeb6141a0e898d333f941e041944161fd7eb"
+  },
+  {
+    "path": "docs/results/s10/budget/M_curve.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "6358d6578b991aab86b8716f833a24725d74c2b58c93ce0eb91fc73f67f0f609"
+  },
+  {
+    "path": "docs/results/s10/budget/M_metric3d_backbone.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "26fa6f4fd32c942b2ff3bee0dda3982f3375e71a399a04579ad63e3175e7f381"
+  },
+  {
+    "path": "docs/results/s10/budget/M_precision_recall.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "57921c0c78382d4111a9dea7b3545d401e809b28cd76ff10a834b10e216d20e5"
+  },
+  {
+    "path": "docs/results/s10/budget/M_precision_recall.pdf",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "8e5d9252b60648eefd157e883fa83ae10bc2956877805d04665560320098c6c8"
+  },
+  {
+    "path": "docs/results/s10/budget/M_stage_A.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "7551c03b85718b3da971933da0b0af86321316fb419544c941a6554f5d4a439c"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/lidar_oracle/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "c50eec0e51b5d23ab7081a41df3881f8ceb3195cd7196bb529a7ca1bd544b569"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/lidar_oracle/native_detector_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "2bf2aa427fc63315d5489210e7bad6caa690dcc81f905ccef4f0c31d54921c9d"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/lidar_oracle/native_oracle_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "8ff723eb9a0849a8a0a1c75b39fa965b9abae88210e5d4bf570617afc3ded598"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/lidar_oracle/producer_replay_provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "78f3975c5636265592227aacf3a07b7f4bd1326e75fdcc903795bed793f1f7a4"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/lidar_oracle/provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "73c188ba57b88d818bccad78ce9e21638aa021df7c44cb7b909a2fb65d36d255"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/native_oracle_early/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "c58b969ffbfe6919407645778209362154830780708b9f3bd95a098485ca2f17"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/native_oracle_early/provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "f5fa8add64e195604e37c3d3387b94f0d2c62f1403d5cd1d2b3ee07c403599c3"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/native_oracle_early/s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "78932394759e9ae9d7cb27bc423f4209b30e6c4d6f4049713c8920fb3b091c60"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/pi3/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "4a6d3f166a97fc2fd121fc1f772980a33886c162cd6e6d8e4be0cc7b576bb72a"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/pi3/lidar_detector_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "3de2f06188b9aec97e313f42729fc13394385669cee98c836c3d3eab10b0a535"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/pi3/lidar_oracle_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "58008981c62df51d9a06a98d31f6dc5fa4058a23de0569e65d41377fff6dbf13"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/pi3/mono_depth.unidepth_v2_detector_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "fbb03a911876e5027d8def784c669dabed7b3922fba9076b8619332bd5c9f787"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/pi3/mono_depth.unidepth_v2_oracle_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "cf73ffc733daac2ae390ec893bf9b6e7e122f9180892ac313f857b9aed037a48"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/pi3/producer_replay_provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "78f3975c5636265592227aacf3a07b7f4bd1326e75fdcc903795bed793f1f7a4"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/pi3/provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "670a60563a81061c56ddb48f255493f361ef13eb4c85390104d3c096202a244e"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_curve/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "118d07d0ff1ee47310c8515b0ee7f0028f7f79472f71b13875454af816f88841"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_curve/n150_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "701b70e6f4c35b67112b0586224b839f7e18456af5e53bb0d92cf545cc924bac"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_curve/n700_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "037b190419dbce932241ac8f0af28dc3b94dea639262ccd3bc45daa5a5de869e"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_v2/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "9f002c3dac7419315f5e978f603361f594f4cac1a6b5168d935b688d0dc29a35"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_v2/native_detector_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "665e118a1a646f445f83364a9591a2d9c1dadef54909d3a1aaa0a061b8b85f42"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_v2/native_oracle_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "78932394759e9ae9d7cb27bc423f4209b30e6c4d6f4049713c8920fb3b091c60"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_v2/producer_replay_provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "78f3975c5636265592227aacf3a07b7f4bd1326e75fdcc903795bed793f1f7a4"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/unidepth_v2/provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "ac593b00c2ace87d8bfe25dbe74f55af387cf94579b84ac2ce450295cafd0f96"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/vggt/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "15939a35479d8b67503af8573a47a61eba4aa7184af99fe4b14661e2f60eb19d"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/vggt/lidar_detector_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "ea7f14481ebe83586358c07b40fc93c09d8f04b7da30dbd43cf839f8ab9c67d8"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/vggt/lidar_oracle_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "89b30abf59c63f683b46405d553266518f9ea3e63c69064fb2c30364ad5dc598"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/vggt/mono_depth.unidepth_v2_detector_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "6c8b7bc807c3d5d68b3d2b452558d498cbe1f0d50282949fee0e6195ea16305a"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/vggt/mono_depth.unidepth_v2_oracle_s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "30f08c478b3290aaee839a076cf57c8f6123408653ba6030481ddb0d2fd280c8"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/vggt/producer_replay_provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "78f3975c5636265592227aacf3a07b7f4bd1326e75fdcc903795bed793f1f7a4"
+  },
+  {
+    "path": "docs/results/s10/detector_transfer/vggt/provenance.json",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "1b98dec4f12049ca08f359c894837335552691fac4a188a7ce39a42ec0887834"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/README.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "5064a778db661636a32829d1e0a6eeeb33c6b261143a1aa8be3f1555a96089ab"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/n010.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "16f87343755089c6d323301c3387770a58e6d2fa6c388d96f472a63da5131907"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/n030.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "cb1b44068e7dc14298bb7c97b1499fc4e3207dbcb6d973eff5019be0e84b9f52"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/n075.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "72b4b42d77084d8402bb2daf0b94571f1ddd790b287f2c19b1e6843864e1fb89"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/n150.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "4d1edfbb20a3f926f47565afd0cc3314c09ea0bf10a9783cdf3db569c52ed0da"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/n300.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "d85804f5c9582d06d9a5d32bee19b5075cccfc1035e0b42a730af20f2b2f1f4e"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/n700.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "3cfc71e58a336d411989b85167544aedc61f6a8a9a28c89130c1526e87de23be"
+  },
+  {
+    "path": "docs/results/s10/learning_curve/paired_budget_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "a2c6ce7c2ba183b60313613749dda951747214c3c1a26b6da884a25bde04eb52"
+  },
+  {
+    "path": "docs/results/s10/priority/lidar_oracle/headline.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "aefbb6af9513a1662ab256885ab5ecfc0750e28f6d3af9a3922672458ae63a3e"
+  },
+  {
+    "path": "docs/results/s10/priority/lidar_oracle/s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "7358720fec247de18709ba90f9155c32b5e09cb904a6946b206d605da1afe6d3"
+  },
+  {
+    "path": "docs/results/s10/priority/lidar_oracle/tables.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "a23615ee15d8bef6d1a4c6c6a9a914dac07005c5c02a8d414949d9a22d63cb21"
+  },
+  {
+    "path": "docs/results/s10/priority/pi3/headline.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "54b934cc6aab8b95c969dc137c2565047828fb61c7e201c602d8bf10d1122755"
+  },
+  {
+    "path": "docs/results/s10/priority/pi3/s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "206eaa4d9d675559606d749671eaf69b1d73796f928edde8391a2cb01e5eb36e"
+  },
+  {
+    "path": "docs/results/s10/priority/pi3/tables.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "7215546377c2827072e9eef85679e29eb4e644de466ac5aa166af13cbbb1c937"
+  },
+  {
+    "path": "docs/results/s10/priority/unidepth_v2/headline.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "f571bdc6a17a02d682e7006a4ec091cc274e06d1921493d062b6e08786eeab31"
+  },
+  {
+    "path": "docs/results/s10/priority/unidepth_v2/s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "a240c026793b2118053033b97fc64f4eeea9586ce92e79c8b7992b4401db3108"
+  },
+  {
+    "path": "docs/results/s10/priority/unidepth_v2/tables.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "a2588df781a83cccc4ed058c34a3199f1b1fa17bd387adace15245010a66a45c"
+  },
+  {
+    "path": "docs/results/s10/priority/vggt/headline.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "94f7205ad5f21a686ee011a3047c8cfcd45c97a12aaf073defd642941f46e925"
+  },
+  {
+    "path": "docs/results/s10/priority/vggt/s4_comparison.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "4d19d501e40b542dd512011cc3a2b68eab8a137d354ba8d92ad342e904427b5a"
+  },
+  {
+    "path": "docs/results/s10/priority/vggt/tables.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "dfb2bcf540c8df38993e9834c848d10103602eb0ac5fed0d02ef02025646fb47"
+  },
+  {
+    "path": "docs/results/s10/source_matrix/headline.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "ad2b274573d876be053db0b3fa8e8532796b740b4513a62f38472ca0dc52e81c"
+  },
+  {
+    "path": "docs/results/s10/source_matrix/tables.md",
+    "ref": "yscdsw/s/s10",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "71d9e9fb25fc8519ea5733570a975ae2f4080aec35e8663e3ac64bf2cd1b4c4e"
+  },
+  {
+    "path": "docs/results/s16/AUDIT.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "78b4cf0570220d2a148983d126a61f7c0d88d03549d325e4903c7272e80563ad"
+  },
+  {
+    "path": "docs/results/s16/PROTOCOL.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "0541422fa86b03a1b777267e49b20ae476c784673eb1f4ba6468403c37ad817f"
+  },
+  {
+    "path": "docs/results/s16/README.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "a4bfe666aa7308ae22233b66d5e4cf05ac4326845c7fe0a205b89fb14a58179d"
+  },
+  {
+    "path": "docs/results/s16/checkpoints.json",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "d6af9d3d044312134dfdf2b8471d76b1ffcd80db136e84d2d0de89909e7aff24"
+  },
+  {
+    "path": "docs/results/s16/depth_traincal.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "191d19ba5d08a0db7a1b56555138685e2f6e0b4b7711057fe13a35728be58bc5"
+  },
+  {
+    "path": "docs/results/s16/depth_val.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "b4db962cc112c9e5167551bf6d900a48618657c027bbb6c672feab58b33a9795"
+  },
+  {
+    "path": "docs/results/s16/final_tables.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "d2df3a368b5bf483e70d5ba2e1fef76606b7abb238d59d51db01e619f8ed1e1c"
+  },
+  {
+    "path": "docs/results/s16/kitti_table.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "6b0d04c0380cbb92433f20c36a2332d88e11e80d69c6dd3a12420c9b4825ddc1"
+  },
+  {
+    "path": "docs/results/s16/selection.json",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "3a6c722f63374641adae7ab1fe39e2c8de0300468421d3894ba4cff5890d7eaf"
+  },
+  {
+    "path": "docs/results/s16/traincal_table.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "be1909af14ecbe618caa0db12a0c7beae5a691c7f702918f0d003eba93e65043"
+  },
+  {
+    "path": "docs/results/s16/val_table.md",
+    "ref": "yscdsw/s/s16",
+    "commit": "f5d76cc72c48848331be748c4b71ce96617d2e37",
+    "sha256": "71db62d4741c1807c3d2736bf4fac10dde0816cd87f15b779a4028e8d1525f00"
+  },
+  {
+    "path": "docs/results/s14/diagnosis_examples_all_variants.png",
+    "ref": "yscdsw/s/s14-aug",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "sha256": "19d37337df5117d0e39a79ac699734d60352ea514ba15838ab47884b560e1829"
+  },
+  {
+    "path": "docs/results/s14/ring_checks.md",
+    "ref": "yscdsw/s/s14-aug",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "sha256": "54c43b7fa2437a8df09a7d38e5e9fed40e9d50fbb3f0073601ed5a8d0ef557c4"
+  },
+  {
+    "path": "docs/results/s14/variants.md",
+    "ref": "yscdsw/s/s14-aug",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "sha256": "71f795a3f5554800b346476c8323d15e28858af3dce5d9588c8334af7ce40a4f"
+  },
+  {
+    "path": "docs/results/s14/variants_item3.md",
+    "ref": "yscdsw/s/s14-aug",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "sha256": "50758d0f8bc8dc2575f2b7cedd419594595f4136d9c74db0d167853785c0e6a4"
+  },
+  {
+    "path": "docs/results/g1/CAM_BACK.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "ce1d1557163c1c46e8847b088975a61960c9f152980dd8be41be6a494b3ee608"
+  },
+  {
+    "path": "docs/results/g1/CAM_BACK_misses.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "b79dfe3e114f0f612a8817e2e06267b5843b809cca237c4bc55f9546469d9f2b"
+  },
+  {
+    "path": "docs/results/g1/CAM_BACK_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "315fbd3ef86fdd7d6ae18433c949289b4c60524f6775e511ce144d89ff0971fe"
+  },
+  {
+    "path": "docs/results/g1/CAM_BACK_truth.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "f3532befe6af80b48055189082ea70cc214c25c104468146786c62be533736c7"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_LEFT.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "65de203203bbe5ff96770391921cd81d9d1f0fb9a4df4326e39c7adab24a0051"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_LEFT_misses.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "79fff6646203aac94f57c8928150a3862f64680280f167968ff7926bd590b6dd"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_LEFT_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "a65ede855b3453a79e79e6293213b467a101bca895aafb699b61d5023298f533"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_LEFT_truth.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "0708327ea05b66b152eff87f7a8ff62a4fb0377f59dcb0b2ba5d17cf8f0349cf"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_reference.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "c5a08f989f28891e6bd50c3e9ec573a39a7326a48c79ea6ec1ed222891c57e52"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_reference_misses.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "7c8f3fcc468b61d548b344fb4b401e6dad8f2e9c6175b098d1795d8939e6e770"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_reference_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "8dce4e354a7226cf6d805d2fa990dbe2541755ef8c4c17fa42a9e8e5d1cf6a29"
+  },
+  {
+    "path": "docs/results/g1/CAM_FRONT_reference_truth.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "ce2ba7fba656f8bf5432cd948d6ac1568f1ae36f5b4a05e85156d823a12d2c51"
+  },
+  {
+    "path": "docs/results/g1/KITTI.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "49d5a0e05ff2855929503499e6a8386c230c84060f99b882072b15683534ecc1"
+  },
+  {
+    "path": "docs/results/g1/KITTI_misses.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "dd109c27b682005806355bf185269cc436eea431658d4e09a631da81e176c1a2"
+  },
+  {
+    "path": "docs/results/g1/KITTI_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "594288b6ee2e4e5d98f661dc02f6a2d6938615fe661a235fcbd41859c6543cb5"
+  },
+  {
+    "path": "docs/results/g1/KITTI_truth.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "1dd838915b2f8b13bd774a1bd8c5d4696be7f4462069350c87bff8466e56cff3"
+  },
+  {
+    "path": "docs/results/g1/K_CAM_BACK_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "bc5378d92c18a3929b051dc1a720c0c05e6c9eb35e795229fbc53a379400f00e"
+  },
+  {
+    "path": "docs/results/g1/K_CAM_FRONT_LEFT_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "f676c2341f311d77cc3844045c9acd46f8b0d85a0c1605a1afc71e16768a40d0"
+  },
+  {
+    "path": "docs/results/g1/K_CAM_FRONT_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "172ee87fc7c59e0bcfe04900e7b188214acdf30bfa71ce129e5feb549ff9b666"
+  },
+  {
+    "path": "docs/results/g1/K_KITTI_range.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "fa0292efd0ef635db2634fbb48017cc9b6c9a9c3d768873207547656718c5fbe"
+  },
+  {
+    "path": "docs/results/g1/K_PROTOCOL.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "d89c2a59d0924d718ceb8f530a53bd866c66f12e226df96a88c38c5b707f5e26"
+  },
+  {
+    "path": "docs/results/g1/K_multicamera_head.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "e3b9ee9eab8490953356251a68926bd31a29696ea7bcac6d5236bf8ba679ec12"
+  },
+  {
+    "path": "docs/results/g1/K_multicamera_head.png",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "fc52259de5c30a0a179e9fc82a7305d103573e4bbe2515d5dedce30f13f9b2ec"
+  },
+  {
+    "path": "docs/results/g1/PROTOCOL.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "5bfc5e33c0a8199c21bd3d6a915c990b5b26324ce49d751768dc3289bd221cd7"
+  },
+  {
+    "path": "docs/results/g1/README.md",
+    "ref": "yscdsw/s/g1",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "783bfea07a47cae0ddc5fa891a9baa3881aeae24b4545933703c2e11f30c6011"
+  },
+  {
+    "path": "code/s14-aug/training/s14_rings.py",
+    "ref": "yscdsw/s/s14-aug",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "repository_path": "training/s14_rings.py",
+    "sha256": "06b04db669130496adee36efdc59a5e12b8a7c0b361dc36e9d467f0fd3770d69"
+  },
+  {
+    "path": "docs/results/s10/budget/N_conditions.md",
+    "repository_path": "docs/results/s10/budget/N_conditions.md",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "ac5b0ac4f0afd22e0ef5881d187f489b7887b685",
+    "sha256": "02e54154f138ce98931576f9b12e117e8fb92dde38f667e8fdd9cfc53d236565"
+  },
+  {
+    "path": "docs/results/s10/budget/N_conditions.json",
+    "repository_path": "docs/results/s10/budget/N_conditions.json",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "ac5b0ac4f0afd22e0ef5881d187f489b7887b685",
+    "sha256": "d8789c08b89b6e488abcc2bae89ab6c1807890d11a9dc945e31bc7e79ade63ce"
+  },
+  {
+    "path": "code/s10/training/lift_head_train.py",
+    "repository_path": "training/lift_head_train.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "39fdd213e72f15c816d1a9f11fe7973bd4b5a2c023bd8be5b18df5fb54a9c1af"
+  },
+  {
+    "path": "docs/results/s10/budget/P_surround.md",
+    "repository_path": "docs/results/s10/budget/P_surround.md",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "829fda3d38d44877ce05c53d804c0df14e0085eb",
+    "sha256": "e97062d66d0bdefdfbb60666452e160828c0b8a82847a41496f916e5cf98584c"
+  },
+  {
+    "path": "docs/results/s10/budget/P_surround.json",
+    "repository_path": "docs/results/s10/budget/P_surround.json",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "829fda3d38d44877ce05c53d804c0df14e0085eb",
+    "sha256": "f343d5a787d497e05be8453196d03f88e12421914b4217a76200b82524a6564a"
+  },
+  {
+    "path": "docs/results/s10/budget/P2_choice.json",
+    "repository_path": "docs/results/s10/budget/P2_choice.json",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "829fda3d38d44877ce05c53d804c0df14e0085eb",
+    "sha256": "e52eff54f3224aa425bf87befe8bc092b9d4565b2d7b5d2ef2fbd165cc65e097"
+  },
+  {
+    "path": "docs/results/s10/budget/Q_front_reference.md",
+    "repository_path": "docs/results/s10/budget/Q_front_reference.md",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "39d8a02147e3786bf8dadbab9b4e2373b387f089",
+    "sha256": "2d97ed108f078c68150e19afd9aae50f0ca734dfaea79eaf6e78e14a56534d3b"
+  },
+  {
+    "path": "docs/results/s10/budget/Q_front_reference.json",
+    "repository_path": "docs/results/s10/budget/Q_front_reference.json",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "39d8a02147e3786bf8dadbab9b4e2373b387f089",
+    "sha256": "58f3bca0497b51eb268634f037883c0371ffebd991278db77810955aeda4f043"
+  },
+  {
+    "path": "docs/results/s4/NATIVE_POSTPROC.md",
+    "repository_path": "docs/results/s4/NATIVE_POSTPROC.md",
+    "ref": "yscdsw/s/s4",
+    "commit": "12efaac5cec0e78ab3e41c834fd708506068946c",
+    "sha256": "3eae5d415a487497c695fd9d9332c0edf46e76ed5202b42d1cffe9904d4f52ae"
+  },
+  {
+    "path": "docs/results/s4/R_surround_references.md",
+    "repository_path": "docs/results/s4/R_surround_references.md",
+    "ref": "yscdsw/s/s4",
+    "commit": "12efaac5cec0e78ab3e41c834fd708506068946c",
+    "sha256": "34eace84abc66dec3cf3018066611b91e4e94b4cefcdaa43bd1265cd08d6ebee"
+  },
+  {
+    "path": "docs/results/s10/priority/unidepth_v2/center_traincal.json",
+    "repository_path": "docs/results/s10/priority/unidepth_v2/center_traincal.json",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "d4af582896a4be6f3bcf1e699564fd4665f34ddaf77a53d4e8ce155cea09806e"
+  },
+  {
+    "path": "code/s1/geometry/recon_pairs.py",
+    "repository_path": "geometry/recon_pairs.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "f6a4747fd8b70d0320d716a7bf5899de12bd13147f9fb1780e928236098d1ea9"
+  },
+  {
+    "path": "code/s1/eval/gt_filter.py",
+    "repository_path": "eval/gt_filter.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "953b58c21bd9246848b90c42228370a44f4d00898d8a1cbb972303e2999d0565"
+  },
+  {
+    "path": "code/s1/datasets/nuscenes_io.py",
+    "repository_path": "datasets/nuscenes_io.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "68e2199dce77612cbb0d56bdd61d09dfc2719e9268fdcbc6141e7d4369336a80"
+  },
+  {
+    "path": "code/s1/datasets/lists/README.md",
+    "repository_path": "datasets/lists/README.md",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "9b5afc4aaaf6b18101cf2fd7edcf565fe42bad7a",
+    "sha256": "0cbe410bbef619aff7b0e5d3d55a0f8ca1c1a5df46625ca14fc028909d428fb8"
+  },
+  {
+    "path": "code/s3/perception/detector_experiment.py",
+    "repository_path": "perception/detector_experiment.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "ce0e3df034afa2af6353f87ec6dd877519c26cfc",
+    "sha256": "fe9d60b511e727d52586983f4438d27e73c4344297ed2f72c5de7f53a373097f"
+  },
+  {
+    "path": "code/s10/training/lift_head_scaled.py",
+    "repository_path": "training/lift_head_scaled.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "4d64418b4e644df078a1ed42b1984832cdf1c5c790b14ff83e7cbe8ab22ba443"
+  },
+  {
+    "path": "code/s10/training/lift_head_confidence.py",
+    "repository_path": "training/lift_head_confidence.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "6fb31450cf18a8d035386dde71b68c9c1b7dddf021f6cf585f8cf4abf1bc2c1a"
+  },
+  {
+    "path": "code/s10/training/lift_head_metric3d.py",
+    "repository_path": "training/lift_head_metric3d.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "599d7696ae9e53c90864760118c9c577e1b4f5d858a1a020bbdc2c0467f70759"
+  },
+  {
+    "path": "code/g1/geometry/g1_transfer.py",
+    "repository_path": "geometry/g1_transfer.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "b86d6d0f852ca9a7f96e023267b972bb007b642e",
+    "sha256": "fba899499880edeafd2aa08336187b926f7913defa3df0b53ca39f26ea4d2ce4"
+  },
+  {
+    "path": "code/s10/training/lift_head_features.py",
+    "repository_path": "training/lift_head_features.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "f4950e67a36b3699e6d7ce156c978e956f015ae95a2eeb7c56c30be0162864b0"
+  },
+  {
+    "path": "code/s10/training/lift_head_fair.py",
+    "repository_path": "training/lift_head_fair.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "54100f0b71272d07872a34eba733075a1c2869950d19e532c2bc5ec264c25222"
+  },
+  {
+    "path": "code/s10/geometry/center.py",
+    "repository_path": "geometry/center.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "56d9d5cc2123f01cfadf188d15ba93ead34f505a997bd2abbdd7894f3d5bacd7"
+  },
+  {
+    "path": "code/s10/eval/metrics.py",
+    "repository_path": "eval/metrics.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "86142017284ff65364a6055f6ffd09f286a7bce4",
+    "sha256": "3c9fd1a8a71ad2edf7ecc0d944839ed1139f9fe9904af0dffe24e451953c3cdd"
+  },
+  {
+    "path": "code/s2/geometry/scale_fusion.py",
+    "repository_path": "geometry/scale_fusion.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "a7825149f8789cc922942dab77d73b6100e51387",
+    "sha256": "994dda610e4c8c5434bdf114d453e7cc2c7530051a7bd5f9bb36735cb7b8d381"
+  },
+  {
+    "path": "code/s14-aug/training/s14_variants_train.py",
+    "repository_path": "training/s14_variants_train.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "sha256": "a8da46a7fc4edd4cf89a389fedd7896eb1a5979162fc01c3e066d42c1130b517"
+  },
+  {
+    "path": "code/s14-aug/training/s14_object_terms.py",
+    "repository_path": "training/s14_object_terms.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "sha256": "eaf331b5920f06a9f6b21b5fa59be807d63318caaa8a0364d8f0e889f2141a90"
+  },
+  {
+    "path": "code/s14-aug/training/s14_geometric.py",
+    "repository_path": "training/s14_geometric.py",
+    "ref": "yscdsw/s/s10, addition only",
+    "commit": "88a40ad08ee659881d7496fc11f190521d8af79a",
+    "sha256": "275fb6bc71d2a6536f4e99dee6c2a0b9916aa77583245388145208525dac352d"
+  },
+  {
+    "path": "derived/v6/geometry_summary.json",
+    "commit": "ba977dac5de367a69ecd5ffa439e645759a7c008",
+    "dirty": true,
+    "ref": "derived statistics, original predictions unchanged; producer script SHA in JSON",
+    "sha256": "c9f9f28ed1832be08b6d505c76b7a53521851d4c110f569fb8392bc07be1f820"
+  },
+  {
+    "path": "derived/v6/shared_summary.json",
+    "commit": "ba977dac5de367a69ecd5ffa439e645759a7c008",
+    "dirty": true,
+    "ref": "exact shared-export points/medians with supplied marginal CIs",
+    "sha256": "e930ad2b1c5de55ee6bb27a2ba58f72352aec0b6e632f03902b65e6fb0a4a51b"
+  },
+  {
+    "path": "derived/v6/cdf_summary.json",
+    "commit": "ba977dac5de367a69ecd5ffa439e645759a7c008",
+    "dirty": true,
+    "ref": "derived from the pinned per-object error table by scripts/summarize_cdf.py",
+    "sha256": "e604d658a35383f83d81aa581a28194c15f2e70e8e5eb99190aa659451cd4d31"
+  }
+]

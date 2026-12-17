@@ -1,0 +1,1 @@
+{"producer_commit": "7086039", "source": "root/outputs/g1_1/KITTI/train/*.npz:label", "images": 3712, "nonempty": 3511, "drives": 96, "counts": {"pedestrian": 2061, "car": 11520}, "ordered_labels_sha256": "05a0188bd2318acafa7bd264f77ad0e1cacefcf95b089b96ee4917409c57b57c"}

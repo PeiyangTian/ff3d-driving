@@ -10,7 +10,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "datasets"))
 from metrics import cluster_bootstrap  # noqa: E402
-from nuscenes_io import OUT  # noqa: E402
+from nuscenes_io import OUT, load_clips  # noqa: E402
 
 MODELS = (("vggt", "VGGT"), ("mast3r", "MASt3R (pairs)"), ("cut3r", "CUT3R"), ("monst3r", "MonST3R (pairs)"),
           ("dav2_metric", "Single-image metric depth"))
@@ -22,6 +22,7 @@ ap.add_argument("mask_source", nargs="?", default="oracle_gt")
 ap.add_argument("--name", default="localization")
 ap.add_argument("--key", default="center_prior")
 ap.add_argument("--latex", action="store_true")
+ap.add_argument("--unit", choices=("clip", "scene"), default="clip")
 args = ap.parse_args()
 folder = f"{OUT}/eval/{args.mask_source}/rows/{args.name}"
 
@@ -31,10 +32,11 @@ def cell(model, scale, label):
     path = f"{folder}/{model}_{scale}__{args.key}.csv"
     if not os.path.exists(path):
         return None
-    clips, err = {}, []
+    clips = {c["scene"]: [] for c in load_clips()} if args.unit == "scene" else {}
+    err = []
     for r in csv.DictReader(open(path)):
         if r["label"] == label:
-            clips.setdefault(r["clip"], []).append(r["hit@2"] == "True")
+            clips.setdefault(r[args.unit], []).append(r["hit@2"] == "True")
             err.append(float(r["err"]))
     groups = [np.array(v, float) for v in clips.values()]
     lo, hi = cluster_bootstrap(groups, np.mean, 1000)
